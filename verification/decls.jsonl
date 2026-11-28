@@ -1,0 +1,883 @@
+{"name": "GaiMua.Attack.checkSpan", "module": "GaiMua.Core.Attack.Certified", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.span_sound", "module": "GaiMua.Core.Attack.Certified", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Attack.isPrime", "module": "GaiMua.Core.Attack.Certified", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.splitFuel", "module": "GaiMua.Core.Attack.Certified", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.splitP", "module": "GaiMua.Core.Attack.Certified", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.legendre", "module": "GaiMua.Core.Attack.Certified", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.sgn", "module": "GaiMua.Core.Attack.Certified", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.eps", "module": "GaiMua.Core.Attack.Certified", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.omega", "module": "GaiMua.Core.Attack.Certified", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.hilbert", "module": "GaiMua.Core.Attack.Certified", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.sqClass", "module": "GaiMua.Core.Attack.Certified", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.hasse", "module": "GaiMua.Core.Attack.Certified", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.disc", "module": "GaiMua.Core.Attack.Certified", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.localAt", "module": "GaiMua.Core.Attack.Certified", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.signs", "module": "GaiMua.Core.Attack.Certified", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.checkLocalInvariant", "module": "GaiMua.Core.Attack.Certified", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.localInvariant_sound", "module": "GaiMua.Core.Attack.Certified", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Attack.hilbert_quaternions", "module": "GaiMua.Core.Attack.Certified", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Attack.hilbert_a_neg_a", "module": "GaiMua.Core.Attack.Certified", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Attack.localInvariant_positive", "module": "GaiMua.Core.Attack.Certified", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Attack.localInvariant_negative", "module": "GaiMua.Core.Attack.Certified", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Attack.span_positive", "module": "GaiMua.Core.Attack.Certified", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Attack.span_negative", "module": "GaiMua.Core.Attack.Certified", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Attack.zmod_pow_eq_one", "module": "GaiMua.Core.Attack.Pratt", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Attack.zmod_pow_ne_one", "module": "GaiMua.Core.Attack.Pratt", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Attack.checkEntry_sound", "module": "GaiMua.Core.Attack.Pratt", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Attack.certPrimesAux_sound", "module": "GaiMua.Core.Attack.Pratt", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Attack.certPrimes_sound", "module": "GaiMua.Core.Attack.Pratt", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Attack.localInvariantCert_sound", "module": "GaiMua.Core.Attack.Pratt", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Attack.cert_seven", "module": "GaiMua.Core.Attack.Pratt", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Attack.cert_nine_refused", "module": "GaiMua.Core.Attack.Pratt", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Attack.localInvariantCert_positive", "module": "GaiMua.Core.Attack.Pratt", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Attack.powModF", "module": "GaiMua.Core.Attack.PrattCheck", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.powMod", "module": "GaiMua.Core.Attack.PrattCheck", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.powModF_eq", "module": "GaiMua.Core.Attack.PrattCheck", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Attack.powMod_eq", "module": "GaiMua.Core.Attack.PrattCheck", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Attack.checkEntry", "module": "GaiMua.Core.Attack.PrattCheck", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.certPrimesAux", "module": "GaiMua.Core.Attack.PrattCheck", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.certPrimes", "module": "GaiMua.Core.Attack.PrattCheck", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.legendreFast", "module": "GaiMua.Core.Attack.PrattCheck", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.legendreFast_eq", "module": "GaiMua.Core.Attack.PrattCheck", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Attack.hilbertFast", "module": "GaiMua.Core.Attack.PrattCheck", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.hilbertFast_eq", "module": "GaiMua.Core.Attack.PrattCheck", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Attack.hasseFast", "module": "GaiMua.Core.Attack.PrattCheck", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.hasseFast_eq", "module": "GaiMua.Core.Attack.PrattCheck", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Attack.sqClassFast", "module": "GaiMua.Core.Attack.PrattCheck", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.sqClassFast_eq", "module": "GaiMua.Core.Attack.PrattCheck", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Attack.localAtFast", "module": "GaiMua.Core.Attack.PrattCheck", "kind": "def", "axioms": null}
+{"name": "GaiMua.Attack.localAtFast_eq", "module": "GaiMua.Core.Attack.PrattCheck", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Attack.checkLocalInvariantCert", "module": "GaiMua.Core.Attack.PrattCheck", "kind": "def", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.splitFuel_eq", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.splitFuel_ndvd", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.splitP_spec", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.split_unique", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.splitP_of", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.splitP_mul", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.odd_of_ne_two", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.legendre_eq", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.pow_of_sq_one", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.neg_one_pow_mul3", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.hOdd", "module": "GaiMua.Core.Base.Hilbert", "kind": "def", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.legendreSym_sq", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.sgn_eq", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.hilbert_odd", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.epsN", "module": "GaiMua.Core.Base.Hilbert", "kind": "def", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.hTwo", "module": "GaiMua.Core.Base.Hilbert", "kind": "def", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.χ₄_odd", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.χ₈_odd", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.χ₄_sq", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.χ₈_sq", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.hilbert_two", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.hOdd_mul_left", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.χ₄_mul", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.χ₈_mul", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.hTwo_mul_left", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.hilbert_mul_left", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.hilbert_comm", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.hInf", "module": "GaiMua.Core.Base.Hilbert", "kind": "def", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.prodS", "module": "GaiMua.Core.Base.Hilbert", "kind": "def", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.hInf_mul_left", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.hInf_comm", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.prodS_mul_left", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.prodS_comm", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.splitP_unit", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.hilbert_trivial", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.Good", "module": "GaiMua.Core.Base.Hilbert", "kind": "def", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.prodS_restrict", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.splitP_prime_self", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.not_dvd_prime", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.not_dvd_neg_one", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.epsN_pow", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.good_dvd", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.odd_prime_mod4", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.gen_neg_one_neg_one", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.gen_neg_one_prime", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.neg_one_pow_half", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.splitP_two", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.not_dvd_two", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.χ₄_one", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.χ₈_one", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.two_odd", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.odd_self", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.odd_odd", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.gen_prime_prime", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.not_dvd_one", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.prodS_one", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.left_gen", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.good_comm", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.product_formula", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.hilbert_neg_one_of_sqClass", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.hasse_two", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.disc_two", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.signs_two", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.rank2_determined", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.isPrime_sound", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.no_rank2_certificate", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Hilbert.controls", "module": "GaiMua.Core.Base.Hilbert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.ModFour.row", "module": "GaiMua.Core.Base.ModFour", "kind": "def", "axioms": null}
+{"name": "GaiMua.Base.ModFour.rowInf", "module": "GaiMua.Core.Base.ModFour", "kind": "def", "axioms": null}
+{"name": "GaiMua.Base.ModFour.hasseInf", "module": "GaiMua.Core.Base.ModFour", "kind": "def", "axioms": null}
+{"name": "GaiMua.Base.ModFour.hasse_cons", "module": "GaiMua.Core.Base.ModFour", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.ModFour.GoodAll", "module": "GaiMua.Core.Base.ModFour", "kind": "def", "axioms": null}
+{"name": "GaiMua.Base.ModFour.goodAll_pair", "module": "GaiMua.Core.Base.ModFour", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.ModFour.row_formula", "module": "GaiMua.Core.Base.ModFour", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.ModFour.hasse_formula", "module": "GaiMua.Core.Base.ModFour", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.ModFour.negs_cons", "module": "GaiMua.Core.Base.ModFour", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.ModFour.rowInf_eq", "module": "GaiMua.Core.Base.ModFour", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.ModFour.choose_succ_two", "module": "GaiMua.Core.Base.ModFour", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.ModFour.hasseInf_eq", "module": "GaiMua.Core.Base.ModFour", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.ModFour.disc_eq", "module": "GaiMua.Core.Base.ModFour", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.ModFour.disc_neg_iff", "module": "GaiMua.Core.Base.ModFour", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.ModFour.choose_two_parity", "module": "GaiMua.Core.Base.ModFour", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.ModFour.neg_one_pow_eq", "module": "GaiMua.Core.Base.ModFour", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.ModFour.local_data_mod4", "module": "GaiMua.Core.Base.ModFour", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.ModFour.mod4_sharp", "module": "GaiMua.Core.Base.ModFour", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.ModFour.window_definite", "module": "GaiMua.Core.Base.ModFour", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.ModFour.local_data_nonvacuous", "module": "GaiMua.Core.Base.ModFour", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.ModFour.window_nonvacuous", "module": "GaiMua.Core.Base.ModFour", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Motivic.motivate", "module": "GaiMua.Core.Base.Motivic", "kind": "def", "axioms": null}
+{"name": "GaiMua.Base.Motivic.alg_le_motivate", "module": "GaiMua.Core.Base.Motivic", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Motivic.B_mot", "module": "GaiMua.Core.Base.Motivic", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Motivic.motivate_le", "module": "GaiMua.Core.Base.Motivic", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Motivic.B_iff_motivate_eq", "module": "GaiMua.Core.Base.Motivic", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Motivic.inv_mem", "module": "GaiMua.Core.Base.Motivic", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Motivic.domination", "module": "GaiMua.Core.Base.Motivic", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Motivic.domination_nonvacuous", "module": "GaiMua.Core.Base.Motivic", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Motivic.positivity_lift", "module": "GaiMua.Core.Base.Motivic", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.Motivic.positivity_lift_nonvacuous", "module": "GaiMua.Core.Base.Motivic", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.WeilCohomology.Weil", "module": "GaiMua.Core.Base.WeilCohomology", "kind": "structure", "axioms": null}
+{"name": "GaiMua.Base.WeilCohomology.B", "module": "GaiMua.Core.Base.WeilCohomology", "kind": "def", "axioms": null}
+{"name": "GaiMua.Base.WeilCohomology.algebraic_comp", "module": "GaiMua.Core.Base.WeilCohomology", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.WeilCohomology.algebraic_add", "module": "GaiMua.Core.Base.WeilCohomology", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.WeilCohomology.poly_L_alg", "module": "GaiMua.Core.Base.WeilCohomology", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.WeilCohomology.kleiman_polynomial", "module": "GaiMua.Core.Base.WeilCohomology", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Base.WeilCohomology.kleiman_product", "module": "GaiMua.Core.Base.WeilCohomology", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Discover.refine_separates", "module": "GaiMua.Core.Discover.Separate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Discover.undecided", "module": "GaiMua.Core.Discover.Separate", "kind": "def", "axioms": null}
+{"name": "GaiMua.Discover.enrich_separates", "module": "GaiMua.Core.Discover.Separate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Discover.multichoose", "module": "GaiMua.Core.Discover.Separate", "kind": "def", "axioms": null}
+{"name": "GaiMua.Discover.localData", "module": "GaiMua.Core.Discover.Separate", "kind": "def", "axioms": null}
+{"name": "GaiMua.Discover.checkDetermines", "module": "GaiMua.Core.Discover.Separate", "kind": "def", "axioms": null}
+{"name": "GaiMua.Discover.determines_sound", "module": "GaiMua.Core.Discover.Separate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Discover.checkRefinementUseless", "module": "GaiMua.Core.Discover.Separate", "kind": "def", "axioms": null}
+{"name": "GaiMua.Discover.refinement_useless_sound", "module": "GaiMua.Core.Discover.Separate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Discover.real_place_separates", "module": "GaiMua.Core.Discover.Separate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Discover.negs", "module": "GaiMua.Core.Discover.Separate", "kind": "def", "axioms": null}
+{"name": "GaiMua.Discover.checkDeterminesMod", "module": "GaiMua.Core.Discover.Separate", "kind": "def", "axioms": null}
+{"name": "GaiMua.Discover.determinesMod_sound", "module": "GaiMua.Core.Discover.Separate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Discover.negs_le", "module": "GaiMua.Core.Discover.Separate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Discover.signs_of_negs", "module": "GaiMua.Core.Discover.Separate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Discover.mod_determines", "module": "GaiMua.Core.Discover.Separate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Discover.determines_rank2_at_2", "module": "GaiMua.Core.Discover.Separate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Discover.determines_rank2_without_2", "module": "GaiMua.Core.Discover.Separate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Discover.determines_rank4_fails", "module": "GaiMua.Core.Discover.Separate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Discover.refine_at_2", "module": "GaiMua.Core.Discover.Separate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Discover.rank4_refinement_useless", "module": "GaiMua.Core.Discover.Separate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Discover.rank4_mod4", "module": "GaiMua.Core.Discover.Separate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Discover.rank2_refinement_not_useless", "module": "GaiMua.Core.Discover.Separate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.LinAlg.Vec", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "abbrev", "axioms": null}
+{"name": "GaiMua.LinAlg.Mat", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "abbrev", "axioms": null}
+{"name": "GaiMua.LinAlg.dot", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "def", "axioms": null}
+{"name": "GaiMua.LinAlg.vadd", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "def", "axioms": null}
+{"name": "GaiMua.LinAlg.vsub", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "def", "axioms": null}
+{"name": "GaiMua.LinAlg.smul", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "def", "axioms": null}
+{"name": "GaiMua.LinAlg.zeros", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "def", "axioms": null}
+{"name": "GaiMua.LinAlg.normSq", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "def", "axioms": null}
+{"name": "GaiMua.LinAlg.mulVec", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "def", "axioms": null}
+{"name": "GaiMua.LinAlg.tmul", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "def", "axioms": null}
+{"name": "GaiMua.LinAlg.isZero", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "def", "axioms": null}
+{"name": "GaiMua.LinAlg.dot_comm", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.LinAlg.dot_zeros", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.LinAlg.length_vadd", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.LinAlg.length_smul", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.LinAlg.dot_vadd_left", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.LinAlg.dot_smul_left", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.LinAlg.dot_vsub_left", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.LinAlg.length_tmul", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.LinAlg.dot_mulVec", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.LinAlg.sq_nonneg", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.LinAlg.normSq_nonneg", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.LinAlg.normSq_sub_add", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.LinAlg.dot_zero_of_isZero", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.LinAlg.checkHarmonic", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "def", "axioms": null}
+{"name": "GaiMua.LinAlg.harmonic_least_squares", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.LinAlg.nonrepresentable", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.LinAlg.coboundary_zero", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.LinAlg.combo", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "def", "axioms": null}
+{"name": "GaiMua.LinAlg.checkProjection", "module": "GaiMua.Core.Kernel.LinAlg", "kind": "def", "axioms": null}
+{"name": "GaiMua.isRequirementId", "module": "GaiMua.Req", "kind": "def", "axioms": null}
+{"name": "GaiMua.requirementsOf", "module": "GaiMua.Req", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodge.beta", "module": "GaiMua.Research.StandardConjectures.AlienHodge", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodge.binary_sign_criterion", "module": "GaiMua.Research.StandardConjectures.AlienHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodge.ahm_T1", "module": "GaiMua.Research.StandardConjectures.AlienHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodge.HRBlock", "module": "GaiMua.Research.StandardConjectures.AlienHodge", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodge.ahm_dichotomy", "module": "GaiMua.Research.StandardConjectures.AlienHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodge.beta_line", "module": "GaiMua.Research.StandardConjectures.AlienHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodge.sign_sq", "module": "GaiMua.Research.StandardConjectures.AlienHodge", "kind": "theorem", "axioms": ["Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodge.AHC_W", "module": "GaiMua.Research.StandardConjectures.AlienHodge", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodge.wall_equiv", "module": "GaiMua.Research.StandardConjectures.AlienHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodge.wall_hr_iff_ahc", "module": "GaiMua.Research.StandardConjectures.AlienHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodge.ahc_of_tate_hr", "module": "GaiMua.Research.StandardConjectures.AlienHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodge.f_eq_blocks", "module": "GaiMua.Research.StandardConjectures.AlienHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodge.lambda_of_blocks", "module": "GaiMua.Research.StandardConjectures.AlienHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodge.asl_hr", "module": "GaiMua.Research.StandardConjectures.AlienHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodge.binary_nonvacuous", "module": "GaiMua.Research.StandardConjectures.AlienHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodge.wall_nonvacuous", "module": "GaiMua.Research.StandardConjectures.AlienHodge", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeDiscriminant.antipalindromic_one", "module": "GaiMua.Research.StandardConjectures.AlienHodgeDiscriminant", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeDiscriminant.antipalindromic_neg_one", "module": "GaiMua.Research.StandardConjectures.AlienHodgeDiscriminant", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeDiscriminant.lines_same_sign", "module": "GaiMua.Research.StandardConjectures.AlienHodgeDiscriminant", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeDiscriminant.rank4_wall_bit", "module": "GaiMua.Research.StandardConjectures.AlienHodgeDiscriminant", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeDiscriminant.antipalindromic_nonvacuous", "module": "GaiMua.Research.StandardConjectures.AlienHodgeDiscriminant", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeII.legendre_pm", "module": "GaiMua.Research.StandardConjectures.AlienHodgeII", "kind": "theorem", "axioms": ["propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeII.sgn_pm", "module": "GaiMua.Research.StandardConjectures.AlienHodgeII", "kind": "theorem", "axioms": ["propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeII.pm_mul", "module": "GaiMua.Research.StandardConjectures.AlienHodgeII", "kind": "theorem", "axioms": ["Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeII.hilbert_pm", "module": "GaiMua.Research.StandardConjectures.AlienHodgeII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeII.prod_pm", "module": "GaiMua.Research.StandardConjectures.AlienHodgeII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeII.list_prod_pm", "module": "GaiMua.Research.StandardConjectures.AlienHodgeII", "kind": "theorem", "axioms": ["Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeII.hasse_pm", "module": "GaiMua.Research.StandardConjectures.AlienHodgeII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeII.hInf_pm", "module": "GaiMua.Research.StandardConjectures.AlienHodgeII", "kind": "theorem", "axioms": ["propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeII.hasseInf_pm", "module": "GaiMua.Research.StandardConjectures.AlienHodgeII", "kind": "theorem", "axioms": ["Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeII.eq_of_mul_eq_one", "module": "GaiMua.Research.StandardConjectures.AlienHodgeII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeII.kappa", "module": "GaiMua.Research.StandardConjectures.AlienHodgeII", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeII.kappaInf", "module": "GaiMua.Research.StandardConjectures.AlienHodgeII", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeII.kappa_pm", "module": "GaiMua.Research.StandardConjectures.AlienHodgeII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeII.kappaInf_pm", "module": "GaiMua.Research.StandardConjectures.AlienHodgeII", "kind": "theorem", "axioms": ["Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeII.kappa_formula", "module": "GaiMua.Research.StandardConjectures.AlienHodgeII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeII.kappa_erase", "module": "GaiMua.Research.StandardConjectures.AlienHodgeII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeII.hr_iff_ahc_local", "module": "GaiMua.Research.StandardConjectures.AlienHodgeII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeII.pos_of_blocks", "module": "GaiMua.Research.StandardConjectures.AlienHodgeII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeII.diag_triple", "module": "GaiMua.Research.StandardConjectures.AlienHodgeII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeII.lambda_diag", "module": "GaiMua.Research.StandardConjectures.AlienHodgeII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeII.kappa_nonvacuous", "module": "GaiMua.Research.StandardConjectures.AlienHodgeII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeII.blocks_nonvacuous", "module": "GaiMua.Research.StandardConjectures.AlienHodgeII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.g_inf", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.g_q", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.fixed_point_beta", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.fixed_point_hr", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.fixed_point_nonvacuous", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q7", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q11", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q19", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q23", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q43", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q47", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q59", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q67", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q71", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q79", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q83", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q103", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q107", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q127", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q131", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q139", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q151", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q163", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q167", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q179", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q191", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q199", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q211", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q307", "module": "GaiMua.Research.StandardConjectures.AlienHodgeIII", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.A", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.B", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.σH", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.S", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.sigma_sq", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.sigma_A", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.sigma_B", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.form_A", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.form_B", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.form_sigma", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.Eplus", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.Eminus", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.eplus_eigen", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.eminus_eigen", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.eigen_orth", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.gram_minus", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.gram_plus", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.disc_similitude", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "theorem", "axioms": ["Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.ogus_rank2", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.unit_disc_square", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.hilbert_sq_right", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.hilbert_unit_square", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.ogus_bridge", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.line_pos", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.cm_block_pos", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.diag_pos_def", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.node1_hr", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeNode1.cm_nonvacuous", "module": "GaiMua.Research.StandardConjectures.AlienHodgeNode1", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeOverF.traceForm", "module": "GaiMua.Research.StandardConjectures.AlienHodgeOverF", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeOverF.trace_form_pos", "module": "GaiMua.Research.StandardConjectures.AlienHodgeOverF", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeOverF.anchor_principle", "module": "GaiMua.Research.StandardConjectures.AlienHodgeOverF", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeOverF.anchor_necessary", "module": "GaiMua.Research.StandardConjectures.AlienHodgeOverF", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeOverF.real_place_count", "module": "GaiMua.Research.StandardConjectures.AlienHodgeOverF", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeOverF.anchor_nonvacuous", "module": "GaiMua.Research.StandardConjectures.AlienHodgeOverF", "kind": "theorem", "axioms": []}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgePrinciples.sign_core", "module": "GaiMua.Research.StandardConjectures.AlienHodgePrinciples", "kind": "theorem", "axioms": ["Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgePrinciples.rank2_sign_law", "module": "GaiMua.Research.StandardConjectures.AlienHodgePrinciples", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgePrinciples.rank2_odd", "module": "GaiMua.Research.StandardConjectures.AlienHodgePrinciples", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgePrinciples.rank2_even", "module": "GaiMua.Research.StandardConjectures.AlienHodgePrinciples", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgePrinciples.decide_le3", "module": "GaiMua.Research.StandardConjectures.AlienHodgePrinciples", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgePrinciples.decide_blocks", "module": "GaiMua.Research.StandardConjectures.AlienHodgePrinciples", "kind": "theorem", "axioms": ["propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgePrinciples.blind_rank4", "module": "GaiMua.Research.StandardConjectures.AlienHodgePrinciples", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgePrinciples.odd_nonvacuous", "module": "GaiMua.Research.StandardConjectures.AlienHodgePrinciples", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgePrinciples.decide_nonvacuous", "module": "GaiMua.Research.StandardConjectures.AlienHodgePrinciples", "kind": "theorem", "axioms": []}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeTheory.bettiC", "module": "GaiMua.Research.StandardConjectures.AlienHodgeTheory", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeTheory.bettiC_eq", "module": "GaiMua.Research.StandardConjectures.AlienHodgeTheory", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeTheory.bettiC_neg", "module": "GaiMua.Research.StandardConjectures.AlienHodgeTheory", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeTheory.alien_sign_flip", "module": "GaiMua.Research.StandardConjectures.AlienHodgeTheory", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeTheory.summand_hr_split", "module": "GaiMua.Research.StandardConjectures.AlienHodgeTheory", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeTheory.summand_hr_inert", "module": "GaiMua.Research.StandardConjectures.AlienHodgeTheory", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_D6_13_12", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_D6_19_8", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_D6_37_31", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_D6_37_36", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_D6_43_16", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_D6_61_34", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_D6_61_41", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_D6_73_10", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_D6_73_64", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_D6_79_41", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_7_3", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_7_5", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_7_6", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_11_10", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_17_4", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_17_13", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_19_2", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_19_10", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_19_18", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_23_17", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_23_19", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_23_22", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_29_16", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_29_20", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_31_5", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_31_6", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_31_25", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_31_26", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_37_9", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_37_33", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_43_32", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_43_39", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_43_42", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_47_10", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_47_33", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_47_35", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_47_39", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_47_41", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_47_43", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_47_46", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_53_13", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_53_28", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_53_36", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_53_49", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_59_58", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_67_7", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_67_48", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_67_50", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_67_63", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_67_66", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_71_26", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_71_41", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_71_70", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_73_18", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_73_69", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_79_3", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_79_6", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_79_14", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_79_17", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_79_27", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_79_41", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_79_53", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_79_63", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_79_66", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_79_74", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_79_78", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H4_13_9", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H4_29_20", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H4_37_7", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H4_41_18", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H4_73_32", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H8_73_9", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H12_37_30", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H12_37_33", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H12_61_25", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H12_73_12", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H12_73_69", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWalls", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.hilbert_units", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.cm_block_pos_ab", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.ogus_bridge_ab", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.world_hr", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S33.A", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S33.B", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S33.S", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S33.sigma_sq", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S33.sigma_A", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S33.sigma_B", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S33.form_A", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S33.form_B", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S33.form_sigma", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S33.eigen_orth", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S33.gram_minus", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S33.gram_plus", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S3.A", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S3.B", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S3.S", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S3.sigma_A", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S3.sigma_B", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S3.form_A", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S3.form_B", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S3.form_sigma", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S3.eigen_orth", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S3.gram_minus", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S3.gram_plus", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.minors", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.s33_q7", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.s3_q5", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds.s3_q11", "module": "GaiMua.Research.StandardConjectures.AlienHodgeWorlds", "kind": "theorem", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+{"name": "GaiMua.Research.StandardConjectures.Atlas.FujikiWorld", "module": "GaiMua.Research.StandardConjectures.AtlasEdges", "kind": "structure", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Atlas.AlgClass", "module": "GaiMua.Research.StandardConjectures.AtlasEdges", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Atlas.HR2", "module": "GaiMua.Research.StandardConjectures.AtlasEdges", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Atlas.TBlockPos", "module": "GaiMua.Research.StandardConjectures.AtlasEdges", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Atlas.edge_glue", "module": "GaiMua.Research.StandardConjectures.AtlasEdges", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Atlas.IsoBridge", "module": "GaiMua.Research.StandardConjectures.AtlasEdges", "kind": "structure", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Atlas.TTPos", "module": "GaiMua.Research.StandardConjectures.AtlasEdges", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Atlas.edge_iso", "module": "GaiMua.Research.StandardConjectures.AtlasEdges", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Atlas.edge_dom_B", "module": "GaiMua.Research.StandardConjectures.AtlasEdges", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Atlas.Wbad", "module": "GaiMua.Research.StandardConjectures.AtlasEdges", "kind": "abbrev", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Atlas.Soff", "module": "GaiMua.Research.StandardConjectures.AtlasEdges", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Atlas.gate_counterexample", "module": "GaiMua.Research.StandardConjectures.AtlasEdges", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Atlas.AlgMaps", "module": "GaiMua.Research.StandardConjectures.AtlasEdges", "kind": "structure", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Atlas.edge_bridge_B", "module": "GaiMua.Research.StandardConjectures.AtlasEdges", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.BlockSite.block_site_pos", "module": "GaiMua.Research.StandardConjectures.BlockSite", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.BlockSite.block_site_models", "module": "GaiMua.Research.StandardConjectures.BlockSite", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.BlockSite.height_edge_pos", "module": "GaiMua.Research.StandardConjectures.BlockSite", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.BlockSite.hermitian_rank_one_sign", "module": "GaiMua.Research.StandardConjectures.BlockSite", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.BlockSite.height_nonvacuous", "module": "GaiMua.Research.StandardConjectures.BlockSite", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Bridge.trace_transport", "module": "GaiMua.Research.StandardConjectures.BridgeTransport", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Bridge.positivity_transport", "module": "GaiMua.Research.StandardConjectures.BridgeTransport", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CMTransfer.tot_pos_sum", "module": "GaiMua.Research.StandardConjectures.CMTransfer", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CMTransfer.cm_transfer", "module": "GaiMua.Research.StandardConjectures.CMTransfer", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CMTransfer.transfer_nonvacuous", "module": "GaiMua.Research.StandardConjectures.CMTransfer", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CorankOne.corank_one_posDef", "module": "GaiMua.Research.StandardConjectures.CorankOne", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CorankOne.corank_nonvacuous", "module": "GaiMua.Research.StandardConjectures.CorankOne", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CubicFourfold.q_neg_of_index", "module": "GaiMua.Research.StandardConjectures.CubicFourfold", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CubicFourfold.cubic_hodge", "module": "GaiMua.Research.StandardConjectures.CubicFourfold", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CubicFourfold.qEx", "module": "GaiMua.Research.StandardConjectures.CubicFourfold", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CubicFourfold.QEx", "module": "GaiMua.Research.StandardConjectures.CubicFourfold", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CubicFourfold.gEx", "module": "GaiMua.Research.StandardConjectures.CubicFourfold", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CubicFourfold.cubic_nonvacuous", "module": "GaiMua.Research.StandardConjectures.CubicFourfold", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalar.co", "module": "GaiMua.Research.StandardConjectures.CylinderScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalar.mul", "module": "GaiMua.Research.StandardConjectures.CylinderScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalar.pw", "module": "GaiMua.Research.StandardConjectures.CylinderScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalar.hc", "module": "GaiMua.Research.StandardConjectures.CylinderScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalar.qz", "module": "GaiMua.Research.StandardConjectures.CylinderScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalar.top", "module": "GaiMua.Research.StandardConjectures.CylinderScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalar.intF2", "module": "GaiMua.Research.StandardConjectures.CylinderScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalar.A", "module": "GaiMua.Research.StandardConjectures.CylinderScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalar.K", "module": "GaiMua.Research.StandardConjectures.CylinderScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalar.T2", "module": "GaiMua.Research.StandardConjectures.CylinderScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalar.S2", "module": "GaiMua.Research.StandardConjectures.CylinderScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalar.bvan", "module": "GaiMua.Research.StandardConjectures.CylinderScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalar.cylinder_scalar", "module": "GaiMua.Research.StandardConjectures.CylinderScalar", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalarCI.topOne", "module": "GaiMua.Research.StandardConjectures.CylinderScalarCI", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalarCI.topAll", "module": "GaiMua.Research.StandardConjectures.CylinderScalarCI", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalarCI.amb", "module": "GaiMua.Research.StandardConjectures.CylinderScalarCI", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalarCI.ee", "module": "GaiMua.Research.StandardConjectures.CylinderScalarCI", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalarCI.intF2", "module": "GaiMua.Research.StandardConjectures.CylinderScalarCI", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalarCI.geo", "module": "GaiMua.Research.StandardConjectures.CylinderScalarCI", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalarCI.smul5", "module": "GaiMua.Research.StandardConjectures.CylinderScalarCI", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalarCI.ser", "module": "GaiMua.Research.StandardConjectures.CylinderScalarCI", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalarCI.Kc", "module": "GaiMua.Research.StandardConjectures.CylinderScalarCI", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalarCI.T2", "module": "GaiMua.Research.StandardConjectures.CylinderScalarCI", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalarCI.S2", "module": "GaiMua.Research.StandardConjectures.CylinderScalarCI", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalarCI.dg", "module": "GaiMua.Research.StandardConjectures.CylinderScalarCI", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalarCI.fact", "module": "GaiMua.Research.StandardConjectures.CylinderScalarCI", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalarCI.bvan", "module": "GaiMua.Research.StandardConjectures.CylinderScalarCI", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalarCI.holds", "module": "GaiMua.Research.StandardConjectures.CylinderScalarCI", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalarCI.fanoCI", "module": "GaiMua.Research.StandardConjectures.CylinderScalarCI", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalarCI.fano_ci_scalar", "module": "GaiMua.Research.StandardConjectures.CylinderScalarCI", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CylinderScalarCI.bvan_values", "module": "GaiMua.Research.StandardConjectures.CylinderScalarCI", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.DivisorialBridge.divisorial_bridge", "module": "GaiMua.Research.StandardConjectures.DivisorialBridge", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.DivisorialBridge.weight4_bridge", "module": "GaiMua.Research.StandardConjectures.DivisorialBridge", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.DivisorialBridge.nogo_divisorial", "module": "GaiMua.Research.StandardConjectures.DivisorialBridge", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.DivisorialBridge.bridge_nonvacuous", "module": "GaiMua.Research.StandardConjectures.DivisorialBridge", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.WindowEdge.Idx", "module": "GaiMua.Research.StandardConjectures.EdgesP37", "kind": "abbrev", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.WindowEdge.tw", "module": "GaiMua.Research.StandardConjectures.EdgesP37", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.WindowEdge.Qt", "module": "GaiMua.Research.StandardConjectures.EdgesP37", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.WindowEdge.vec", "module": "GaiMua.Research.StandardConjectures.EdgesP37", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.WindowEdge.Qt_block", "module": "GaiMua.Research.StandardConjectures.EdgesP37", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.WindowEdge.TWindow", "module": "GaiMua.Research.StandardConjectures.EdgesP37", "kind": "structure", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.WindowEdge.edge_window", "module": "GaiMua.Research.StandardConjectures.EdgesP37", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CMEdge.PosOp", "module": "GaiMua.Research.StandardConjectures.EdgesP37", "kind": "structure", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CMEdge.rosati_op", "module": "GaiMua.Research.StandardConjectures.EdgesP37", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.CMEdge.edge_cm", "module": "GaiMua.Research.StandardConjectures.EdgesP37", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SpecB.b_of_specialization", "module": "GaiMua.Research.StandardConjectures.EdgesP37", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SpecB.b_of_realization", "module": "GaiMua.Research.StandardConjectures.EdgesP37", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SpecB.b_of_deformation", "module": "GaiMua.Research.StandardConjectures.EdgesP37", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SpecB.spec_b_nonvacuous", "module": "GaiMua.Research.StandardConjectures.EdgesP37", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.EndDescent.finite_descent", "module": "GaiMua.Research.StandardConjectures.EndDescent", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.EndDescent.descent_nonvacuous", "module": "GaiMua.Research.StandardConjectures.EndDescent", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.EndDescent.nogo_intrinsic", "module": "GaiMua.Research.StandardConjectures.EndDescent", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.EndTypeAlg.commutant_cyclic", "module": "GaiMua.Research.StandardConjectures.EndTypeAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.EndTypeAlg.tG", "module": "GaiMua.Research.StandardConjectures.EndTypeAlg", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.EndTypeAlg.tG_symm", "module": "GaiMua.Research.StandardConjectures.EndTypeAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.EndTypeAlg.tG_complex", "module": "GaiMua.Research.StandardConjectures.EndTypeAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.EndTypeAlg.toeplitz_definite", "module": "GaiMua.Research.StandardConjectures.EndTypeAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.EndTypeAlg.B", "module": "GaiMua.Research.StandardConjectures.EndTypeAlg", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.EndTypeAlg.adj_pow", "module": "GaiMua.Research.StandardConjectures.EndTypeAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.EndTypeAlg.B_pow", "module": "GaiMua.Research.StandardConjectures.EndTypeAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.EndTypeAlg.B_sum_left", "module": "GaiMua.Research.StandardConjectures.EndTypeAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.EndTypeAlg.B_sum_right", "module": "GaiMua.Research.StandardConjectures.EndTypeAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.EndTypeAlg.endtype_alg_pos", "module": "GaiMua.Research.StandardConjectures.EndTypeAlg", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.EndWorldFormal.selfprod_HS", "module": "GaiMua.Research.StandardConjectures.EndWorldFormal", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.EndWorldFormal.blowup_HS", "module": "GaiMua.Research.StandardConjectures.EndWorldFormal", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.EndWorldFormal.blowdown_HS", "module": "GaiMua.Research.StandardConjectures.EndWorldFormal", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.EndWorldFormal.quotient_HS", "module": "GaiMua.Research.StandardConjectures.EndWorldFormal", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.EndWorldFormal.curveBlock", "module": "GaiMua.Research.StandardConjectures.EndWorldFormal", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.EndWorldFormal.curveBlock_apply", "module": "GaiMua.Research.StandardConjectures.EndWorldFormal", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.EndWorldFormal.sigNeg_curve_block", "module": "GaiMua.Research.StandardConjectures.EndWorldFormal", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.EndWorldFormal.numerical_lefschetz2", "module": "GaiMua.Research.StandardConjectures.EndWorldFormal", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.EndWorldFormal.posDef_of_prim", "module": "GaiMua.Research.StandardConjectures.EndWorldFormal", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.EndWorldFormal.endtype_nonvacuous", "module": "GaiMua.Research.StandardConjectures.EndWorldFormal", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.FermatRankTwo.totient_le_two", "module": "GaiMua.Research.StandardConjectures.FermatRankTwo", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.FermatRankTwo.square_class_pos", "module": "GaiMua.Research.StandardConjectures.FermatRankTwo", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.FermatRankTwo.orth_pieces_pos", "module": "GaiMua.Research.StandardConjectures.FermatRankTwo", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.FermatRankTwo.pieces_nonvacuous", "module": "GaiMua.Research.StandardConjectures.FermatRankTwo", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Fujiki.q", "module": "GaiMua.Research.StandardConjectures.Fujiki", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Fujiki.I", "module": "GaiMua.Research.StandardConjectures.Fujiki", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Fujiki.Q", "module": "GaiMua.Research.StandardConjectures.Fujiki", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Fujiki.prim", "module": "GaiMua.Research.StandardConjectures.Fujiki", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Fujiki.inner_value", "module": "GaiMua.Research.StandardConjectures.Fujiki", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Fujiki.Q_closed", "module": "GaiMua.Research.StandardConjectures.Fujiki", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Fujiki.prim_value", "module": "GaiMua.Research.StandardConjectures.Fujiki", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Fujiki.fujiki_hodge", "module": "GaiMua.Research.StandardConjectures.Fujiki", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Fujiki.fujiki_nonvacuous", "module": "GaiMua.Research.StandardConjectures.Fujiki", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Fujiki.I_neg", "module": "GaiMua.Research.StandardConjectures.Fujiki", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Fujiki.Q_neg", "module": "GaiMua.Research.StandardConjectures.Fujiki", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Fujiki.prim_neg", "module": "GaiMua.Research.StandardConjectures.Fujiki", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Fujiki.I_ii00", "module": "GaiMua.Research.StandardConjectures.Fujiki", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Fujiki.fujiki_hodge_of_index", "module": "GaiMua.Research.StandardConjectures.Fujiki", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Fujiki.fujiki_hodge_full", "module": "GaiMua.Research.StandardConjectures.Fujiki", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.GMScalar.wt", "module": "GaiMua.Research.StandardConjectures.GMScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.GMScalar.mulLin", "module": "GaiMua.Research.StandardConjectures.GMScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.GMScalar.divLin", "module": "GaiMua.Research.StandardConjectures.GMScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.GMScalar.cvirt", "module": "GaiMua.Research.StandardConjectures.GMScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.GMScalar.pr", "module": "GaiMua.Research.StandardConjectures.GMScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.GMScalar.compl", "module": "GaiMua.Research.StandardConjectures.GMScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.GMScalar.tG", "module": "GaiMua.Research.StandardConjectures.GMScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.GMScalar.flags", "module": "GaiMua.Research.StandardConjectures.GMScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.GMScalar.tFl", "module": "GaiMua.Research.StandardConjectures.GMScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.GMScalar.nF", "module": "GaiMua.Research.StandardConjectures.GMScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.GMScalar.gF", "module": "GaiMua.Research.StandardConjectures.GMScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.GMScalar.T", "module": "GaiMua.Research.StandardConjectures.GMScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.GMScalar.alpha", "module": "GaiMua.Research.StandardConjectures.GMScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.GMScalar.corr", "module": "GaiMua.Research.StandardConjectures.GMScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.GMScalar.intY", "module": "GaiMua.Research.StandardConjectures.GMScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.GMScalar.tr1", "module": "GaiMua.Research.StandardConjectures.GMScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.GMScalar.tr2", "module": "GaiMua.Research.StandardConjectures.GMScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.GMScalar.trAmb", "module": "GaiMua.Research.StandardConjectures.GMScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.GMScalar.chi", "module": "GaiMua.Research.StandardConjectures.GMScalar", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.GMScalar.gm_scalar", "module": "GaiMua.Research.StandardConjectures.GMScalar", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.HermitianBlock.fro", "module": "GaiMua.Research.StandardConjectures.HermitianBlock", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.HermitianBlock.re_trace_mul_conjTranspose", "module": "GaiMua.Research.StandardConjectures.HermitianBlock", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.HermitianBlock.trace_blocks", "module": "GaiMua.Research.StandardConjectures.HermitianBlock", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.HermitianBlock.fro_nonneg", "module": "GaiMua.Research.StandardConjectures.HermitianBlock", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.HermitianBlock.fro_pos", "module": "GaiMua.Research.StandardConjectures.HermitianBlock", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.HermitianBlock.block_trace", "module": "GaiMua.Research.StandardConjectures.HermitianBlock", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.HermitianBlock.neg_of_indefinite", "module": "GaiMua.Research.StandardConjectures.HermitianBlock", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.HermitianBlock.block_law", "module": "GaiMua.Research.StandardConjectures.HermitianBlock", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.HermitianBlock.block_nonvacuous", "module": "GaiMua.Research.StandardConjectures.HermitianBlock", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.JoinPurity.herm_gram", "module": "GaiMua.Research.StandardConjectures.JoinPurity", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.JoinPurity.twisted_purity_hodge", "module": "GaiMua.Research.StandardConjectures.JoinPurity", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.JoinPurity.twisted_nonvacuous", "module": "GaiMua.Research.StandardConjectures.JoinPurity", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.LWorld.h_alg", "module": "GaiMua.Research.StandardConjectures.Kleiman", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.LWorld.Ckun", "module": "GaiMua.Research.StandardConjectures.Kleiman", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.LWorld.lagrange", "module": "GaiMua.Research.StandardConjectures.Kleiman", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.LWorld.eval_lagrange_self", "module": "GaiMua.Research.StandardConjectures.Kleiman", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.LWorld.eval_lagrange_other", "module": "GaiMua.Research.StandardConjectures.Kleiman", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.LWorld.aeval_on_eigenspace", "module": "GaiMua.Research.StandardConjectures.Kleiman", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.LWorld.B_imp_C", "module": "GaiMua.Research.StandardConjectures.Kleiman", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.domination_L", "module": "GaiMua.Research.StandardConjectures.Kleiman", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.finite_cover", "module": "GaiMua.Research.StandardConjectures.Kleiman", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.LatticeK3n.adj_unit", "module": "GaiMua.Research.StandardConjectures.LatticeK3n", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.LatticeK3n.lattice_modp", "module": "GaiMua.Research.StandardConjectures.LatticeK3n", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.LatticeK3n.lattice_nonvacuous", "module": "GaiMua.Research.StandardConjectures.LatticeK3n", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.sh_e0", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.sh_e1", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.P1_graded", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.sh_apply", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.se_apply", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.sf_apply", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.P1", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "abbrev", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.P1_B", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.P1_C", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.P1_H2", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.P1_H0", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.P1_Bdeg0", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.P1lean", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "abbrev", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.se_sf_ne", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.P1lean_not_B", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SA", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "abbrev", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.mk", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cp", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cq", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cr", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cs", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ext4", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cp_mul", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cq_mul", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cr_mul", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cs_mul", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cp_add", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cq_add", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cr_add", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cs_add", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cp_smul", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cq_smul", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cr_smul", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cs_smul", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cp_zero", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cq_zero", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cr_zero", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cs_zero", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cp_one", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cq_one", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cr_one", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cs_one", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cp_mk", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cq_mk", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cr_mk", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.cs_mk", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.sgr", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.mem_sgr", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.sgr_mul", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.sdeg", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Sring", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "abbrev", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.S", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "abbrev", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Sneg", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "abbrev", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Sring_prim1", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Sring_q1", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.S_hodge1", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Sneg_not_hodge1", "module": "GaiMua.Research.StandardConjectures.Models", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.MotiveBlocks.hodge_of_blocks", "module": "GaiMua.Research.StandardConjectures.MotiveBlocks", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.MotiveBlocks.center_polarization", "module": "GaiMua.Research.StandardConjectures.MotiveBlocks", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.MotiveBlocks.edge_center", "module": "GaiMua.Research.StandardConjectures.MotiveBlocks", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.MotiveBlocks.kron_sign_posDef", "module": "GaiMua.Research.StandardConjectures.MotiveBlocks", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.MotiveBlocks.epsR", "module": "GaiMua.Research.StandardConjectures.MotiveBlocks", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.MotiveBlocks.remark92", "module": "GaiMua.Research.StandardConjectures.MotiveBlocks", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.MotiveBlocks.epsR_cases", "module": "GaiMua.Research.StandardConjectures.MotiveBlocks", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.MotiveBlocks.cor95", "module": "GaiMua.Research.StandardConjectures.MotiveBlocks", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.MotiveBlocks.ancona_rank2", "module": "GaiMua.Research.StandardConjectures.MotiveBlocks", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.MotiveBlocks.blocks_nonvacuous", "module": "GaiMua.Research.StandardConjectures.MotiveBlocks", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.MotiveBlocks.ancona_nonvacuous", "module": "GaiMua.Research.StandardConjectures.MotiveBlocks", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.MotiveTorus.cayley_unitary", "module": "GaiMua.Research.StandardConjectures.MotiveTorus", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.MotiveTorus.commutes_of_cayley", "module": "GaiMua.Research.StandardConjectures.MotiveTorus", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.MotiveTorus.hodge_of_unitaries", "module": "GaiMua.Research.StandardConjectures.MotiveTorus", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.MotiveTorus.edge_torus", "module": "GaiMua.Research.StandardConjectures.MotiveTorus", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.MotiveTorus.tblock_of_noT", "module": "GaiMua.Research.StandardConjectures.MotiveTorus", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.MotiveTorus.torus_nonvacuous", "module": "GaiMua.Research.StandardConjectures.MotiveTorus", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Fujiki.blockT", "module": "GaiMua.Research.StandardConjectures.MukaiBridge", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Fujiki.formT", "module": "GaiMua.Research.StandardConjectures.MukaiBridge", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Fujiki.blockT_formT_apply", "module": "GaiMua.Research.StandardConjectures.MukaiBridge", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Fujiki.trace_blockT", "module": "GaiMua.Research.StandardConjectures.MukaiBridge", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Fujiki.hodge_type_of_bridge", "module": "GaiMua.Research.StandardConjectures.MukaiBridge", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Fujiki.S0", "module": "GaiMua.Research.StandardConjectures.MukaiBridge", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Fujiki.S0_symm", "module": "GaiMua.Research.StandardConjectures.MukaiBridge", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Fujiki.bridge_nonvacuous", "module": "GaiMua.Research.StandardConjectures.MukaiBridge", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ProductPieces.trace_pos", "module": "GaiMua.Research.StandardConjectures.ProductPieces", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ProductPieces.negdef_shift", "module": "GaiMua.Research.StandardConjectures.ProductPieces", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ProductPieces.trace_mul_vecMulVec", "module": "GaiMua.Research.StandardConjectures.ProductPieces", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ProductPieces.vecMulVec_mulVec'", "module": "GaiMua.Research.StandardConjectures.ProductPieces", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ProductPieces.dot_transpose", "module": "GaiMua.Research.StandardConjectures.ProductPieces", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ProductPieces.lefns_pos", "module": "GaiMua.Research.StandardConjectures.ProductPieces", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.PurityToeplitz.zpow_unit", "module": "GaiMua.Research.StandardConjectures.PurityToeplitz", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.PurityToeplitz.toeplitz_sum", "module": "GaiMua.Research.StandardConjectures.PurityToeplitz", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.PurityToeplitz.purity_gram", "module": "GaiMua.Research.StandardConjectures.PurityToeplitz", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.PurityToeplitz.purity_hodge", "module": "GaiMua.Research.StandardConjectures.PurityToeplitz", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.PurityToeplitz.lamImp", "module": "GaiMua.Research.StandardConjectures.PurityToeplitz", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.PurityToeplitz.gImp", "module": "GaiMua.Research.StandardConjectures.PurityToeplitz", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.PurityToeplitz.nogo_impure", "module": "GaiMua.Research.StandardConjectures.PurityToeplitz", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.PurityToeplitz.purity_nonvacuous", "module": "GaiMua.Research.StandardConjectures.PurityToeplitz", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.RSLKernel.selfadjoint_orth", "module": "GaiMua.Research.StandardConjectures.RSLKernel", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.RSLKernel.qf", "module": "GaiMua.Research.StandardConjectures.RSLKernel", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.RSLKernel.qf_symm", "module": "GaiMua.Research.StandardConjectures.RSLKernel", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.RSLKernel.qf_add_smul", "module": "GaiMua.Research.StandardConjectures.RSLKernel", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.RSLKernel.pd_of_psd_det", "module": "GaiMua.Research.StandardConjectures.RSLKernel", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.RSLKernel.qf_continuous", "module": "GaiMua.Research.StandardConjectures.RSLKernel", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.RSLKernel.qf_smul", "module": "GaiMua.Research.StandardConjectures.RSLKernel", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.RSLKernel.chamber_pos", "module": "GaiMua.Research.StandardConjectures.RSLKernel", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.RSLKernel.tl_all_g", "module": "GaiMua.Research.StandardConjectures.RSLKernel", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.RSLKernel.gram_complete", "module": "GaiMua.Research.StandardConjectures.RSLKernel", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.RSLKernel.cep", "module": "GaiMua.Research.StandardConjectures.RSLKernel", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.RSLKernel.chamber_nonvacuous", "module": "GaiMua.Research.StandardConjectures.RSLKernel", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.RSLTheory.binary_pd_of_det_pos", "module": "GaiMua.Research.StandardConjectures.RSLTheory", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.RSLTheory.wall_m1p2", "module": "GaiMua.Research.StandardConjectures.RSLTheory", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.RSLTheory.bit_by_hasse", "module": "GaiMua.Research.StandardConjectures.RSLTheory", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.RSLTheory.bit_nonvacuous", "module": "GaiMua.Research.StandardConjectures.RSLTheory", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.RSLTheory.leg_neg_one", "module": "GaiMua.Research.StandardConjectures.RSLTheory", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.RSLTheory.ogus_hasse", "module": "GaiMua.Research.StandardConjectures.RSLTheory", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.RSLTheory.binary_nonvacuous", "module": "GaiMua.Research.StandardConjectures.RSLTheory", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.RankOneTate.pos_of_no_real_root", "module": "GaiMua.Research.StandardConjectures.RankOneTate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.RankOneTate.rank_one_tate", "module": "GaiMua.Research.StandardConjectures.RankOneTate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.RankOneTate.orthogonal_odd_pm1", "module": "GaiMua.Research.StandardConjectures.RankOneTate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.RankOneTate.ht_of_square_class", "module": "GaiMua.Research.StandardConjectures.RankOneTate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.RankOneTate.rank_one_nonvacuous", "module": "GaiMua.Research.StandardConjectures.RankOneTate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ResidualCert.Derog", "module": "GaiMua.Research.StandardConjectures.ResidualCert", "kind": "structure", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ResidualCert.pow_mem_span", "module": "GaiMua.Research.StandardConjectures.ResidualCert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ResidualCert.derog_no_cyclic", "module": "GaiMua.Research.StandardConjectures.ResidualCert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ResidualCert.FrobBlind", "module": "GaiMua.Research.StandardConjectures.ResidualCert", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ResidualCert.frobBlind_pow", "module": "GaiMua.Research.StandardConjectures.ResidualCert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ResidualCert.Cert", "module": "GaiMua.Research.StandardConjectures.ResidualCert", "kind": "structure", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ResidualCert.residual_sound", "module": "GaiMua.Research.StandardConjectures.ResidualCert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ResidualCert.derogOne", "module": "GaiMua.Research.StandardConjectures.ResidualCert", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ResidualCert.coreExample", "module": "GaiMua.Research.StandardConjectures.ResidualCert", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ResidualCert.core_nonvacuous", "module": "GaiMua.Research.StandardConjectures.ResidualCert", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Rosati.aeval_conj", "module": "GaiMua.Research.StandardConjectures.RosatiWeil", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Rosati.aeval_transpose", "module": "GaiMua.Research.StandardConjectures.RosatiWeil", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Rosati.aeval_intertwine", "module": "GaiMua.Research.StandardConjectures.RosatiWeil", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Rosati.trace_mul_transpose_pos", "module": "GaiMua.Research.StandardConjectures.RosatiWeil", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Rosati.Frob", "module": "GaiMua.Research.StandardConjectures.RosatiWeil", "kind": "structure", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Rosati.rosati_weil", "module": "GaiMua.Research.StandardConjectures.RosatiWeil", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Rosati.AlgFrob", "module": "GaiMua.Research.StandardConjectures.RosatiWeil", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Rosati.ttpos_rosati", "module": "GaiMua.Research.StandardConjectures.RosatiWeil", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Rosati.frob2", "module": "GaiMua.Research.StandardConjectures.RosatiWeil", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Rosati.bExotic", "module": "GaiMua.Research.StandardConjectures.RosatiWeil", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Rosati.nogo_commutant", "module": "GaiMua.Research.StandardConjectures.RosatiWeil", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Rosati.projT", "module": "GaiMua.Research.StandardConjectures.RosatiWeil", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Rosati.projT_block", "module": "GaiMua.Research.StandardConjectures.RosatiWeil", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Rosati.selfBridge", "module": "GaiMua.Research.StandardConjectures.RosatiWeil", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Rosati.edge_rosati", "module": "GaiMua.Research.StandardConjectures.RosatiWeil", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Rosati.rosati_nonvacuous", "module": "GaiMua.Research.StandardConjectures.RosatiWeil", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ScalarB.scalar_B2", "module": "GaiMua.Research.StandardConjectures.ScalarB", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ScalarB.scalarB_nonvacuous", "module": "GaiMua.Research.StandardConjectures.ScalarB", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ScalarBridge.scalar_sign", "module": "GaiMua.Research.StandardConjectures.ScalarBridge", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ScalarBridge.scalar_bridge", "module": "GaiMua.Research.StandardConjectures.ScalarBridge", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ScalarBridge.scalar_nonvacuous", "module": "GaiMua.Research.StandardConjectures.ScalarBridge", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SectionB.B2_of_section", "module": "GaiMua.Research.StandardConjectures.SectionB", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SectionB.sectionB_nonvacuous", "module": "GaiMua.Research.StandardConjectures.SectionB", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraNogo.wedge", "module": "GaiMua.Research.StandardConjectures.ShimuraNogo", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraNogo.ad", "module": "GaiMua.Research.StandardConjectures.ShimuraNogo", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraNogo.ad_wedge", "module": "GaiMua.Research.StandardConjectures.ShimuraNogo", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraNogo.nogo_shimura", "module": "GaiMua.Research.StandardConjectures.ShimuraNogo", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraNogo.nogo_nonvacuous", "module": "GaiMua.Research.StandardConjectures.ShimuraNogo", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8.IsTLBlock", "module": "GaiMua.Research.StandardConjectures.ShimuraW8", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8.tlBlock_pos", "module": "GaiMua.Research.StandardConjectures.ShimuraW8", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8.IsUBlock", "module": "GaiMua.Research.StandardConjectures.ShimuraW8", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8.uBlock_pos", "module": "GaiMua.Research.StandardConjectures.ShimuraW8", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8.unitary_sign", "module": "GaiMua.Research.StandardConjectures.ShimuraW8", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8.block_pos_real", "module": "GaiMua.Research.StandardConjectures.ShimuraW8", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8.w8a_pos", "module": "GaiMua.Research.StandardConjectures.ShimuraW8", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8.w8b_pos", "module": "GaiMua.Research.StandardConjectures.ShimuraW8", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8.descent_real", "module": "GaiMua.Research.StandardConjectures.ShimuraW8", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8.w8_nonvacuous", "module": "GaiMua.Research.StandardConjectures.ShimuraW8", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8.w8a_nonvacuous", "module": "GaiMua.Research.StandardConjectures.ShimuraW8", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8E.cycle_congruence", "module": "GaiMua.Research.StandardConjectures.ShimuraW8E", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8E.g4_ne_zero", "module": "GaiMua.Research.StandardConjectures.ShimuraW8E", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8E.tlBlock_of_cycles", "module": "GaiMua.Research.StandardConjectures.ShimuraW8E", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8E.so24_form", "module": "GaiMua.Research.StandardConjectures.ShimuraW8E", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8E.so24_calibration", "module": "GaiMua.Research.StandardConjectures.ShimuraW8E", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8E.so24_pos", "module": "GaiMua.Research.StandardConjectures.ShimuraW8E", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8E.IsSOBlock", "module": "GaiMua.Research.StandardConjectures.ShimuraW8E", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8E.soBlock_pos", "module": "GaiMua.Research.StandardConjectures.ShimuraW8E", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8E.w8c_pos", "module": "GaiMua.Research.StandardConjectures.ShimuraW8E", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8E.w8a_cycles_pos", "module": "GaiMua.Research.StandardConjectures.ShimuraW8E", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8E.gram_pos", "module": "GaiMua.Research.StandardConjectures.ShimuraW8E", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8E.so24_nonvacuous", "module": "GaiMua.Research.StandardConjectures.ShimuraW8E", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8E.cycle_nonvacuous", "module": "GaiMua.Research.StandardConjectures.ShimuraW8E", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8H.IsPDBlock", "module": "GaiMua.Research.StandardConjectures.ShimuraW8H", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8H.pdBlock_pos", "module": "GaiMua.Research.StandardConjectures.ShimuraW8H", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8H.w8e_pos", "module": "GaiMua.Research.StandardConjectures.ShimuraW8H", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8H.sym2_pos", "module": "GaiMua.Research.StandardConjectures.ShimuraW8H", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8H.prod_two_add_pos", "module": "GaiMua.Research.StandardConjectures.ShimuraW8H", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8H.prod_two_sub_pos", "module": "GaiMua.Research.StandardConjectures.ShimuraW8H", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8H.so_series_pos", "module": "GaiMua.Research.StandardConjectures.ShimuraW8H", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8H.pd_nonvacuous", "module": "GaiMua.Research.StandardConjectures.ShimuraW8H", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.ShimuraW8H.so_series_nonvacuous", "module": "GaiMua.Research.StandardConjectures.ShimuraW8H", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SigCriterion.prodSubEquiv", "module": "GaiMua.Research.StandardConjectures.SigCriterion", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SigCriterion.finrank_subprod", "module": "GaiMua.Research.StandardConjectures.SigCriterion", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SigCriterion.exists_psd", "module": "GaiMua.Research.StandardConjectures.SigCriterion", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SigCriterion.sigNeg_prod", "module": "GaiMua.Research.StandardConjectures.SigCriterion", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SigCriterion.posDef_iff_sigNeg", "module": "GaiMua.Research.StandardConjectures.SigCriterion", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SigCriterion.transfer_sigNeg", "module": "GaiMua.Research.StandardConjectures.SigCriterion", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SignedPerm.flip2", "module": "GaiMua.Research.StandardConjectures.SignedPerm", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SignedPerm.signed_invariant", "module": "GaiMua.Research.StandardConjectures.SignedPerm", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SignedPerm.no_relation", "module": "GaiMua.Research.StandardConjectures.SignedPerm", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.eq_zero_of_weight_neg_two", "module": "GaiMua.Research.StandardConjectures.Sl2Unique", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.f_kills_of_invariant", "module": "GaiMua.Research.StandardConjectures.Sl2Unique", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.bracket_eq", "module": "GaiMua.Research.StandardConjectures.Sl2Unique", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.lambda_unique", "module": "GaiMua.Research.StandardConjectures.Sl2Unique", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.blk", "module": "GaiMua.Research.StandardConjectures.Sl2Unique", "kind": "abbrev", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.blk_mul", "module": "GaiMua.Research.StandardConjectures.Sl2Unique", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.blk_sub", "module": "GaiMua.Research.StandardConjectures.Sl2Unique", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.blk_smul", "module": "GaiMua.Research.StandardConjectures.Sl2Unique", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.blk_neg", "module": "GaiMua.Research.StandardConjectures.Sl2Unique", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.blk_ne_zero", "module": "GaiMua.Research.StandardConjectures.Sl2Unique", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.blk_triple", "module": "GaiMua.Research.StandardConjectures.Sl2Unique", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.lift", "module": "GaiMua.Research.StandardConjectures.Sl2Unique", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.lift_apply", "module": "GaiMua.Research.StandardConjectures.Sl2Unique", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.bracket_blk_lift", "module": "GaiMua.Research.StandardConjectures.Sl2Unique", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.lift_eq_zero", "module": "GaiMua.Research.StandardConjectures.Sl2Unique", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.intertwine_of_L", "module": "GaiMua.Research.StandardConjectures.Sl2Unique", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.sh", "module": "GaiMua.Research.StandardConjectures.Sl2Unique", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.se", "module": "GaiMua.Research.StandardConjectures.Sl2Unique", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.sf", "module": "GaiMua.Research.StandardConjectures.Sl2Unique", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.toLin'_mul", "module": "GaiMua.Research.StandardConjectures.Sl2Unique", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.std_triple", "module": "GaiMua.Research.StandardConjectures.Sl2Unique", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.lambda_unique_nonvacuous", "module": "GaiMua.Research.StandardConjectures.Sl2Unique", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.intertwine_nonvacuous", "module": "GaiMua.Research.StandardConjectures.Sl2Unique", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SpinorTate.jacobi_neg_of_mod", "module": "GaiMua.Research.StandardConjectures.SpinorTate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SpinorTate.exists_prime_nonsq", "module": "GaiMua.Research.StandardConjectures.SpinorTate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SpinorTate.pos_of_local_squares", "module": "GaiMua.Research.StandardConjectures.SpinorTate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SpinorTate.localInt", "module": "GaiMua.Research.StandardConjectures.SpinorTate", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SpinorTate.pos_of_local_squares_rat", "module": "GaiMua.Research.StandardConjectures.SpinorTate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SpinorTate.sign_by_square_class", "module": "GaiMua.Research.StandardConjectures.SpinorTate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SpinorTate.refl_wall", "module": "GaiMua.Research.StandardConjectures.SpinorTate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SpinorTate.spinor_transport", "module": "GaiMua.Research.StandardConjectures.SpinorTate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SpinorTate.odd_pow_of_sq_one", "module": "GaiMua.Research.StandardConjectures.SpinorTate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SpinorTate.type11_tate", "module": "GaiMua.Research.StandardConjectures.SpinorTate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SpinorTate.type11_nonvacuous", "module": "GaiMua.Research.StandardConjectures.SpinorTate", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.LWorld", "module": "GaiMua.Research.StandardConjectures.Statements", "kind": "structure", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.LWorld.Hdeg", "module": "GaiMua.Research.StandardConjectures.Statements", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.LWorld.B", "module": "GaiMua.Research.StandardConjectures.Statements", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.LWorld.Bdeg", "module": "GaiMua.Research.StandardConjectures.Statements", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.LWorld.Bfull", "module": "GaiMua.Research.StandardConjectures.Statements", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.LWorld.Bnum", "module": "GaiMua.Research.StandardConjectures.Statements", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.LWorld.toWeil", "module": "GaiMua.Research.StandardConjectures.Statements", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.LWorld.B_toWeil", "module": "GaiMua.Research.StandardConjectures.Statements", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.LWorld.B_imp_Bnum", "module": "GaiMua.Research.StandardConjectures.Statements", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.LWorld.B_iff_of_triple", "module": "GaiMua.Research.StandardConjectures.Statements", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.NRing", "module": "GaiMua.Research.StandardConjectures.Statements", "kind": "structure", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.NRing.prim", "module": "GaiMua.Research.StandardConjectures.Statements", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.NRing.q", "module": "GaiMua.Research.StandardConjectures.Statements", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.NRing.HodgeType", "module": "GaiMua.Research.StandardConjectures.Statements", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.NRing.HodgeAll", "module": "GaiMua.Research.StandardConjectures.Statements", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SummitG2", "module": "GaiMua.Research.StandardConjectures.Statements", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SummitG3", "module": "GaiMua.Research.StandardConjectures.Statements", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.SummitA4", "module": "GaiMua.Research.StandardConjectures.Statements", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.TLGram.G4", "module": "GaiMua.Research.StandardConjectures.TLGram", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.TLGram.Q4", "module": "GaiMua.Research.StandardConjectures.TLGram", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.TLGram.q4_ldl", "module": "GaiMua.Research.StandardConjectures.TLGram", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.TLGram.tl4_pos", "module": "GaiMua.Research.StandardConjectures.TLGram", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.TLGram.tl4_degenerate", "module": "GaiMua.Research.StandardConjectures.TLGram", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.TLGram.tl4_indefinite", "module": "GaiMua.Research.StandardConjectures.TLGram", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.TLGram.congr_signs", "module": "GaiMua.Research.StandardConjectures.TLGram", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.TLGram.tensor_pos", "module": "GaiMua.Research.StandardConjectures.TLGram", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.TLGram.tl4_nonvacuous", "module": "GaiMua.Research.StandardConjectures.TLGram", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.UnitaryModel.UModel", "module": "GaiMua.Research.StandardConjectures.UnitaryModel", "kind": "structure", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.UnitaryModel.unitary_model_pos", "module": "GaiMua.Research.StandardConjectures.UnitaryModel", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.UnitaryModel.glue", "module": "GaiMua.Research.StandardConjectures.UnitaryModel", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.UnitaryModel.pullback", "module": "GaiMua.Research.StandardConjectures.UnitaryModel", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.UnitaryModel.ofNonneg", "module": "GaiMua.Research.StandardConjectures.UnitaryModel", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.UnitaryModel.coef", "module": "GaiMua.Research.StandardConjectures.UnitaryModel", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.UnitaryModel.coef_spec", "module": "GaiMua.Research.StandardConjectures.UnitaryModel", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.UnitaryModel.herm_identity", "module": "GaiMua.Research.StandardConjectures.UnitaryModel", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.UnitaryModel.ofHermGram", "module": "GaiMua.Research.StandardConjectures.UnitaryModel", "kind": "def", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.UnitaryModel.twisted_via_model", "module": "GaiMua.Research.StandardConjectures.UnitaryModel", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.UnitaryModel.cm_via_model", "module": "GaiMua.Research.StandardConjectures.UnitaryModel", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.UnitaryModel.descent_via_model", "module": "GaiMua.Research.StandardConjectures.UnitaryModel", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.UnitaryModel.umodel_nonvacuous", "module": "GaiMua.Research.StandardConjectures.UnitaryModel", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Window.sigNeg_le_codim", "module": "GaiMua.Research.StandardConjectures.Window", "kind": "theorem", "axioms": null}
+{"name": "GaiMua.Research.StandardConjectures.Window.window_posDef", "module": "GaiMua.Research.StandardConjectures.Window", "kind": "theorem", "axioms": null}

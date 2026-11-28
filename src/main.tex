@@ -1,0 +1,83 @@
+% !TEX program = pdflatex
+%% Alien Hodge Motives and Grothendieck's Standard Conjectures. Levelt Splitting, Sign Reversal, and the Hodge-Type
+%% Conjecture for Non-CM Hypergeometric Motives. A research paper of the GAI-MUA programme (PLAN.md). pdfLaTeX only;
+%% ASCII source.
+\PassOptionsToPackage{unicode,bookmarksnumbered}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[11pt,a4paper]{amsart}
+\usepackage[a4paper,textwidth=132mm,hmarginratio=1:1,top=27mm,bottom=30mm,headheight=14pt,headsep=8mm,
+  footskip=11mm]{geometry}
+\usepackage{amsmath,amsthm,mathtools}
+\input{styles/ahm-fonts.tex}
+\usepackage{graphicx}
+\usepackage{booktabs,array,longtable}
+\usepackage{enumitem}
+\usepackage{xurl}
+\usepackage{xcolor}
+\usepackage{needspace}
+\usepackage{fancyhdr}
+\usepackage{tikz-cd}
+\usetikzlibrary{arrows.meta}
+\usepackage[font=small,labelfont=sc,labelsep=period,justification=justified,singlelinecheck=true,skip=6pt]{caption}
+\usepackage{hyperref}
+\usepackage{bookmark}
+\usepackage{aliascnt}
+\usepackage[nameinlink,capitalise,noabbrev]{cleveref}
+\input{generated/metadata.tex}
+\input{generated/data-summary.tex}
+\input{styles/ahm-header.tex}
+\input{styles/ahm-macros.tex}
+\crefname{mainthm}{Theorem}{Theorems}
+\crefname{ahmpart}{Part}{Parts}
+\crefname{hypothesis}{Hypothesis}{Hypotheses}
+\crefname{construction}{Construction}{Constructions}
+\crefname{conjecture}{Conjecture}{Conjectures}
+\crefname{observation}{Observation}{Observations}
+
+\begin{document}
+\AHMmaketitle{\input{front/abstract.tex}}
+\tableofcontents
+
+\input{parts/s01-introduction.tex}
+
+\AHMpart{part:dream}{Grothendieck's dream and the two summits}
+\input{parts/s02-motives.tex}
+\input{parts/s03-standard.tex}
+\input{parts/s04-frontier.tex}
+
+\AHMpart{part:ahm}{Alien Hodge Motives}
+\input{parts/s05-local.tex}
+\input{parts/s06-definition.tex}
+\input{parts/s06b-hermitian.tex}
+\input{parts/s06c-cm-square.tex}
+\input{parts/s07-walls.tex}
+\input{parts/s08-principles.tex}
+\input{parts/s09-nine.tex}
+
+\AHMpart{part:summit}{The fixed-point theorem}
+\input{parts/s10-levelt.tex}
+\input{parts/s11-proof.tex}
+\input{parts/s12-reversal.tex}
+\input{parts/s12b-k3type.tex}
+\input{parts/s12c-example.tex}
+\input{parts/s13-comparison.tex}
+\input{parts/s14-rank7.tex}
+\input{parts/s14b-walls.tex}
+
+\AHMpart{part:conj}{The Alien Hodge Conjectures and the two summits}
+\input{parts/s15-ahc1.tex}
+\input{parts/s16-ahc2.tex}
+\input{parts/s16b-evidence.tex}
+\input{parts/s17-open.tex}
+
+\appendix
+\bookmarksetup{startatroot}
+\crefalias{section}{appendix}\crefalias{subsection}{appendix}
+\addtocontents{toc}{\protect\addvspace{.9em}}
+\input{appendix/a-formal.tex}
+\input{appendix/b-data.tex}
+\input{appendix/c-inputs.tex}
+\input{appendix/d-certificates.tex}
+\input{front/declarations.tex}
+\input{generated/references.tex}
+\end{document}

@@ -1,0 +1,221 @@
+% Section 2. Grothendieck's dream: from the Weil conjectures to motives.
+\section{Motives: Grothendieck's dream}\label{sec:motives}
+
+This section recalls the origin of the standard conjectures in Grothendieck's programme. Its purpose is to fix the
+statements we shall need and to place the problem of positivity, which is the subject of the paper, where Grothendieck
+placed it.
+
+\subsection{The Weil conjectures}\label{ss:weil}
+Let $X$ be a smooth projective variety of dimension $n$ over the field $\Fq$ with $q$ elements, and let $N_m$ be the
+number of its points over $\F_{q^m}$. In 1949 Weil conjectured that the zeta function
+$Z(X,t)=\exp\bigl(\sum_{m\ge1}N_m t^m/m\bigr)$ is a rational function, that it satisfies a functional equation under
+$t\mapsto q^{-n}t^{-1}$, that it factors as an alternating product of polynomials $P_0,\dots,P_{2n}$ whose inverse roots
+are algebraic integers of absolute value $q^{i/2}$ for $P_i$, and that the degrees of the $P_i$ are the Betti numbers of
+a lift to characteristic zero when there is one \cite{Weil1949}. For curves he had proved the analogue of the Riemann
+hypothesis in 1948, by an argument that rests on the positivity of an intersection form on the surface $C\times C$, or
+equivalently of the Rosati involution on the Jacobian \cite{Weil1948}.
+
+Weil's conjectures suggested a cohomology theory for varieties over finite fields, with coefficients in a field of
+characteristic zero, in which the Frobenius endomorphism would act and satisfy a Lefschetz fixed-point formula. Dwork
+proved rationality by $p$-adic analysis \cite{Dwork1960}. Grothendieck, with Artin and Verdier, constructed $\ell$-adic
+\'etale cohomology \cite{SGA4}, which gives rationality and the functional equation; he also proposed crystalline
+cohomology, later constructed by Berthelot \cite{Berthelot1974}, as the theory for $\ell=p$. In his Bombay lecture he
+summarised what remained to be proved: that the polynomials $P_i(t)$ have integral coefficients independent of $\ell$,
+and that the inverse roots of $P_i$ have absolute value $q^{i/2}$ \cite[\S1, p.~194]{Grothendieck1969}.
+
+Positivity was the guide. Mattuck and Tate observed that Weil's inequality for curves follows from the
+Castelnuovo--Severi inequality on $C\times C$ \cite{MattuckTate1958}, and Grothendieck showed that it follows from the
+Hodge index theorem for surfaces, which holds in every characteristic \cite{Grothendieck1958}. Serre proved the
+analogue of the Riemann hypothesis for compact K\"ahler manifolds: if an endomorphism $f$ satisfies $f^*\xi=q\xi$ for a
+K\"ahler class $\xi$, the eigenvalues of $f^*$ on $H^i$ have absolute value $q^{i/2}$ \cite{Serre1960}. His argument
+uses the Hodge--Riemann relations on primitive cohomology. Grothendieck's plan was to supply, over any field, the two
+inputs of Serre's argument: a hard Lefschetz theorem whose inverse is algebraic, and a positivity statement for
+algebraic classes. These are the standard conjectures.
+
+\subsection{Positivity for curves}\label{ss:curves}
+The argument for curves contains, in the simplest case, every element of the later programme: a correspondence, an
+intersection form, and a positivity statement for it. We recall it in the form given by Mattuck, Tate and Grothendieck
+\cite{MattuckTate1958,Grothendieck1958}.
+
+\begin{theorem}[Weil]\label{thm:weil-curves}
+Let $C$ be a smooth projective geometrically connected curve of genus $g$ over $\Fq$, and $N=\#C(\Fq)$. Then
+$\abs{N-q-1}\le2g\sqrt q$.
+\end{theorem}
+
+\begin{proof}
+On the surface $C\times C$ over $\Fqbar$ let $\Delta$ be the diagonal and $\Gamma$ the graph of the $q$-power Frobenius $F$. For a
+divisor $D$ put $d_1(D)=D\cdot(\{x\}\times C)$ and $d_2(D)=D\cdot(C\times\{x\})$. The Hodge index theorem on $C\times C$, applied
+to the orthogonal projection of $D$ away from the span of the classes of the two fibres, gives the Castelnuovo--Severi
+inequality
+\[
+  D^2\le2\,d_1(D)\,d_2(D).
+\]
+One has $d_1(\Delta)=d_2(\Delta)=1$, $d_1(\Gamma)=1$ and $d_2(\Gamma)=q$, since $F$ has degree $q$; $\Delta^2=2-2g$ by adjunction,
+$\Gamma^2=q(2-2g)$, and $\Delta\cdot\Gamma=N$, the fixed points of $F$ being the rational points, each with multiplicity one
+because $dF=0$. For $D=r\Delta+s\Gamma$ with $r,s\in\Z$ the inequality reads
+\[
+  r^2(2-2g)+2rsN+s^2q(2-2g)\le2(r+s)(r+qs),
+\]
+that is, $g\,r^2-(N-q-1)\,rs+gq\,s^2\ge0$. A binary quadratic form that is nonnegative on $\Z^2$ is nonnegative on $\R^2$, so
+its discriminant is nonpositive: $(N-q-1)^2\le4g^2q$.
+\end{proof}
+
+Applied to the extensions $\F_{q^m}$, the theorem gives the Riemann hypothesis for $C$: the inverse roots of $P_1$ have
+absolute value $q^{1/2}$. The proof is a positivity statement on the algebraic classes of a surface; it is the Hodge-type
+conjecture for divisors, where it is a theorem. Grothendieck's standard conjecture of Hodge type asks for the same
+positivity for cycles of all codimensions, where no analogue of the index theorem is known.
+
+\subsection{Weil cohomology theories}\label{ss:weil-cohomology}
+Let $k$ be an algebraically closed field and $K$ a field of characteristic zero. Following Kleiman \cite{Kleiman1968}, a
+\emph{Weil cohomology theory} with coefficients in $K$ is a contravariant functor $X\mapsto H^*(X)$ from smooth projective
+varieties over $k$ to graded-commutative finite-dimensional $K$-algebras, satisfying:
+\begin{enumerate}[label=\textup{(W\arabic*)},leftmargin=3em]
+\item \emph{Poincar\'e duality}: for $X$ connected of dimension $n$, $H^i(X)=0$ outside $0\le i\le2n$, there is a trace
+  isomorphism $H^{2n}(X)\simeq K$, and the cup product $H^i(X)\times H^{2n-i}(X)\to K$ is perfect;
+\item \emph{K\"unneth formula}: $H^*(X\times Y)\simeq H^*(X)\otimes H^*(Y)$ through the two projections;
+\item \emph{cycle class map}: group homomorphisms $\cl\colon\CH^i(X)\to H^{2i}(X)$, compatible with pull-back, with
+  products and with the K\"unneth isomorphism, and sending the class of a point to the trace generator;
+\item \emph{weak Lefschetz}: for a smooth hyperplane section $Y\subset X$, restriction $H^i(X)\to H^i(Y)$ is an isomorphism
+  for $i<n-1$ and injective for $i=n-1$;
+\item \emph{hard Lefschetz}: for the class $\xi$ of a hyperplane section, $L^{n-i}\colon H^i(X)\to H^{2n-i}(X)$ is an
+  isomorphism for $i\le n$.
+\end{enumerate}
+The $\ell$-adic cohomology $H^*(X_k,\Ql)$ with $\ell$ prime to the characteristic is a Weil cohomology \cite{SGA4}, the
+hard Lefschetz theorem being Deligne's \cite{Deligne1980}; crystalline cohomology tensored with the fraction field of
+$W(k)$ satisfies the axioms for varieties defined over finite fields, hard Lefschetz included, by Berthelot's
+construction and the theorem of Katz and Messing \cite{Berthelot1974,KatzMessing1974}; Betti and de Rham cohomology are Weil
+cohomologies over $\C$. Through a Weil cohomology, a correspondence $\gamma\in\CH^n(X\times X)_\Q$ acts on $H^*(X)$ by
+$x\mapsto p_{2*}(p_1^*x\cup\cl\gamma)$, and the Lefschetz fixed-point formula expresses the intersection number of $\gamma$
+with the diagonal as the alternating sum of the traces of this action on the $H^i$. Applied to the graph of the Frobenius
+endomorphism of a variety over $\Fq$, it gives the rationality of the zeta function and its expression
+\[
+  Z(X,t)=\prod_{i=0}^{2n}\det\bigl(1-tF\mid H^i(X_{\Fqbar})\bigr)^{(-1)^{i+1}},
+\]
+in which the polynomials $P_i(t)=\det(1-tF\mid H^i)$ are the factors predicted by Weil.
+
+\subsection{Many cohomologies, one motive}\label{ss:many}
+The construction of $\ell$-adic cohomology produced not one theory but one for each prime $\ell$ different from the
+characteristic, to which crystalline cohomology added one for $\ell=p$, and, over a field of characteristic zero,
+the Betti and de Rham theories. In \emph{R\'ecoltes et Semailles} Grothendieck described the motive as what these
+theories have in common:
+``Par ce terme, j'entends sugg\'erer qu'il s'agit du `motif commun' (ou de la `raison commune') sous-jacent \`a cette
+multitude d'invariants cohomologiques diff\'erents associ\'es \`a la vari\'et\'e'' \cite[Promenade, \S16, p.~62]{GrothendieckRS}
+(by this term he meant the common motif, or common reason, underlying the many cohomological invariants of a variety).
+He described the cohomology theories by a musical image: ``Ces diff\'erentes th\'eories cohomologiques seraient comme
+autant de d\'eveloppements th\'ematiques diff\'erents, chacun dans le `tempo', dans la `clef' et dans le `mode' (`majeur' ou
+`mineur') qui lui est propre, d'un m\^eme `motif de base'\,'' \cite[Promenade, \S16, p.~62]{GrothendieckRS}, each theory a
+development of one basic theme, in its own tempo, key and mode. The motive would then be the finest of these
+incarnations:
+``Ainsi, le motif associ\'e \`a une vari\'et\'e alg\'ebrique constituerait l'invariant cohomologique `ultime', `par
+excellence', dont tous les autres (associ\'es aux diff\'erentes th\'eories cohomologiques possibles) se d\'eduiraient,
+comme autant d'`incarnations' musicales, ou de `r\'ealisations' diff\'erentes'' \cite[Promenade, \S16,
+p.~62]{GrothendieckRS}. The word \emph{r\'ealisation} has remained: the Betti, de Rham, $\ell$-adic and crystalline
+cohomologies of a variety are the realisations of its motive.
+
+The earliest written occurrence of the word in this sense is in a letter to Serre of 16 August 1964
+\cite{GrothendieckSerre2001}: ``I call a `motif' over $k$ something like an $\ell$-adic cohomology group of an
+algebraic scheme over $k$, but considered as independent of $\ell$, and with its `integral' structure, or, let us say
+for the moment `$\Q$' structure, deduced from the theory of algebraic cycles'' (quoted and translated in
+\cite[note~11]{Milne2009}). In the same letter Grothendieck wrote that he could not yet define the abelian category of
+motives, although he was beginning to have a precise ``yoga'' for it \cite[note~11]{Milne2009}.
+
+\subsection{Pure motives}\label{ss:pure}
+Let $k$ be a field and $\sim$ an adequate equivalence relation on algebraic cycles: rational, homological for a fixed
+Weil cohomology, or numerical. For smooth projective varieties $X$ and $Y$ over $k$, with $X$ of pure dimension $d$, the
+correspondences of degree $r$ from $X$ to $Y$ are the classes $\CH^{d+r}_\sim(X\times Y)_\Q$, composed by the usual
+formula. The category of pure motives over $k$ for $\sim$ has as objects the triples $(X,p,m)$ with $p$ an idempotent
+correspondence of degree zero on $X$ and $m\in\Z$, and as morphisms $(X,p,m)\to(Y,q,m')$ the correspondences
+$q\circ f\circ p$ with $f$ of degree $m'-m$. It is additive, pseudo-abelian and has a tensor product; the realisations
+are functors to graded vector spaces. This construction is due to Grothendieck; early published accounts are Manin's
+\cite{Manin1968}, Kleiman's \cite{Kleiman1968} and Demazure's \cite{Demazure1971}.
+
+Two properties were expected and are not known in general. The first is that the category for numerical equivalence be
+abelian and semisimple; Jannsen proved this unconditionally \cite{Jannsen1992}, by an argument that avoids the standard
+conjectures entirely. The second is that the realisations be exact and faithful functors on it, which requires that
+homological and numerical equivalence coincide, and that the K\"unneth components of the diagonal, and with them the
+grading, be algebraic. These are exactly the properties that the standard conjectures were designed to supply. Andr\'e
+constructed an unconditional category of ``motivated'' motives by adjoining the inverse Lefschetz operators formally
+\cite{Andre1996}; Deligne's theory of absolute Hodge cycles gives another substitute for abelian varieties
+\cite{Deligne1982}. Neither proves the conjectures.
+
+\subsection{The Tannakian expectation}\label{ss:tannakian}
+The expected structure of the category of pure motives is that of a Tannakian category \cite{Saavedra1972,DeligneMilne1982}:
+a rigid abelian tensor category with a fibre functor, equivalent to the category of representations of an affine group
+scheme, the \emph{motivic Galois group}. Each Weil cohomology would be a fibre functor, and the comparison isomorphisms
+between them would be the statement that they are fibre functors of one and the same category. For numerical motives
+the standard conjectures supply exactly the missing pieces of this structure:
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.2em]
+\item the category is abelian and semisimple, by Jannsen's theorem \cite{Jannsen1992};
+\item if the K\"unneth projectors are algebraic (conjecture $C$), the grading by degree is algebraic, and the commutativity
+  constraint can be modified by the sign of the grading, so that the rank of every object becomes nonnegative, a
+  necessary condition for a Tannakian category in characteristic zero;
+\item if numerical and homological equivalence coincide (conjecture $D$), a Weil cohomology defines a fibre functor on
+  numerical motives;
+\item the Hodge-type conjecture provides a \emph{polarisation} of the Tannakian category in the sense of Saavedra Rivano
+  \cite{Saavedra1972}, a system of positive symmetric forms compatible with tensor products, which over $\C$ is the
+  polarisation of Hodge structures.
+\end{enumerate}
+In this picture the Hodge-type conjecture is not an isolated statement about signs. It asserts that the positivity
+familiar from Hodge theory is a structure of the motive itself, visible in every realisation. Over a finite field, where
+there is no Hodge structure, it is the only source of such positivity, and the theory of the present paper is an attempt
+to locate it in the realisations that do exist.
+
+\subsection{The heart within the heart}\label{ss:heart}
+In the \emph{Promenade} that opens \emph{R\'ecoltes et Semailles}, Grothendieck gave the section on motives the title
+``Les motifs -- ou le c{\oe}ur dans le c{\oe}ur'' \cite[Promenade, \S16, p.~59]{GrothendieckRS}: the motives, or the
+heart within the heart. He regarded the standard conjectures as the core of the motivic theme, and wrote of the key
+phenomena isolated in them: ``Et les quelques ph\'enom\`enes-clef d\'egages dans les conjectures standard
+peuvent \^etre vus comme formant une sorte de quintessence ultime du th\`eme motivique, comme le `souffle' vital de ce
+th\`eme subtil entre tous, de ce `c{\oe}ur dans le c{\oe}ur' de la g\'eom\'etrie nouvelle'' \cite[Promenade, \S16,
+p.~61]{GrothendieckRS} (the transcription reads \emph{d\'egages}). He added that the conjectures follow naturally from
+the yoga of motives and give in turn a way to construct it: ``Qu'il me suffise de dire que les `conjectures standard'
+d\'ecoulent le plus naturellement du monde de ce yoga des motifs'' \cite[Promenade, \S16, p.~63]{GrothendieckRS}, and
+conversely: ``En m\^eme temps elles fournissent un principe d'approche pour une des constructions en forme possibles de la
+notion de motif'' \cite[Promenade, \S16, p.~63]{GrothendieckRS}. In
+the Bombay lecture he put the same thought in the language of 1968: the proof of the two conjectures ``would yield
+results going considerably further than Weil's conjectures. They would form the basis of the so-called `theory of
+motives' which is a systematic theory of `arithmetic properties' of algebraic varieties, as embodied in their groups of
+classes of cycles for numerical equivalence'' \cite[p.~198]{Grothendieck1969}.
+
+He did not regard them as new: ``These are not really new, and they were worked out about three years ago
+independently by Bombieri and myself'' \cite[p.~193]{Grothendieck1969}. And he did not regard them as remote. Of the
+Lefschetz conjecture he wrote: ``I have an idea of a possible approach to Conjecture~$B$, which relies in turn on certain
+unsolved geometric questions, and which should be settled in any case'' \cite[p.~197]{Grothendieck1969}. In 1985
+he still described them as ``l'une des deux questions les plus fondamentales qui se posent en g\'eom\'etrie
+alg\'ebrique'' \cite[Promenade, \S16, p.~63]{GrothendieckRS}, the other being resolution of singularities.
+
+\subsection{Weights and Hodge structures}\label{ss:weights}
+Two structures on cohomology, available in different settings, express the expected properties of motives. Over a
+finite field, the theorem of Deligne gives the \emph{weights}: the eigenvalues of Frobenius on $H^i$ are $q$-Weil numbers of
+weight $i$ \cite{Deligne1974}, and more generally on the cohomology of any variety they define an increasing weight
+filtration \cite{Deligne1980}. Over $\C$, Hodge theory gives the Hodge decomposition and, for smooth projective varieties,
+the polarisation by the Hodge--Riemann bilinear relations. The weights are an arithmetic shadow of the grading of motives;
+the polarisation is the archimedean shadow of the positivity that the Hodge-type conjecture asks for.
+
+The two structures do not meet directly. A variety over a number field has both, at different places, and the comparison
+theorems of $p$-adic Hodge theory relate the Hodge filtration of de Rham cohomology over a $p$-adic field to the Frobenius
+of the crystalline cohomology of the reduction; Mazur's theorem \cite{Mazur1973} is the first instance, asserting that the
+Newton polygon of Frobenius lies above the Hodge polygon. What the Hodge-type conjecture asks over a finite field is a
+polarisation without a Hodge structure. This paper proposes that the Newton polygon, which is the part of the Hodge
+structure that survives the passage to a finite field, carries the signs of this polarisation (\cref{def:nh-sign}).
+
+\subsection{Absolute Hodge cycles and motivated cycles}\label{ss:absolute}
+Two constructions replace the algebraic cycles of the definition of motives by classes known to behave well, and thereby
+obtain unconditional categories. Deligne defines \emph{absolute Hodge cycles} on varieties over fields of characteristic
+zero, classes in the product of all realisations that are compatible with all comparison isomorphisms and conjugations,
+and proves that on abelian varieties every Hodge class is absolute Hodge \cite{Deligne1982}. Andr\'e defines
+\emph{motivated cycles}, the classes obtained from algebraic cycles by the operations of the theory together with the
+inverse Lefschetz operators, proves that the resulting category of motives is semisimple and Tannakian, and shows that
+motivated cycles are absolute Hodge \cite{Andre1996}; in these categories the analogue of $B$ holds by construction. Both constructions achieve the structural goals of the theory of
+motives by enlarging the class of morphisms, and neither says anything about the positivity of the intersection form on
+algebraic cycles in positive characteristic, which is the subject of this paper.
+
+\subsection{The road not taken}\label{ss:road}
+Deligne proved the Riemann hypothesis for varieties over finite fields in 1974 \cite{Deligne1974} and its
+generalisation to sheaves in 1980 \cite{Deligne1980}. His proof uses the cohomological formalism of \cite{SGA4}, the
+theory of Lefschetz pencils and their monodromy, and Rankin's squaring trick; it does not use the standard conjectures,
+and it does not prove them. Grothendieck's own road, in which the Riemann hypothesis follows from $B(X)$ and
+$\Hdg(X\times X)$ by Serre's argument \cite[\S4, Remark~2, p.~197]{Grothendieck1969}, has not been completed, and
+the category of pure motives over a finite field remains conditional on it. The positivity of the intersection form on
+algebraic classes, which Weil used for curves, which Serre used in K\"ahler geometry, and which Grothendieck made into a
+conjecture, is the problem to which the rest of this paper is devoted.

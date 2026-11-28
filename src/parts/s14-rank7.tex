@@ -1,0 +1,147 @@
+% Section 14. The frontier in rank seven.
+\section{The frontier in rank seven}\label{sec:rank7}
+
+\subsection{The four motives}\label{ss:rank7-worlds}
+By \cref{prop:scan} there are four symmetric hypergeometric data of rank seven and weight four, up to the exchange of
+$\alpha$ and $\beta$. \Cref{tab:rank7} lists them in the normalisation of the scan, with the Levelt splitting
+$M_{\mathrm B}=S_{\mathrm B}\oplus R_{\mathrm B}$ of the Betti realisation into eigenspaces of ranks three and four, given by
+diagonal representatives of the invariant form.
+
+\begin{table}[ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}cll@{}}
+\toprule
+& parameters $\alpha$; $\beta$ & Hodge numbers\\\midrule
+0 & $0^5,1/3,2/3$;\ \ $1/6,(1/2)^5,5/6$ & $(2,1,1,1,2)$\\
+1 & $0^3,1/10,3/10,7/10,9/10$;\ \ $1/5,2/5,(1/2)^3,3/5,4/5$ & $(2,1,1,1,2)$\\
+2 & $0,(1/3)^3,(2/3)^3$;\ \ $(1/6)^3,1/2,(5/6)^3$ & $(1,1,3,1,1)$\\
+3 & $0,1/10,1/6,3/10,7/10,5/6,9/10$;\ \ $1/5,1/3,2/5,1/2,3/5,2/3,4/5$ &
+  $(2,1,1,1,2)$\\
+\bottomrule
+\end{tabular}
+
+\medskip
+\begin{tabular}{@{}clllc@{}}
+\toprule
+& $S_{\mathrm B}$ & $R_{\mathrm B}$ & signature of $R_{\mathrm B}$ & $F_R$\\\midrule
+0 & $\form{85,17,85}$ & $\form{1,51,-2,-51}$ & $(2,2)$ & $\Q(\sqrt2)$\\
+1 & $\form{7,7,7}$ & $\form{1,42,-1,-105}$ & $(2,2)$ & $\Q(\sqrt{10})$\\
+2 & $\form{1,-1,-2}$ & $\form{1,3,1,6}$ & $(4,0)$ & $\Q(\sqrt2)$\\
+3 & $\form{34,510,510}$ & $\form{1,255,-30,-255}$ & $(2,2)$ & $\Q(\sqrt{30})$\\
+\bottomrule
+\end{tabular}
+\caption{The symmetric hypergeometric motives of rank seven and weight four, their Levelt splitting, and the discriminant
+field $F_R=\Q(\sqrt{d(R_{\mathrm B})})$ of the rank-four block.}\label{tab:rank7}
+\end{table}
+
+The Levelt involution exists in all four cases, and its two eigenspaces are orthogonal. In contrast with rank five, the
+blocks are not both definite. For data $0$, $1$, $3$, of Hodge type $(2,1,1,1,2)$ and Betti signature $(5,2)$, the block
+$S_{\mathrm B}$ is positive definite and $R_{\mathrm B}$ has signature $(2,2)$; for datum $2$, of Hodge type $(1,1,3,1,1)$,
+$R_{\mathrm B}$ is positive definite and $S_{\mathrm B}$ has signature $(1,2)$. The argument of \cref{sec:proof} applies to
+pieces of rank at most three with known invariants, and the block $R$ of rank four is not of this kind: its finite
+invariants do not determine its signature (\cref{prop:blind}), and its Hasse invariants as a sum of Frobenius blocks are
+not global.
+
+\subsection{The discriminant field and the walls}\label{ss:rank7-walls}
+At a good prime $q$, let $\lambda_S=\det(\phi|S_\ell)$, the eigenvalue of $\phi$ on the Tate line of $S$. The determinant of
+$\phi$ on the whole motive is $\lambda_S\det(\phi|R_\ell)$, and it is the sign of the functional equation. By
+\cref{lem:antipalindromic}, when $\det(\phi|R_\ell)=-1$ the block $R$ contains two potentially Tate lines $L_+$ and $L_-$,
+and the Tate part of the motive is $L_S\oplus L_+\oplus L_-$, a wall of rank three.
+
+\begin{observation}\label{obs:rank7}
+For each of the four data, the exact characteristic polynomials of Frobenius at the primes listed in \cref{app:data}
+are consistent with
+\[
+  \det(\phi|R_\ell)=\chi_{F_R}(q),
+\]
+the quadratic character of the discriminant field. More precisely: at every computed prime with $\chi_{F_R}(q)=1$ the
+Tate multiplicity of the motive is one, which forces $\det(\phi|R_\ell)=1$; at every computed prime with $\chi_{F_R}(q)=-1$
+the Tate multiplicity is three and the three eigenvalues $\pm1$ are not all equal, which is consistent with
+$\det(\phi|R_\ell)=-1$ but does not determine it, since the eigenvalues $\pm1$ cannot be attributed to $S$ and $R$ from
+the characteristic polynomial alone.
+\end{observation}
+
+The primes in question are, for data $0$ to $3$: $13$, $6$, $12$ and $2$ primes at which the sign of the functional
+equation is determined by the computed power sums, of which $6$, $3$, $5$ and $0$ have $\chi_{F_R}(q)=1$ (\cref{tab:rank7-data}).
+For datum $3$ the two computed primes $q=31$ and $q=61$ both have $\chi_{F_R}(q)=-1$; at $q=31$ the eigenvalues $\pm1$ are
+$1,-1,-1$, and the observation holds there only if $\lambda_S=-1$. Principle~8 in rank four is therefore an observation and
+not a theorem. Saito's theorem \cite{Saito1994} concerns the determinant on the whole middle cohomology of a variety,
+with the de Rham discriminant; it does not apply blockwise to a summand cut out by a correspondence, and the Betti
+discriminant of a block need not agree with the de Rham one.
+
+\subsection{One bit}\label{ss:rank7-bit}
+At a prime where $\det(\phi|R_\ell)=-1$, write $R_\ell=L_+\oplus L_-\oplus U$ with $U$ a binary non-Tate block. Since $R_{\mathrm
+B}$ has positive determinant in all four cases, \cref{prop:same-sign} applies: algebraic classes on $L_+$ and $L_-$ have
+the same sign. The line $L_S$ is decided by \cref{prop:line}, which only uses that $S_{\mathrm B}$ is definite; this holds for
+data $0$, $1$, $3$. At such a prime, therefore, the Tate part is decided up to one sign, the common sign of the algebraic classes on
+$L_+$ and $L_-$, and by \cref{thm:anchor} one algebraic class of known sign on $L_+\oplus L_-$ would decide it. Without such a
+class, the finite local data are blind (\cref{prop:blind}).
+
+An anchor could come from a cycle on the special fibre that lifts to characteristic zero as an algebraic cycle, whose
+sign is then fixed by the Hodge--Riemann relations on the lift, or from a correspondence with a motive whose Tate part is
+already decided. When $R$ has real multiplication by a real quadratic field $F$, the two lines would be the traces of one
+$F$-line and the missing sign would be the sign at one real place of $F$ (\cref{lem:trace-form}). The exact computations
+show that $R$ does not have real multiplication by a fixed field: the discriminant of the quadratic factor of the trace
+polynomial on $R$ varies with~$q$. The relevant quadratic field is the discriminant field $F_R$, which governs the
+determinant and not a multiplication.
+
+\subsection{An example}\label{ss:rank7-example}
+Take datum $0$ of \cref{tab:rank7} at $q=13$, where $\chi_{F_R}(13)=\bigl(\frac{2}{13}\bigr)=-1$. The exact characteristic polynomial
+of the normalised Frobenius on the fibre at $t=-1$ is
+\[
+  (x-1)^2(x+1)\Bigl(x^2+\tfrac{6}{13}x+1\Bigr)\Bigl(x^2+\tfrac{334}{169}x+1\Bigr).
+\]
+The factor $U$ with trace $-\frac6{13}$, of $13$-adic valuation $-1$, has Newton slopes $1$ and $3$; the factor $W$ with trace
+$-\frac{334}{169}$ has slopes $0$ and $4$. Each of $S$ and $R$ contains one of them: $S$ has rank three, and its Tate part
+has rank at most one at a prime where its transcendental plane is not potentially Tate, while $R$ has rank four and its
+Tate part has even rank. Mazur's inequality on each summand, with the Hodge polygons $(0,2,4)$ for $S$ and $(0,1,3,4)$ for
+$R$, allows both attributions, $W\subset S$ and $U\subset R$, or $U\subset S$ and $W\subset R$, and the characteristic
+polynomial does not decide between them. Nor does it decide how the eigenvalues $1,1,-1$ are distributed: either
+$\lambda_S=1$ and the Tate plane $\Tate(R)$ is $L_+\oplus L_-$, which is the prediction $\det(\phi|R_\ell)=\chi_{F_R}(13)=-1$; or
+$\lambda_S=-1$ and $\phi=1$ on $\Tate(R)$. This is why \cref{obs:rank7} is an observation.
+
+Two conclusions hold in every case. First, the line $L_S$ of $S$ is decided: $S_{\mathrm B}\simeq\form{85,17,85}$ is positive
+definite with $d_S\equiv17$, and the complement of $L_S$ in $S_\ell$ is a non-Tate binary block, so \cref{prop:line} applies
+and the square class of an algebraic class on $L_S$ is $17(4-t^2)$, with $t$ the trace of that block. As
+$4-t_W^2=\frac{2^7\cdot3\cdot7}{13^4}$ and $4-t_U^2=\frac{2^7\cdot5}{13^2}$, this is $17\cdot42\equiv714$ or $17\cdot10=170$, positive in
+both cases. Second, if $\Tate(R)=L_+\oplus L_-$, its square class is $d(R_{\mathrm B})$ times that of the non-Tate block of $R$,
+namely $2\cdot10\equiv5$ or $2\cdot42\equiv21$, positive in both cases, so by \cref{prop:same-sign} algebraic classes on $L_+$
+and $L_-$ have the same sign. Nothing in the local data at $\ell\ne13$ fixes that sign: $\Tate(R)$ is cut out of $R_\ell$ by
+Frobenius, not by a correspondence over $\Q$, and its Hasse invariants depend on the unknown hermitian class of the
+non-Tate block of $R_\ell$. This is the one bit of \cref{ss:rank7-bit}, at one prime.
+
+\subsection{The four data one by one}\label{ss:rank7-each}
+For the three data of Hodge type $(2,1,1,1,2)$ the Betti realisation has signature $(5,2)$: by \eqref{eq:hr-sign} the
+types $(4,0)+(0,4)$ contribute four positive directions, $(3,1)+(1,3)$ two negative ones, and $(2,2)$ one positive. The
+splitting puts a positive definite part of rank three into $S$ and a part of signature $(2,2)$ into $R$. As Hodge
+structures, $S$ is then of type $(4,0)+(2,2)+(0,4)$ and $R$ of type $(4,0)+(3,1)+(1,3)+(0,4)$, by the same argument as in
+\cref{prop:split}. The part $S$ behaves as in rank five: at a prime where the transcendental plane of $S$ is not potentially
+Tate, its Tate line is decided by \cref{prop:line}. The part $R$ contains both a plane of type $(4,0)+(0,4)$ and one of type
+$(3,1)+(1,3)$, and is not split further by any algebraic correspondence that we know.
+
+For the datum of Hodge type $(1,1,3,1,1)$ the roles are exchanged: $R$ is positive definite of rank four, and $S$ has
+signature $(1,2)$. As $R$ is definite, it is of type $(4,0)+(2,2)+(0,4)$ with $h^{2,2}=2$, and $S$ of type
+$(3,1)+(2,2)+(1,3)$. At a prime where $\det(\phi|R_\ell)=-1$, the Tate part of $R$ contains $L_+\oplus L_-$, of positive
+discriminant, and \cref{prop:same-sign} applies; the line of $S$, however, is no longer decided by its square class alone,
+since $S$ is indefinite.
+
+In all four cases the Hodge structure of $R$ has $h^{4,0}=1$, so $R$ contains a transcendental part whose reduction
+cannot be entirely Tate at a prime where it is ordinary.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}cll@{}}
+\toprule
+datum & $\chi_{F_R}(q)=1$: Tate multiplicity $1$ & $\chi_{F_R}(q)=-1$: Tate multiplicity $3$\\\midrule
+0 & $7,31,73,79,103,127$ & $13,19,37,43,61,67,139$\\
+1 & $31,41,71$ & $11,61,101$\\
+2 & $7,31,73,97,127$ & $13,19,37,43,61,67,139$\\
+3 & none & $31,61$\\
+\bottomrule
+\end{tabular}
+\caption{The rank-seven data: the computed primes at which the sign of the functional equation is determined, sorted by
+the value of the character of the discriminant field.}\label{tab:rank7-data}
+\end{table}

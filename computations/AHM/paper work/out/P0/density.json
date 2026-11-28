@@ -1,0 +1,1986 @@
+{
+ "H2": {
+  "ell": 3,
+  "bad": [
+   2
+  ],
+  "rows": [
+   {
+    "q": 5,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 - 34*x/25 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 + 6*x/5 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 7,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 + 30*x/49 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 11,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 + 42*x/121 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 13,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 + 62*x/169 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 - 10*x/13 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 17,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 + 478*x/289 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 + 30*x/17 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 19,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 + 522*x/361 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 23,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 - 930*x/529 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 29,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 - 1282*x/841 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 - 42*x/29 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 31,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 5,
+    "W_factors": [],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": true,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 37,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 - 2338*x/1369 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 + 70*x/37 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 41,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 + 2462*x/1681 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 - 18*x/41 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 43,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 + 3690*x/1849 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 47,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 + 190*x/2209 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 53,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 - 2018*x/2809 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 - 90*x/53 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 59,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 + 5162*x/3481 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 61,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 - 6658*x/3721 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 + 22*x/61 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 67,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 + 2250*x/4489 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 71,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 - 6882*x/5041 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 73,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 + 10558*x/5329 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 + 110*x/73 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 79,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 + 318*x/6241 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 83,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 + 13130*x/6889 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 89,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 + 15358*x/7921 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 + 78*x/89 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 97,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 - 3682*x/9409 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 - 130*x/97 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   }
+  ],
+  "characters": [
+   -24,
+   -8,
+   -4,
+   -3,
+   8,
+   12,
+   24
+  ],
+  "witnesses_W": {
+   "-24": [
+    13,
+    17,
+    19,
+    23,
+    37,
+    41,
+    43,
+    47,
+    61,
+    67,
+    71,
+    89
+   ],
+   "-8": [
+    5,
+    7,
+    13,
+    23,
+    29,
+    37,
+    47,
+    53,
+    61,
+    71,
+    79
+   ],
+   "-4": [
+    7,
+    11,
+    19,
+    23,
+    43,
+    47,
+    59,
+    67,
+    71,
+    79,
+    83
+   ],
+   "-3": [
+    5,
+    11,
+    17,
+    23,
+    29,
+    41,
+    47,
+    53,
+    59,
+    71,
+    83,
+    89
+   ],
+   "8": [
+    5,
+    11,
+    13,
+    19,
+    29,
+    37,
+    43,
+    53,
+    59,
+    61,
+    67,
+    83
+   ],
+   "12": [
+    5,
+    7,
+    17,
+    19,
+    29,
+    41,
+    43,
+    53,
+    67,
+    79,
+    89
+   ],
+   "24": [
+    7,
+    11,
+    13,
+    17,
+    37,
+    41,
+    59,
+    61,
+    79,
+    83,
+    89
+   ]
+  },
+  "witnesses_C": {
+   "-24": [
+    13,
+    17,
+    37,
+    41,
+    61,
+    89
+   ],
+   "-8": [
+    5,
+    13,
+    29,
+    37,
+    53,
+    61
+   ],
+   "-3": [
+    5,
+    17,
+    29,
+    41,
+    53,
+    89
+   ],
+   "8": [
+    5,
+    13,
+    29,
+    37,
+    53,
+    61
+   ],
+   "12": [
+    5,
+    17,
+    29,
+    41,
+    53,
+    89
+   ],
+   "24": [
+    13,
+    17,
+    37,
+    41,
+    61,
+    89
+   ]
+  },
+  "T": [
+   31
+  ],
+  "C_not_tate_at_inert": [],
+  "unclassified": [],
+  "all_cases_excluded": true
+ },
+ "S33": {
+  "ell": 5,
+  "bad": [
+   2,
+   3
+  ],
+  "rows": [
+   {
+    "q": 7,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 - 26*x/49 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 11,
+    "how": "phi^2 over F_{q^2}",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 - 21794*x/14641 + 1",
+      "mult": 1,
+      "slope": 4
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 13,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 - 14*x/169 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 + 10*x/13 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 17,
+    "how": "phi^2 over F_{q^2}",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 - 146558*x/83521 + 1",
+      "mult": 1,
+      "slope": 4
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 + 322*x/289 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 19,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 + 434*x/361 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 23,
+    "how": "phi^2 over F_{q^2}",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 + 503038*x/279841 + 1",
+      "mult": 1,
+      "slope": 4
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 29,
+    "how": "phi^2 over F_{q^2}",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 - 895838*x/707281 + 1",
+      "mult": 1,
+      "slope": 4
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 + 82*x/841 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 31,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 - 1850*x/961 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 37,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 - 1442*x/1369 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 + 70*x/37 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 41,
+    "how": "phi^2 over F_{q^2}",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 - 498878*x/2825761 + 1",
+      "mult": 1,
+      "slope": 4
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 - 3038*x/1681 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 43,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 - 910*x/1849 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 47,
+    "how": "phi^2 over F_{q^2}",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 + 12478*x/4879681 + 1",
+      "mult": 1,
+      "slope": 4
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 53,
+    "how": "phi^2 over F_{q^2}",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 + 15006562*x/7890481 + 1",
+      "mult": 1,
+      "slope": 4
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 + 2482*x/2809 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 61,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 - 6146*x/3721 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 + 22*x/61 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 67,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 - 5134*x/4489 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 73,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 + 7522*x/5329 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 - 110*x/73 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 79,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 - 11834*x/6241 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 97,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 + 8002*x/9409 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 + 130*x/97 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   }
+  ],
+  "characters": [
+   -120,
+   -40,
+   -24,
+   -20,
+   -15,
+   -8,
+   -4,
+   -3,
+   5,
+   8,
+   12,
+   24,
+   40,
+   60,
+   120
+  ],
+  "witnesses_W": {
+   "-120": [
+    7,
+    19,
+    41,
+    53,
+    61,
+    73,
+    97
+   ],
+   "-40": [
+    17,
+    29,
+    31,
+    43,
+    61,
+    67,
+    73,
+    79,
+    97
+   ],
+   "-24": [
+    13,
+    17,
+    19,
+    23,
+    37,
+    41,
+    43,
+    47,
+    61,
+    67
+   ],
+   "-20": [
+    11,
+    13,
+    17,
+    19,
+    31,
+    37,
+    53,
+    73,
+    79,
+    97
+   ],
+   "-15": [
+    7,
+    11,
+    13,
+    29,
+    37,
+    41,
+    43,
+    67,
+    73,
+    97
+   ],
+   "-8": [
+    7,
+    13,
+    23,
+    29,
+    31,
+    37,
+    47,
+    53,
+    61,
+    79
+   ],
+   "-4": [
+    7,
+    11,
+    19,
+    23,
+    31,
+    43,
+    47,
+    67,
+    79
+   ],
+   "-3": [
+    11,
+    17,
+    23,
+    29,
+    41,
+    47,
+    53
+   ],
+   "5": [
+    7,
+    13,
+    17,
+    23,
+    37,
+    43,
+    47,
+    53,
+    67,
+    73,
+    97
+   ],
+   "8": [
+    11,
+    13,
+    19,
+    29,
+    37,
+    43,
+    53,
+    61,
+    67
+   ],
+   "12": [
+    7,
+    17,
+    19,
+    29,
+    31,
+    41,
+    43,
+    53,
+    67,
+    79
+   ],
+   "24": [
+    7,
+    11,
+    13,
+    17,
+    31,
+    37,
+    41,
+    61,
+    79
+   ],
+   "40": [
+    7,
+    11,
+    17,
+    19,
+    23,
+    29,
+    47,
+    61,
+    73,
+    97
+   ],
+   "60": [
+    13,
+    19,
+    23,
+    29,
+    31,
+    37,
+    41,
+    47,
+    73,
+    79,
+    97
+   ],
+   "120": [
+    11,
+    23,
+    31,
+    41,
+    43,
+    47,
+    53,
+    61,
+    67,
+    73,
+    79,
+    97
+   ]
+  },
+  "witnesses_C": {
+   "-120": [
+    41,
+    53,
+    61,
+    73,
+    97
+   ],
+   "-40": [
+    17,
+    29,
+    61,
+    73,
+    97
+   ],
+   "-24": [
+    13,
+    17,
+    37,
+    41,
+    61
+   ],
+   "-20": [
+    13,
+    17,
+    37,
+    53,
+    73,
+    97
+   ],
+   "-15": [
+    13,
+    29,
+    37,
+    41,
+    73,
+    97
+   ],
+   "-8": [
+    13,
+    29,
+    37,
+    53,
+    61
+   ],
+   "-3": [
+    17,
+    29,
+    41,
+    53
+   ],
+   "5": [
+    13,
+    17,
+    37,
+    53,
+    73,
+    97
+   ],
+   "8": [
+    13,
+    29,
+    37,
+    53,
+    61
+   ],
+   "12": [
+    17,
+    29,
+    41,
+    53
+   ],
+   "24": [
+    13,
+    17,
+    37,
+    41,
+    61
+   ],
+   "40": [
+    17,
+    29,
+    61,
+    73,
+    97
+   ],
+   "60": [
+    13,
+    29,
+    37,
+    41,
+    73,
+    97
+   ],
+   "120": [
+    41,
+    53,
+    61,
+    73,
+    97
+   ]
+  },
+  "T": [],
+  "C_not_tate_at_inert": [],
+  "unclassified": [],
+  "all_cases_excluded": true
+ },
+ "S3": {
+  "ell": 5,
+  "bad": [
+   2,
+   3
+  ],
+  "rows": [
+   {
+    "q": 7,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 + 34*x/49 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 - 2*x/7 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 11,
+    "how": "phi^2 over F_{q^2}",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 - 23618*x/14641 + 1",
+      "mult": 1,
+      "slope": 4
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 13,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 - 290*x/169 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 + 22*x/13 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 17,
+    "how": "phi^2 over F_{q^2}",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 - 126722*x/83521 + 1",
+      "mult": 1,
+      "slope": 4
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 19,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 - 134*x/361 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 - 26*x/19 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 23,
+    "how": "phi^2 over F_{q^2}",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 + 327358*x/279841 + 1",
+      "mult": 1,
+      "slope": 4
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 29,
+    "how": "phi^2 over F_{q^2}",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 - 147938*x/707281 + 1",
+      "mult": 1,
+      "slope": 4
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 31,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 + 898*x/961 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 + 46*x/31 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 37,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 - 2690*x/1369 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 - 26*x/37 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 41,
+    "how": "phi^2 over F_{q^2}",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 + 4663486*x/2825761 + 1",
+      "mult": 1,
+      "slope": 4
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 43,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 - 2726*x/1849 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 + 22*x/43 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 47,
+    "how": "phi^2 over F_{q^2}",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 + 5290366*x/4879681 + 1",
+      "mult": 1,
+      "slope": 4
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 53,
+    "how": "phi^2 over F_{q^2}",
+    "cyclotomic_degree": 3,
+    "W_factors": [
+     {
+      "factor": "x**2 + 9560926*x/7890481 + 1",
+      "mult": 1,
+      "slope": 4
+     }
+    ],
+    "C_factors": [],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": true,
+    "inert_in_K": true
+   },
+   {
+    "q": 61,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 + 670*x/3721 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 - 74*x/61 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 67,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 - 2630*x/4489 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 - 122*x/67 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 73,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 + 7294*x/5329 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 + 46*x/73 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 79,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 + 12226*x/6241 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 + 142*x/79 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   },
+   {
+    "q": 97,
+    "how": "phi over F_q",
+    "cyclotomic_degree": 1,
+    "W_factors": [
+     {
+      "factor": "x**2 + 18142*x/9409 + 1",
+      "mult": 1,
+      "slope": 2
+     }
+    ],
+    "C_factors": [
+     {
+      "factor": "x**2 - 2*x/97 + 1",
+      "mult": 1,
+      "slope": 1
+     }
+    ],
+    "other": [],
+    "W_pot_tate": false,
+    "C_pot_tate": false,
+    "inert_in_K": false
+   }
+  ],
+  "characters": [
+   -120,
+   -40,
+   -24,
+   -20,
+   -15,
+   -8,
+   -4,
+   -3,
+   5,
+   8,
+   12,
+   24,
+   40,
+   60,
+   120
+  ],
+  "witnesses_W": {
+   "-120": [
+    7,
+    19,
+    41,
+    53,
+    61,
+    73,
+    97
+   ],
+   "-40": [
+    17,
+    29,
+    31,
+    43,
+    61,
+    67,
+    73,
+    79,
+    97
+   ],
+   "-24": [
+    13,
+    17,
+    19,
+    23,
+    37,
+    41,
+    43,
+    47,
+    61,
+    67
+   ],
+   "-20": [
+    11,
+    13,
+    17,
+    19,
+    31,
+    37,
+    53,
+    73,
+    79,
+    97
+   ],
+   "-15": [
+    7,
+    11,
+    13,
+    29,
+    37,
+    41,
+    43,
+    67,
+    73,
+    97
+   ],
+   "-8": [
+    7,
+    13,
+    23,
+    29,
+    31,
+    37,
+    47,
+    53,
+    61,
+    79
+   ],
+   "-4": [
+    7,
+    11,
+    19,
+    23,
+    31,
+    43,
+    47,
+    67,
+    79
+   ],
+   "-3": [
+    11,
+    17,
+    23,
+    29,
+    41,
+    47,
+    53
+   ],
+   "5": [
+    7,
+    13,
+    17,
+    23,
+    37,
+    43,
+    47,
+    53,
+    67,
+    73,
+    97
+   ],
+   "8": [
+    11,
+    13,
+    19,
+    29,
+    37,
+    43,
+    53,
+    61,
+    67
+   ],
+   "12": [
+    7,
+    17,
+    19,
+    29,
+    31,
+    41,
+    43,
+    53,
+    67,
+    79
+   ],
+   "24": [
+    7,
+    11,
+    13,
+    17,
+    31,
+    37,
+    41,
+    61,
+    79
+   ],
+   "40": [
+    7,
+    11,
+    17,
+    19,
+    23,
+    29,
+    47,
+    61,
+    73,
+    97
+   ],
+   "60": [
+    13,
+    19,
+    23,
+    29,
+    31,
+    37,
+    41,
+    47,
+    73,
+    79,
+    97
+   ],
+   "120": [
+    11,
+    23,
+    31,
+    41,
+    43,
+    47,
+    53,
+    61,
+    67,
+    73,
+    79,
+    97
+   ]
+  },
+  "witnesses_C": {
+   "-120": [
+    7,
+    19,
+    61,
+    73,
+    97
+   ],
+   "-40": [
+    31,
+    43,
+    61,
+    67,
+    73,
+    79,
+    97
+   ],
+   "-24": [
+    13,
+    19,
+    37,
+    43,
+    61,
+    67
+   ],
+   "-20": [
+    13,
+    19,
+    31,
+    37,
+    73,
+    79,
+    97
+   ],
+   "-15": [
+    7,
+    13,
+    37,
+    43,
+    67,
+    73,
+    97
+   ],
+   "-8": [
+    7,
+    13,
+    31,
+    37,
+    61,
+    79
+   ],
+   "-4": [
+    7,
+    19,
+    31,
+    43,
+    67,
+    79
+   ],
+   "5": [
+    7,
+    13,
+    37,
+    43,
+    67,
+    73,
+    97
+   ],
+   "8": [
+    13,
+    19,
+    37,
+    43,
+    61,
+    67
+   ],
+   "12": [
+    7,
+    19,
+    31,
+    43,
+    67,
+    79
+   ],
+   "24": [
+    7,
+    13,
+    31,
+    37,
+    61,
+    79
+   ],
+   "40": [
+    7,
+    19,
+    61,
+    73,
+    97
+   ],
+   "60": [
+    13,
+    19,
+    31,
+    37,
+    73,
+    79,
+    97
+   ],
+   "120": [
+    31,
+    43,
+    61,
+    67,
+    73,
+    79,
+    97
+   ]
+  },
+  "T": [],
+  "C_not_tate_at_inert": [],
+  "unclassified": [],
+  "all_cases_excluded": true
+ }
+}

@@ -1,0 +1,251 @@
+% Section 1. The introduction: the problem, the three main theorems, the method, the boundary of the claims.
+\section{Introduction}\label{sec:intro}
+
+\subsection{The standard conjectures and their two summits}\label{ss:intro-summits}
+In 1968, at the Bombay colloquium on algebraic geometry, Grothendieck stated two conjectures on algebraic cycles
+``which arose from an attempt at understanding the conjectures of Weil'' on the zeta functions of algebraic
+varieties \cite[p.~193]{Grothendieck1969}. The first, of Lefschetz type, asserts that the operator $\Lambda$ of
+Hodge theory, the inverse of the hard Lefschetz isomorphism, is induced by an algebraic correspondence; the second, of
+Hodge type, asserts that the intersection form on primitive algebraic classes satisfies the sign conditions that the
+Hodge--Riemann bilinear relations impose in characteristic zero. Grothendieck saw them as the foundation of the
+``so-called `theory of motives'\,'' and called their proof, alongside resolution of singularities, ``the most urgent
+task in algebraic geometry'' \cite[p.~198]{Grothendieck1969}. Deligne's proof of the Weil conjectures
+\cite{Deligne1974} took another road, and the standard conjectures remain open.
+
+In characteristic zero the Hodge-type conjecture is a theorem of Hodge theory, and the Lefschetz conjecture~$B$ implies
+all the others. In positive characteristic the Hodge-type conjecture holds for divisors by the Hodge index theorem
+\cite{Grothendieck1958}, so for varieties of dimension at most three it is known, and the first open case is that of
+cycles of codimension two on fourfolds. For $B$ the first open case is already in dimension three
+(\cref{ss:known}); the two problems on which this paper concentrates meet on fourfolds, in the middle degree:
+\begin{itemize}[leftmargin=2.2em]
+\item[(G)] the \emph{geometric summit}: the conjecture $B(X)$ for smooth projective fourfolds $X$ over $\C$, which asks
+  for the \emph{existence} of algebraic cycles on $X\times X$ realising $\Lambda$;
+\item[(A)] the \emph{arithmetic summit}: the conjecture $\Hdg(X)$ in codimension two for smooth projective fourfolds
+  $X$ over $\Fqbar$, which asks for the \emph{positivity} of the intersection form on algebraic classes in $H^4$.
+\end{itemize}
+\Cref{sec:standard} states both precisely and recalls why the cases of lower dimension are settled. The known cases
+of~(A) are, in substance, of abelian or K3 type: abelian fourfolds \cite{Ancona2021}, squares and powers of K3
+surfaces \cite{ItoItoKoshikawa2025}, squares and powers of certain abelian varieties
+\cite{Koshikawa2024,Agugliaro2025,Agugliaro2026}, Hermitian varieties \cite{Harashita2026}, and the reduction modulo
+four of the signature for varieties with CM lifts \cite{AnconaMarmora2025}. \Cref{sec:frontier} surveys this
+frontier, and that of~(G).
+
+\subsection{Alien Hodge Motives}\label{ss:intro-ahm}
+Over a finite field the Betti realisation is absent, and with it the archimedean source of positivity. What remains is
+a system of quadratic spaces: for every prime $\ell\neq q$ the $\ell$-adic realisation with its cup product, and at $q$
+the crystalline realisation with its Frobenius. Hilbert's reciprocity law ties their local invariants together, and the
+missing archimedean invariant is the sign that the Hodge-type conjecture predicts. The theory of this paper begins from
+one observation: for a Frobenius block of a motive over $\Fq$, the sign that the conjecture requires is \emph{not} the
+sign that the block carries on a Betti lift. It is the sign that the block would carry if its Hodge filtration were its
+Newton filtration. A block of Newton slopes $0$ and $w$ behaves as a Hodge structure of type $(w,0)+(0,w)$; a block of
+slope $w/2$ behaves as one of type $(w/2,w/2)$, of positive sign. We call this sign the \emph{Newton--Hodge sign} of
+the block.
+
+An \emph{Alien Hodge Motive} $\MotAH$ (\cref{def:ahm}) is the system formed by the local quadratic and hermitian spaces of all
+Frobenius blocks of a motive over $\Fq$, its algebraic classes, its Newton--Hodge signs, and isometries between blocks
+of different motives place by place, which need not come from correspondences. When these isometries are induced by
+algebraic correspondences, and the mixed structure is trivial, it is a classical motive with additional data. The word
+\emph{alien} records the origin of the sign: it is read from the Frobenius at $q$, a structure foreign to the Betti
+lift. \Cref{part:ahm} develops the local--global arithmetic of these objects; \cref{part:summit} applies it.
+
+\subsection{The main theorems}\label{ss:intro-main}
+For multisets $\alpha=(\alpha_1,\dots,\alpha_n)$ and $\beta=(\beta_1,\dots,\beta_n)$ of rational numbers, disjoint
+modulo~$\Z$ and defined over $\Q$ (each stable modulo~$\Z$ under $x\mapsto kx$ for every integer $k$ prime to the
+denominators), let $\hyp(\alpha;\beta\mid t)$ be the hypergeometric motive
+over $\Q(t)$ \cite{BeukersHeckman1989,Katz1990,BCM2015,RobertsRV2022}. When $\beta\equiv\alpha+\tfrac12$ modulo~$\Z$,
+the inversion $t\mapsto 1/t$ exchanges the local monodromies at $0$ and~$\infty$ up to a quadratic twist, and its
+fixed point $t=-1$ carries an extra symmetry. We consider the three data
+\begin{equation}\label{eq:worlds}
+\begin{aligned}
+\Hone&=\hyp\bigl(\tfrac12,\tfrac12,\tfrac12,\tfrac12,\tfrac12;\ 0,0,0,0,0\bigr),\\
+\Sthreethree&=\hyp\bigl(\tfrac13,\tfrac13,\tfrac12,\tfrac23,\tfrac23;\ 0,\tfrac16,\tfrac16,\tfrac56,\tfrac56\bigr),\\
+\Sthree&=\hyp\bigl(\tfrac13,\tfrac12,\tfrac12,\tfrac12,\tfrac23;\ 0,0,0,\tfrac16,\tfrac56\bigr),
+\end{aligned}
+\end{equation}
+specialised at $t=-1$. Each is a motive of rank~$5$ and weight~$4$ with Hodge numbers $(1,1,1,1,1)$, so that
+$h^{4,0}=1$. For $\Hone$ a model is the double cover
+\[
+  \Xm:\quad y^2=x_1x_2x_3x_4(1-x_1)(1-x_2)(1-x_3)(1-x_4)(1+x_1x_2x_3x_4),
+\]
+and the involution $\sigma(x,y)=(1/x_1,\dots,1/x_4,\;y/(x_1x_2x_3x_4)^2)$ is a birational involution of $\Xm$ over
+$\Q$. We write $K_\Mot$ for $\Q(i)$, $\Q(i)$, $\Q(\sqrt{-3})$ according as $\Mot$ is $\Hone$, $\Sthreethree$, $\Sthree$.
+The geometric inputs are collected in \cref{hyp:geometric}: a smooth projective model of the family with an algebraic
+projector onto the hypergeometric summand, the algebraicity of the inversion symmetry at $t=-1$, and integrality at good
+primes. For $\Hone$ the involution is the explicit map above; for $\Sthreethree$ and $\Sthree$ its existence is assumed.
+
+\begin{mainthm}[The fixed-point theorem]\label{thm:A}
+Let $\Mot$ be one of $\Hone$, $\Sthreethree$, $\Sthree$ at $t=-1$, realised as a summand $eH^4(X)$ of a smooth
+projective fourfold $X$ over $\Q$ as in \cref{hyp:geometric}. There are a finite set $E$ of primes and a set $T$ of
+primes of natural density zero such that, for every prime $q\notin E\cup T$ and every prime $\ell\neq q$, the following
+hold.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.2em]
+\item The intersection form is positive definite on the $\Q$-space of codimension-two cycles on $X_{\Fqbar}$,
+  projected by $e$, modulo numerical equivalence.
+\item The classes of these cycles in $e\,\Het^4(X_{\Fqbar},\Ql(2))$ lie in an orthogonal sum $L\oplus C$, where $L$ is a
+  line and $C$ has rank two, and they lie in $L$ unless $q$ is inert in $K_\Mot$.
+\item The Betti form on the rank-two part $C_{\mathrm B}$ of $M_{\mathrm B}$ is negative definite, whereas every
+  algebraic class in $C$ that is not numerically trivial has positive self-intersection.
+\end{enumerate}
+The proof uses neither the Tate conjecture nor a lifting of $X$ with complex multiplication. For $\Hone$ the only prime
+$q$ with $5\le q\le97$ in $T$ is $q=31$; for $\Sthreethree$ and $\Sthree$ no computed prime $q\le97$ lies in~$T$.
+\end{mainthm}
+\lean{AlienHodgeNode1.node1_hr,AlienHodgeWorlds.world_hr,AlienHodgeTheory.summand_hr_split,AlienHodgeTheory.summand_hr_inert,AlienHodgeTheory.alien_sign_flip}
+
+The set $T$ is the set of primes at which the transcendental plane $W$ of the definite block, or the CM plane $C$ at a
+prime split in $K_\Mot$, has a Frobenius of finite order. That it has density zero (\cref{thm:density}) follows from the
+Chebotarev density theorem for $\ell$-adic Lie groups in Serre's form \cite{Serre1981}, once the image of Galois on $S$
+is shown not to be finite, unipotent or dihedral, which we do by exact computation at finitely many primes. The
+statement concerns cycles modulo numerical equivalence, which is the form of the Hodge-type conjecture proved in the
+cases of \cite{Ancona2021} and \cite{Koshikawa2024} (\cref{rem:numerical}). The
+finite set $E$ consists of $2$ and $3$, the primes of bad reduction of the model, the primes at which the integral
+structures of \cref{hyp:geometric} fail, and the primes dividing a positive rational constant $c$ that compares the cup
+product with the invariant form of Beukers and Heckman (\cref{prop:cup}).
+
+\begin{mainthm}[Local--global principles]\label{thm:B}
+Let $B$ be a Tate block of a motive over $\Fq$, $q$ a power of an odd prime $p$, whose $\ell$-adic realisations for $\ell\neq p$ are the
+localisations of one rational quadratic space.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.2em]
+\item \textup{(Sign law in rank two.)} If $B$ has rank two and its $\ell$-adic realisations are those of a definite
+  form $\form{a,b}$ of sign $s$, with $p\nmid ab$, then an algebraic class of $B$ of self-intersection $r\ne0$
+  satisfies $r>0$ if and only if $\hilb{r}{-ab}{p}=s$.
+\item \textup{(Decidability.)} If the rational quadratic space of algebraic classes of $B$ has rank at most three and,
+  at every finite place, the local invariants of a positive definite rational form, then it is positive definite. In
+  rank four the finite local invariants do not determine the signature.
+\item \textup{(One sign.)} At a wall of rank four whose Tate part is a sum of two lines of discriminant $\delta>0$, the
+  algebraic classes on the two lines have the same sign; one class of known sign decides the block.
+\end{enumerate}
+\end{mainthm}
+\lean{AlienHodgePrinciples.rank2_sign_law,AlienHodgePrinciples.decide_le3,AlienHodgePrinciples.blind_rank4,AlienHodgeDiscriminant.rank4_wall_bit,AlienHodgeOverF.anchor_principle}
+
+Part (i) is a Hodge parity rule in the sense of Ancona \cite{Ancona2021} and Ancona--Marmora \cite{AnconaMarmora2025},
+stated class by class. When $s=-1$, the block is of Betti type $(3,1)+(1,3)$, and the rule says that an algebraic class
+is positive exactly when its $p$-adic symbol is that of a non-neutral plane; Ogus's theory of supersingular K3
+crystals \cite{Ogus1979} supplies this symbol, and that is the mechanism of \cref{thm:A}(iii). For a motive of rank two
+over a $p$-adic ring of integers whose two-dimensional Tate part is spanned by algebraic classes, the same reversal of
+sign is contained in Ancona's Theorem~8.1 \cite{Ancona2021}; part~(i) gives it one class at a time, so that it applies
+when only some of the Tate classes are known to be algebraic.
+
+\begin{mainthm}[The Alien Hodge Conjectures]\label{thm:C}
+Let \AHCI{} and \AHCII{} be the conjectures stated in \cref{sec:ahc1,sec:ahc2}.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.2em]
+\item \AHCI{} for a fourfold $X$ over $\Fqbar$ implies $\Hdg(X)$ in codimension two.
+\item \AHCII{} for a smooth projective fourfold $X$ over $\C$ implies $B(X)$.
+\item Part \textup{(a)} of \AHCI{}, together with the Tate conjecture, implies $\Hdg$ on every Tate block of rank at
+  most three.
+\item At a wall point of a fourfold with a lift at which the alien parity of \cref{sec:walls} holds, the Tate
+  conjecture and $\Hdg$ on the Tate part imply part \textup{(a)} of \AHCI{} for the transcendental block; so
+  \AHCI{}\textup{(a)} cannot fail there unless one of them fails.
+\item \Cref{thm:A} proves \AHCI{} for the block $C$ of each of the three motives \eqref{eq:worlds}.
+\end{enumerate}
+\end{mainthm}
+\lean{AlienHodge.asl_hr,AlienHodgeII.pos_of_blocks,AlienHodge.lambda_of_blocks,AlienHodgeII.lambda_diag,AlienHodge.ahc_of_tate_hr,AlienHodgeII.hr_iff_ahc_local}
+
+Parts (i) and (ii) are formal: the conjectures are formulated so that the summits follow from them by linear algebra,
+and we do not present these implications as deep. The content of \AHCI{} lies in its part~(a), a local--global
+statement about realisations that makes no reference to algebraic cycles; parts (iii)--(v) are what we can prove about
+it. We write the two conjectures with their numerals throughout: the abbreviation AHC alone is not used, since in the
+literature it denotes Deligne's conjecture that Hodge classes are absolute Hodge classes.
+
+\subsection{The method}\label{ss:intro-method}
+The proof of \cref{thm:A} has three steps. First, the involution $\sigma$ acts on the Betti realisation $M_{\mathrm B}$
+as the intertwiner, unique up to sign, of Levelt's normal form \cite{BeukersHeckman1989}: a signed anti-diagonal permutation matrix
+$\sigH$ with $\sigH^2=1$, $B\sigH A=-\sigH$ and $A\sigH B=-\sigH$, where $A$ and $B$ are the companion matrices of the
+local monodromies. Its eigenspaces split $M_{\mathrm B}$ orthogonally as $S_{\mathrm B}\oplus C_{\mathrm B}$, of ranks
+three and two. For $\Hone$, up to a common positive factor, the Gram matrix on $S_{\mathrm B}$ is positive definite with
+leading minors $3,48,2048$, and that on $C_{\mathrm B}$ is $\diag(-4,-64)$. The transcendental part of the Tate classes
+is thereby confined to $S$, where it is a binary block $W$ whose discriminant is fixed by the characteristic polynomial
+of Frobenius.
+
+Second, the local data of $L=W^\perp\subset S$ and of $C$ are determined by global rational data. For $\Hone$, on $L$
+the square class of the form is $2c(-\Delta)>0$, where $\Delta<0$ is the discriminant of Frobenius on $W$; this uses only that
+Frobenius is a proper similitude of $W$. On $C$ the $\ell$-adic forms are those of $\form{-c,-c}$, and at an inert prime
+the crystalline realisation of $C(1)$ is a supersingular K3 crystal of rank two, whose Tate module is non-neutral by
+Ogus's theorem.
+
+Third, Hilbert's product formula converts these local data into signs. A class on $L$ has the sign of $2c(-\Delta)$,
+which is positive; a class on $C$ has the sign forced by the non-neutral crystal, which is positive although the Betti
+form on $C$ is negative. Since $\sigma$ is algebraic, every algebraic class splits along $L\oplus C$ orthogonally, and
+the form is positive definite. Neither the Tate conjecture nor a CM lift enters: each step concerns one algebraic class
+at a time.
+
+\subsection{What is not proved}\label{ss:intro-boundary}
+We do not prove the standard conjectures, nor either summit in general. The obstruction that motivated this work, the
+walls of the Dwork family of sextic fourfolds, is not resolved; it carries no involution of the kind used here, and
+\cref{sec:open} records it as open together with the other limits. \Cref{thm:A} rests on the geometric inputs of
+\cref{hyp:geometric}. Parts of them are published theorems applied under stated conditions (\cref{app:inputs}); the
+existence of a smooth projective model with an algebraic projector onto the summand is part of the hypothesis, and for
+$\Sthreethree$ and $\Sthree$ so is the algebraicity of the inversion symmetry. The theorem concerns cycles modulo
+numerical equivalence. We do not know whether the set $T$ of exceptional primes is finite. Principle~8 of
+\cref{sec:nine}, the location of the walls by a discriminant field, is proved for the three motives \eqref{eq:worlds};
+in rank seven it is not proved in general, and the data, which are consistent with it at every computed prime, determine
+the relevant determinant only at $14$ of the $33$ computed primes (\cref{sec:rank7}). The two implications of \cref{thm:C}(i)--(ii) are
+formal. The paper has not been refereed.
+
+\subsection{Formal verification}\label{ss:intro-lean}
+The arithmetic of the proofs (the relations satisfied by $\sigH$ and the Gram matrices, the Hilbert-symbol computations,
+the product formula arguments, the sign laws, the decidability dichotomy, and the linear algebra behind \cref{thm:C})
+is formalised in Lean~4 \cite{deMouraUllrich2021} with Mathlib \cite{mathlib2020}. The core of the formal companion consists of ten
+modules with $210$ theorems, which depend on no axioms other than \code{propext}, \code{Classical.choice} and
+\code{Quot.sound}; the whole development has been replayed by the kernel checker. The geometric inputs enter the Lean
+statements as hypotheses. \Cref{app:formal} lists, for each numbered statement, the declarations it rests on and
+which of their hypotheses are geometric.
+
+\subsection{Relation to other work}\label{ss:intro-related}
+The use of Hilbert reciprocity to determine the sign of algebraic classes from local data is due to Ancona
+\cite{Ancona2021}, whose proof for abelian fourfolds combines it with the computation of $p$-adic periods of CM lifts, and
+it is developed further by Ancona and Marmora \cite{AnconaMarmora2025}. We take from this work the strategy of comparing
+quadratic forms place by place. What is different is the source of the global forms and of the invariant at $p$: we use the
+Betti realisation of a lift that is not of CM type, made usable by an algebraic involution, and the Tate module of a
+supersingular K3 crystal in the sense of Ogus \cite{Ogus1979}, in place of a CM lift and its $p$-adic periods. The
+hypergeometric motives that we treat, and their symmetry under $t\mapsto1/t$, are classical
+\cite{BeukersHeckman1989,Katz1990,BCM2015,RobertsRV2022}; the factorisation of their zeta functions at $t=-1$ was recorded by
+Beukers and Delaygue \cite{BeukersDelaygue2022} in connection with supercongruences. The formalisation of parts of
+arithmetic geometry in Lean, and of quadratic forms in Mathlib, is part of a broader development
+\cite{deMouraUllrich2021,mathlib2020}.
+
+\subsection{Conventions}\label{ss:intro-conventions}
+Varieties are smooth, projective and geometrically connected unless stated otherwise. Cohomology is $\ell$-adic \'etale
+cohomology with the Tate twist that makes the cup product on the middle degree $\Ql$-valued, or crystalline cohomology at
+the characteristic. For a motive of weight $2m$ we write $\langle\,,\rangle$ for the cup product on $H^{2m}$ and use
+$(-1)^m\langle\,,\rangle$ when stating positivity; in weight four, as for the fourfolds of the main theorems, the two agree.
+Frobenius means the geometric Frobenius acting on $H^{2m}(m)$, where it is an isometry; we call it the normalised Frobenius. We write
+$\form{a_1,\dots,a_n}$ for the diagonal quadratic form, $\hilb{a}{b}{v}$ for the Hilbert symbol at a place $v$ of $\Q$, and
+$\ve_v$ for the Hasse invariant. Statements marked by a Lean anchor in the source are formalised in the companion
+(\cref{app:formal}).
+
+\subsection{Notation}\label{ss:intro-notation}
+The following symbols are used throughout the paper.
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.22\textwidth}>{\raggedright\arraybackslash}p{.7\textwidth}@{}}
+$\Hone$, $\Sthreethree$, $\Sthree$ & the three hypergeometric motives \eqref{eq:worlds} at $t=-1$\\
+$M_{\mathrm B}$, $S_{\mathrm B}$, $C_{\mathrm B}$ & the Betti realisation of the summand and its Levelt eigenspaces of ranks three and two
+  (\cref{prop:split})\\
+$\sigH$, $A$, $B$, $S$ & the Levelt involution, the local monodromies and the invariant form (\cref{prop:levelt},
+  \cref{app:certificates})\\
+$c$, $d_S$, $\form{a,b}$ & the constant comparing cup product and $S$; the Gram determinant of $S_{\mathrm B}$; the form on $C$\\
+$K_\Mot$ & the CM field of $C$: $\Q(i)$, $\Q(i)$, $\Q(\sqrt{-3})$\\
+$L$, $W$ & the Tate line and the transcendental plane in $S$ at a good prime (\cref{lem:frob-structure})\\
+$t_W$, $u$ & the trace of Frobenius on $W$; the square class $c\,d_S(4-t_W^2)$ of the line\\
+$T_H$ & the Tate module of the supersingular K3 crystal of $C$ (\cref{prop:ogus})\\
+$E$, $T$ & the finite exceptional set and the set of exceptional primes of density zero (\cref{def:exceptional})\\
+$\hilb{a}{b}{v}$, $\ve_v$, $\beta$ & the Hilbert symbol, the Hasse invariant, and the finite Hasse product of a block
+  (\cref{ss:block-invariants})\\
+$\eta_\ell$, $s_N$, $\kappa_\ell$ & the hermitian classes of a transcendental block, the sign of its rational model, and the
+  computable local factors at a wall (\cref{ss:wall-equivalence})\\
+$\MotAH$ & an Alien Hodge Motive (\cref{def:ahm})\\
+$\Mot$ & one of the three motives \eqref{eq:worlds}\\
+\end{longtable}
+
+\subsection{Organisation}\label{ss:intro-plan}
+\Cref{part:dream} recalls Grothendieck's motives and his standard conjectures, defines the two summits, and surveys
+what is known. \Cref{part:ahm} sets up the local data (\cref{sec:local}), defines Alien Hodge Motives
+(\cref{sec:definition}), treats hermitian blocks and CM planes (\cref{sec:hermitian}), follows these notions through the
+square of a CM elliptic curve, where everything is classical (\cref{sec:cm-square}), proves the wall theorems that do
+not use the Tate conjecture (\cref{sec:walls}) and the general principles (\cref{sec:principles}), and collects nine
+principles of the theory (\cref{sec:nine}). \Cref{part:summit} proves \cref{thm:A}: the Levelt splitting
+(\cref{sec:levelt}), the proof (\cref{sec:proof}), the sign reversal (\cref{sec:reversal}) and its form for blocks of K3
+type (\cref{sec:k3type}), the three motives at small primes (\cref{sec:example}), the comparison with known results
+(\cref{sec:comparison}), the frontier in rank seven (\cref{sec:rank7}) and the walls of six hypergeometric families
+(\cref{sec:family-walls}). \Cref{part:conj} states \AHCI{} and \AHCII{}, proves \cref{thm:C}, collects the evidence
+(\cref{sec:evidence}) and records what remains open (\cref{sec:open}). The appendices contain the formal companion
+(\cref{app:formal}), the exact computations (\cref{app:data}), the geometric inputs (\cref{app:inputs}) and the
+certificates (\cref{app:certificates}).

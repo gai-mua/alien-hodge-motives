@@ -1,0 +1,27 @@
+# Front matter of the paper (DECISIONS.md D1). tools/build.py writes src/generated/metadata.tex from this file.
+title: "Alien Hodge Motives and Grothendieck's Standard Conjectures"
+subtitle: "Levelt Splitting, Sign Reversal, and the Hodge-Type Conjecture for Non-CM Hypergeometric Motives"
+subtitle_tex: "Levelt Splitting, Sign Reversal, and the Hodge-Type Conjecture for Non-CM Hypergeometric Motives"
+short_title: "Alien Hodge Motives and the Standard Conjectures"
+author: "Vincent Liu"
+affiliation: "WiseMotif.ai"
+affiliation_url: "https://wisemotif.ai"
+email: "vincent.liu@wisemotif.ai"
+orcid: "https://orcid.org/0009-0000-8718-222X"
+version_line: "Preprint \\textperiodcentered\\ Version 1.0.0"
+date: "November 2026"
+doi: "10.5281/zenodo.24618111"
+licence: "CC BY 4.0"
+pdf_subject: "A research paper of the GAI-MUA programme"
+# MSC 2020 codes are checked online against the MSC2020 list before release (PLAN.md §7).
+msc:
+  - "14C25 (primary)"
+  - "14C15, 14F20, 14F30, 14G15, 11E12, 11G25, 33C20, 03B35 (secondary)"
+keywords:
+  - "standard conjectures"
+  - "Hodge standard conjecture"
+  - "motives"
+  - "hypergeometric motives"
+  - "Hilbert symbol"
+  - "supersingular K3 crystals"
+  - "formal verification"

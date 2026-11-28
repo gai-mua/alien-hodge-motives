@@ -1,0 +1,77 @@
+% Section 16b. Evidence for the Alien Hodge Conjectures, and how they could be tested.
+\section{Evidence and tests}\label{sec:evidence}
+
+We collect what is known in favour of the two conjectures, what would count against them, and how they can be tested
+in examples. Nothing in this section is used elsewhere.
+
+\subsection{Cases of Alien Hodge Conjecture I}\label{ss:evidence-ahc1}
+The following cases of \AHCI{}, or of its part (a), are known.
+\begin{enumerate}[label=\textup{(\arabic*)},leftmargin=2.2em]
+\item \emph{Divisors.} For the primitive part of $H^2$ of a surface whose Tate part is spanned by algebraic classes,
+  for instance a supersingular K3 surface (\cref{ex:ahc1-k3}) or the square of a supersingular elliptic curve
+  (\cref{ss:cm-elliptic}), the space of algebraic classes is the global form of part (a) for the Tate block, and the
+  Hodge index theorem gives its signature.
+\item \emph{The plane $C$.} For the three motives \eqref{eq:worlds}, at every prime $q\notin E\cup T$ inert in $K_\Mot$, both parts
+  hold for the block $C$ (\cref{thm:ahc1-case}).
+\item \emph{The ten walls.} For $\Hone$ at the ten wall points $(q,-1)$ of \cref{ss:walls-fixed}, part (a) holds for the
+  transcendental block $W$: the Alien Hodge condition of \cref{def:ahc-wall} holds (\cref{cor:ten-walls}), and it is the
+  condition of \cref{prop:ahc1-binary}. Here part (a) is proved for a block that is not potentially Tate, of Newton slopes
+  $0$ and $4$, without knowing the hermitian classes $\eta_\ell$ individually.
+\item \emph{Tate blocks under the Tate conjecture with a CM lift.} Let $X$ admit a CM lifting in the sense of
+  \cite{AnconaMarmora2025}, and suppose that the Tate conjecture holds for $X$ over $\Fqbar$, so that the space of
+  algebraic classes $Z$ spans the Tate part at every finite place. Ancona and Marmora prove that the discriminant and the
+  Hasse invariants of $Z$ are those of a form with the signature predicted by the Hodge-type conjecture. Then the
+  localisations of $Z$ are the Tate spaces, and their invariants are those of a positive definite form; by
+  \cref{prop:ahc1-tate-local}, part (a) holds for the Tate block, with $U_\Tate$ any positive definite form with these
+  invariants. Part (b) is then the statement that $Z$ is positive definite, which is the Hodge-type conjecture itself.
+\end{enumerate}
+
+Cases (2) and (3) are the new ones. They are of different kinds: in (2) the conjecture is proved for a Tate block by
+producing its global form from algebraic classes and local data; in (3) it is proved for a transcendental block, and the
+argument passes through the positivity of algebraic classes in the complementary Tate block. This interplay between the
+Tate part and its complement is the content of the wall equivalence: at a wall, part (a) for the transcendental block is
+equivalent to the positivity on the Tate part.
+
+\subsection{What would count against them}\label{ss:against}
+By \cref{thm:tate-hdg-ahc}, a counterexample to \AHCI{}(a) at a wall where the local identity holds would be a counterexample
+to the Tate conjecture or to the Hodge-type conjecture on the Tate part. Away from walls, a counterexample to \AHCI{}(a)
+for a transcendental binary block would be a block whose hermitian classes violate the reciprocity of
+\cref{prop:ahc1-binary}. Such a block would have, in every Betti lift, local hermitian classes that cannot be the
+localisations of a global line of the Newton--Hodge sign. We know of no mechanism that produces such blocks, but we also know
+no general argument that excludes them.
+
+A counterexample to \AHCII{} would be a fourfold $X$ for which, for every fibration of every dominating variety, the
+perverse--Leray projectors or the relative inverse Lefschetz operators fail to be algebraic, while $B(X)$ might still hold
+by other means. \AHCII{} is stronger than $B$, and its failure would not refute $B$.
+
+\subsection{Tests}\label{ss:tests}
+Part (a) of \AHCI{} for a binary block is, by \cref{prop:ahc1-binary}, a statement about finitely many norm residue symbols.
+For a block of a motive with a Betti lift, the classes $a_\ell$ are determined by the integral structure of the Betti
+realisation and by the action of Frobenius, and they can be computed when the decomposition of the lattice into
+Frobenius blocks can be computed. The difficulty is that the Frobenius decomposition is defined over $\Ql$ and not over $\Q$,
+so the local classes $a_\ell$ at the finitely many primes $\ell$ that matter must be computed one prime at a time, from the
+$\ell$-adic Galois representation. For hypergeometric motives this is possible in principle through the
+finite hypergeometric sums over extensions of $\F_q$ and the action on the integral lattice of the monodromy group.
+
+At the $67$ walls of \cref{ss:walls-other} the conjecture predicts $\prod_{\ell\ne q}\eta_\ell=1$, and the equivalence of
+\cref{thm:wall-equivalence} says that this is the same as the positivity of algebraic classes. A computation of the
+$\eta_\ell$ at one of these walls would therefore either confirm the prediction or produce a counterexample to the Tate or
+the Hodge-type conjecture. We have not carried out such a computation.
+
+\subsection{An explicit prediction}\label{ss:prediction}
+For the motive $\Hone$ at a prime $q$ that splits in $\Q(i)$, the Tate part is the line $L$, and the transcendental block $W$ is
+a binary block that is not Tate, of Newton slopes $0$ and $4$. \Cref{prop:ahc1-binary} turns \AHCI{}(a) for $W$ into the
+statement $\prod_{\ell\ne q}\hilb{a_\ell}{\Delta_q}{\ell}=1$, where $\Delta_q=t_W^2-4$ and $a_\ell$ is the hermitian class of $W_\ell$. At the
+inert primes this was proved through the positivity of the Tate part (\cref{cor:ten-walls}); at the split primes there is
+no Tate part of rank greater than one, the wall equivalence does not apply, and the statement is a prediction of the
+conjecture about the Galois representation $W_\ell$ alone. Since $\Delta_q$ varies with $q$, the prediction involves
+infinitely many imaginary quadratic fields.
+
+\subsection{The conjectures and the motivic picture}\label{ss:picture}
+In the language of \cref{ss:tannakian}, \AHCI{} asks that the category of motives over a finite field carry, on each
+Frobenius block, a polarisation whose archimedean signs are read from the Newton polygon. For the potentially Tate part this
+is the polarisation that the Hodge-type conjecture asks for. For the other blocks it is an additional structure, and
+\cref{lem:nh-tensor} shows that it is compatible with tensor products, as a polarisation of a Tannakian category must be.
+\AHCII{} asks that the Lefschetz structure of a variety in characteristic zero be generated, through fibrations, by
+algebraic cycles. Together they describe the two halves of Grothendieck's standard conjectures, positivity and
+existence, in a form adapted to the methods of this paper.

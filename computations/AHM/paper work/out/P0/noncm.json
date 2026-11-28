@@ -1,0 +1,334 @@
+{
+ "H2": {
+  "rows": [
+   {
+    "q": 5,
+    "s1": "181/625",
+    "s2": "-1040539/390625",
+    "fits": [
+     {
+      "det": 1,
+      "tate_rank": 1,
+      "factors": [
+       {
+        "factor": "x**2 + 14*x/25 + 1",
+        "mult": 1,
+        "cyclotomic": false
+       },
+       {
+        "factor": "x**2 + 94*x/625 + 1",
+        "mult": 1,
+        "cyclotomic": false
+       }
+      ]
+     }
+    ],
+    "C_tate": false,
+    "W_tate": false
+   },
+   {
+    "q": 7,
+    "s1": "3301/2401",
+    "s2": "20990405/5764801",
+    "fits": [
+     {
+      "det": 1,
+      "tate_rank": 3,
+      "factors": [
+       {
+        "factor": "x**2 + 3902*x/2401 + 1",
+        "mult": 1,
+        "cyclotomic": false
+       }
+      ]
+     }
+    ],
+    "C_tate": true,
+    "W_tate": false
+   },
+   {
+    "q": 11,
+    "s1": "16405/14641",
+    "s2": "971599205/214358881",
+    "fits": [
+     {
+      "det": 1,
+      "tate_rank": 3,
+      "factors": [
+       {
+        "factor": "x**2 + 27518*x/14641 + 1",
+        "mult": 1,
+        "cyclotomic": false
+       }
+      ]
+     }
+    ],
+    "C_tate": true,
+    "W_tate": false
+   },
+   {
+    "q": 13,
+    "s1": "-64939/28561",
+    "s2": "2009162405/815730721",
+    "fits": [
+     {
+      "det": 1,
+      "tate_rank": 1,
+      "factors": [
+       {
+        "factor": "x**2 + 238*x/169 + 1",
+        "mult": 1,
+        "cyclotomic": false
+       },
+       {
+        "factor": "x**2 + 53278*x/28561 + 1",
+        "mult": 1,
+        "cyclotomic": false
+       }
+      ]
+     }
+    ],
+    "C_tate": false,
+    "W_tate": false
+   }
+  ],
+  "inert_witnesses": {
+   "-4": [
+    7,
+    11
+   ],
+   "-8": [
+    5,
+    7,
+    13
+   ]
+  },
+  "not_CM": true
+ },
+ "S33": {
+  "rows": [
+   {
+    "q": 5,
+    "s1": "749/625",
+    "s2": "-998299/390625",
+    "fits": [
+     {
+      "det": 1,
+      "tate_rank": 1,
+      "factors": [
+       {
+        "factor": "x**2 - 14*x/25 + 1",
+        "mult": 1,
+        "cyclotomic": false
+       },
+       {
+        "factor": "x**2 + 226*x/625 + 1",
+        "mult": 1,
+        "cyclotomic": false
+       }
+      ]
+     }
+    ],
+    "C_tate": false,
+    "W_tate": false
+   },
+   {
+    "q": 7,
+    "s1": "3077/2401",
+    "s2": "22788677/5764801",
+    "fits": [
+     {
+      "det": 1,
+      "tate_rank": 3,
+      "factors": [
+       {
+        "factor": "x**2 + 4126*x/2401 + 1",
+        "mult": 1,
+        "cyclotomic": false
+       }
+      ]
+     }
+    ],
+    "C_tate": true,
+    "W_tate": false
+   },
+   {
+    "q": 11,
+    "s1": "65717/14641",
+    "s2": "689337317/214358881",
+    "fits": [
+     {
+      "det": 1,
+      "tate_rank": 3,
+      "factors": [
+       {
+        "factor": "x**2 - 21794*x/14641 + 1",
+        "mult": 1,
+        "cyclotomic": false
+       }
+      ]
+     }
+    ],
+    "C_tate": true,
+    "W_tate": false
+   },
+   {
+    "q": 13,
+    "s1": "-68587/28561",
+    "s2": "2411186597/815730721",
+    "fits": [
+     {
+      "det": 1,
+      "tate_rank": 1,
+      "factors": [
+       {
+        "factor": "x**2 + 238*x/169 + 1",
+        "mult": 1,
+        "cyclotomic": false
+       },
+       {
+        "factor": "x**2 + 56926*x/28561 + 1",
+        "mult": 1,
+        "cyclotomic": false
+       }
+      ]
+     }
+    ],
+    "C_tate": false,
+    "W_tate": false
+   }
+  ],
+  "inert_witnesses": {
+   "-3": [
+    5,
+    11
+   ],
+   "-4": [
+    7,
+    11
+   ],
+   "-8": [
+    5,
+    7,
+    13
+   ],
+   "-24": [
+    13
+   ]
+  },
+  "not_CM": true
+ },
+ "S3": {
+  "rows": [
+   {
+    "q": 5,
+    "s1": "629/625",
+    "s2": "1943141/390625",
+    "fits": [
+     {
+      "det": 1,
+      "tate_rank": 3,
+      "factors": [
+       {
+        "factor": "x**2 + 1246*x/625 + 1",
+        "mult": 1,
+        "cyclotomic": false
+       }
+      ]
+     }
+    ],
+    "C_tate": true,
+    "W_tate": false
+   },
+   {
+    "q": 7,
+    "s1": "-5851/2401",
+    "s2": "17214149/5764801",
+    "fits": [
+     {
+      "det": 1,
+      "tate_rank": 1,
+      "factors": [
+       {
+        "factor": "x**2 + 94*x/49 + 1",
+        "mult": 1,
+        "cyclotomic": false
+       },
+       {
+        "factor": "x**2 + 3646*x/2401 + 1",
+        "mult": 1,
+        "cyclotomic": false
+       }
+      ]
+     }
+    ],
+    "C_tate": false,
+    "W_tate": false
+   },
+   {
+    "q": 11,
+    "s1": "67541/14641",
+    "s2": "772168805/214358881",
+    "fits": [
+     {
+      "det": 1,
+      "tate_rank": 3,
+      "factors": [
+       {
+        "factor": "x**2 - 23618*x/14641 + 1",
+        "mult": 1,
+        "cyclotomic": false
+       }
+      ]
+     }
+    ],
+    "C_tate": true,
+    "W_tate": false
+   },
+   {
+    "q": 13,
+    "s1": "80213/28561",
+    "s2": "-1110573403/815730721",
+    "fits": [
+     {
+      "det": 1,
+      "tate_rank": 1,
+      "factors": [
+       {
+        "factor": "x**2 - 146*x/169 + 1",
+        "mult": 1,
+        "cyclotomic": false
+       },
+       {
+        "factor": "x**2 - 26978*x/28561 + 1",
+        "mult": 1,
+        "cyclotomic": false
+       }
+      ]
+     }
+    ],
+    "C_tate": false,
+    "W_tate": false
+   }
+  ],
+  "inert_witnesses": {
+   "-3": [
+    5,
+    11
+   ],
+   "-4": [
+    7,
+    11
+   ],
+   "-8": [
+    5,
+    7,
+    13
+   ],
+   "-24": [
+    13
+   ]
+  },
+  "not_CM": true
+ }
+}

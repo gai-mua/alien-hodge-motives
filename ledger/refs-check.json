@@ -1,0 +1,1376 @@
+[
+ {
+  "key": "Grothendieck1958",
+  "label": "Gro58",
+  "id": "doi:10.1515/crll.1958.200.208",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Sur une note de Mattuck-Tate.",
+   "year": 1958,
+   "authors": "A. GROTHENDIECK "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Grothendieck1969",
+  "label": "Gro69",
+  "id": "zbMATH 0201.23301",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Standard conjectures on algebraic cycles",
+   "year": "1969",
+   "zbmath": "0201.23301",
+   "authors": "Grothendieck, A."
+  }
+ },
+ {
+  "key": "GrothendieckRS",
+  "label": "Gro86",
+  "id": "https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/RetSbis.pdf",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "final": "https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/RetSbis.pdf",
+   "bytes": 6397072,
+   "title_on_page": true,
+   "type": "application/pdf"
+  }
+ },
+ {
+  "key": "GrothendieckSerre2001",
+  "label": "CS01",
+  "id": "https://smf.emath.fr/publications/correspondance-grothendieck-serre",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "final": "https://smf.emath.fr/publications/correspondance-grothendieck-serre",
+   "bytes": 78045,
+   "title_on_page": true,
+   "type": "text/html; charset=UTF-8"
+  }
+ },
+ {
+  "key": "Weil1948",
+  "label": "Wei48",
+  "id": "zbMATH 0036.16001",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Sur les courbes algébriques et les variétés qui s'en déduisent",
+   "year": "1948",
+   "zbmath": "0036.16001",
+   "authors": "Weil, André"
+  }
+ },
+ {
+  "key": "MattuckTate1958",
+  "label": "MT58",
+  "id": "doi:10.1007/BF02941959",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "On the inequality of Castelnuovo-Severi To Emil Artin on his 60th birthday",
+   "year": 1958,
+   "authors": "Arthur Mattuck  John Tate "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Dwork1960",
+  "label": "Dwo60",
+  "id": "doi:10.2307/2372974",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "On the Rationality of the Zeta Function of an Algebraic Variety",
+   "year": 1960,
+   "authors": "Bernard Dwork "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "SGA4",
+  "label": "SGA4",
+  "id": "doi:10.1007/BFb0070714",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Théorie des Topos et Cohomologie Etale des Schémas",
+   "year": 1973,
+   "authors": "P. Deligne  M. Artin "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": [
+    "author"
+   ]
+  }
+ },
+ {
+  "key": "Berthelot1974",
+  "label": "Ber74",
+  "id": "doi:10.1007/BFb0068636",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Cohomologie Cristalline des Schémas de Caractéristique p&gt;o",
+   "year": 1974,
+   "authors": ""
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": [
+    "author"
+   ]
+  }
+ },
+ {
+  "key": "Demazure1971",
+  "label": "Dem71",
+  "id": "zbMATH 0247.14004",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Motifs des variétés algébriques",
+   "year": "1971",
+   "zbmath": "0247.14004",
+   "authors": "Demazure, Michel"
+  }
+ },
+ {
+  "key": "Weil1949",
+  "label": "Wei49",
+  "id": "doi:10.1090/S0002-9904-1949-09219-4",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Numbers of solutions of equations in finite fields",
+   "year": 1949,
+   "authors": "André Weil "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Serre1960",
+  "label": "Ser60",
+  "id": "doi:10.2307/1970088",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Analogues Kählériens de Certaines Conjectures de Weil",
+   "year": 1960,
+   "authors": "Jean-Pierre Serre "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Kleiman1968",
+  "label": "Kle68",
+  "id": "zbMATH 0198.25902",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Algebraic cycles and the Weil conjectures",
+   "year": "1968",
+   "zbmath": "0198.25902",
+   "authors": "Kleiman, S. L."
+  }
+ },
+ {
+  "key": "Kleiman1994",
+  "label": "Kle94",
+  "id": "doi:10.1090/pspum/055.1/1265519",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "The standard conjectures",
+   "year": 1994,
+   "authors": "Steven L. Kleiman "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Manin1968",
+  "label": "Man68",
+  "id": "doi:10.1070/SM1968v006n04ABEH001070",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "CORRESPONDENCES, MOTIFS AND MONOIDAL TRANSFORMATIONS",
+   "year": 1968,
+   "authors": "Ju I Manin "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Deligne1974",
+  "label": "Del74",
+  "id": "doi:10.1007/BF02684373",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "La conjecture de Weil : I",
+   "year": 1974,
+   "authors": "Pierre Deligne "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Deligne1980",
+  "label": "Del80",
+  "id": "doi:10.1007/BF02684780",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "La conjecture de Weil : II",
+   "year": 1980,
+   "authors": "Pierre Deligne "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Jannsen1992",
+  "label": "Jan92",
+  "id": "doi:10.1007/BF01231898",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Motives, numerical equivalence, and semi-simplicity",
+   "year": 1992,
+   "authors": "Uwe Jannsen "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Andre1996",
+  "label": "And96",
+  "id": "doi:10.1007/BF02698643",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Pour une théorie inconditionnelle des motifs",
+   "year": 1996,
+   "authors": "Yves André "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Milne2013",
+  "label": "Mil13",
+  "id": "https://www.jmilne.org/math/xnotes/MOT.pdf",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "final": "https://www.jmilne.org/math/xnotes/MOT.pdf",
+   "bytes": 246796,
+   "title_on_page": true,
+   "type": "application/pdf"
+  }
+ },
+ {
+  "key": "Milne2009",
+  "label": "Mil09",
+  "id": "https://www.jmilne.org/math/xnotes/MOT102.pdf",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "final": "https://www.jmilne.org/math/xnotes/MOT102.pdf",
+   "bytes": 205587,
+   "title_on_page": true,
+   "type": "application/pdf"
+  }
+ },
+ {
+  "key": "Lieberman1968",
+  "label": "Lie68",
+  "id": "doi:10.2307/2373533",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Numerical and Homological Equivalence of Algebraic Cycles on Hodge Manifolds",
+   "year": 1968,
+   "authors": "David I. Lieberman "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "DeligneMilne1982",
+  "label": "DM82",
+  "id": "doi:10.1007/978-3-540-38955-2_4",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Tannakian Categories",
+   "year": 1982,
+   "authors": "P. Deligne  J. S. Milne "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Saavedra1972",
+  "label": "Saa72",
+  "id": "doi:10.1007/BFb0059108",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Catégories Tannakiennes",
+   "year": 1972,
+   "authors": "Neantro Saavedra Rivano "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Deligne1982",
+  "label": "Del82",
+  "id": "doi:10.1007/978-3-540-38955-2_3",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Hodge Cycles on Abelian Varieties",
+   "year": 1982,
+   "authors": "P. Deligne "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Arapura2006",
+  "label": "Ara06",
+  "id": "doi:10.1016/j.aim.2006.01.005",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Motivation for Hodge cycles",
+   "year": 2006,
+   "authors": "Donu Arapura "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "CharlesMarkman2013",
+  "label": "CM13",
+  "id": "doi:10.1112/S0010437X12000607",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "The standard conjectures for holomorphic symplectic varieties deformation equivalent to Hilbert schemes of\n                    <i>K</i>\n                    3 surfaces",
+   "year": 2013,
+   "authors": "François Charles  Eyal Markman "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Foster2023",
+  "label": "Fos23",
+  "id": "arXiv:2303.14327",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "The Lefschetz standard conjectures for IHSMs of generalized Kummer deformation type in certain degrees",
+   "authors": "Josiah Foster",
+   "published": "2023-03-25"
+  },
+  "why": {
+   "title": true,
+   "author": true
+  }
+ },
+ {
+  "key": "Foster2025",
+  "label": "Fos25",
+  "id": "arXiv:2512.04114",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "The Lefschetz standard conjectures for 4d-dimensional Kummer-type hyper-Kaehler varieties",
+   "authors": "Josiah Foster",
+   "published": "2025-12-01"
+  },
+  "why": {
+   "title": true,
+   "author": true
+  }
+ },
+ {
+  "key": "ACLS2023",
+  "label": "ACLS23",
+  "id": "arXiv:2304.00978",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Relative and absolute Lefschetz standard conjectures for some Lagrangian fibrations",
+   "authors": "Giuseppe Ancona, Mattia Cavicchi, Robert Laterveer, Giulia Saccà",
+   "published": "2023-04-03"
+  },
+  "why": {
+   "title": true,
+   "author": true
+  }
+ },
+ {
+  "key": "MaulikShenYin2024",
+  "label": "MSY24",
+  "id": "arXiv:2407.05177",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Algebraic cycles and Hitchin systems",
+   "authors": "Davesh Maulik, Junliang Shen, Qizheng Yin",
+   "published": "2024-07-06"
+  },
+  "why": {
+   "title": true,
+   "author": true
+  }
+ },
+ {
+  "key": "HartliebShah2026",
+  "label": "HS26",
+  "id": "arXiv:2608.13403",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Equivalences via twisted hyperholomorphic sheaves from transverse Lagrangian fibrations",
+   "authors": "Moritz Hartlieb, Saket Shah",
+   "published": "2026-08-13"
+  },
+  "why": {
+   "title": true,
+   "author": true
+  }
+ },
+ {
+  "key": "Voisin2022",
+  "label": "Voi22",
+  "id": "doi:10.1016/j.aim.2021.108108",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "On the Lefschetz standard conjecture for Lagrangian covered hyper-Kähler varieties",
+   "year": 2022,
+   "authors": "Claire Voisin "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Tankeev2010",
+  "label": "Tan10",
+  "id": "doi:10.1070/IM2010v074n01ABEH002484",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "On the standard conjecture of Lefschetz type for complex projective threefolds",
+   "year": 2010,
+   "authors": "Sergei G Tankeev "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Tankeev2011",
+  "label": "Tan11",
+  "id": "doi:10.1070/IM2011v075n05ABEH002563",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "On the standard conjecture of Lefschetz type for complex projective threefolds. II",
+   "year": 2011,
+   "authors": "Sergei G Tankeev "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "CaoHu2021",
+  "label": "CH21",
+  "id": "arXiv:2111.02669",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "The equivalence of Friedlander-Mazur and standard conjectures for threefolds",
+   "authors": "Jin Cao, Wenchuan Hu",
+   "published": "2021-11-04"
+  },
+  "why": {
+   "title": true,
+   "author": true
+  }
+ },
+ {
+  "key": "Markman2025",
+  "label": "Mar25",
+  "id": "arXiv:2502.03415",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Cycles on abelian 2n-folds of Weil type from secant sheaves on abelian n-folds",
+   "authors": "Eyal Markman",
+   "published": "2025-02-05"
+  },
+  "why": {
+   "title": true,
+   "author": true
+  }
+ },
+ {
+  "key": "Beilinson2012",
+  "label": "Bei12",
+  "id": "arXiv:1006.1116",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Remarks on Grothendieck's standard conjectures",
+   "authors": "Alexander Beilinson",
+   "published": "2010-06-06"
+  },
+  "why": {
+   "title": true,
+   "author": true
+  }
+ },
+ {
+  "key": "CortiHanamura2000",
+  "label": "CH00",
+  "id": "doi:10.1215/S0012-7094-00-10334-1",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Motivic decomposition and intersection Chow groups, I",
+   "year": 2000,
+   "authors": "Alessio Corti  Masaki Hanamura "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "deCataldoMigliorini2005",
+  "label": "dCM05",
+  "id": "doi:10.1016/j.ansens.2005.07.001",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "The Hodge theory of algebraic maps",
+   "year": 2005,
+   "authors": "M DECATALDO  L MIGLIORINI "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Milne2002",
+  "label": "Mil02",
+  "id": "doi:10.2307/3062126",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Polarizations and Grothendieck's Standard Conjectures",
+   "year": 2002,
+   "authors": "J. S. Milne "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Ancona2021",
+  "label": "Anc21",
+  "id": "doi:10.1007/s00222-020-00990-7",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Standard conjectures for abelian fourfolds",
+   "year": 2020,
+   "authors": "Giuseppe Ancona "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": [
+    "year"
+   ]
+  }
+ },
+ {
+  "key": "AnconaMarmora2025",
+  "label": "AM25",
+  "id": "doi:10.4171/CMH/591",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "The Hilbert symbol in the Hodge standard conjecture",
+   "year": 2025,
+   "authors": "Giuseppe Ancona  Adriano Marmora "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "ItoItoKoshikawa2025",
+  "label": "IIK25",
+  "id": "doi:10.1090/jag/840",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "The Hodge standard conjecture for self-products of K3 surfaces",
+   "year": 2024,
+   "authors": "Kazuhiro Ito  Tetsushi Ito  Teruhisa Koshikawa "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": [
+    "year"
+   ]
+  }
+ },
+ {
+  "key": "Koshikawa2024",
+  "label": "Kos24",
+  "id": "doi:10.1007/s00229-023-01482-7",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "The numerical Hodge standard conjecture for the square of a simple abelian variety of prime dimension",
+   "year": 2023,
+   "authors": "Teruhisa Koshikawa "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": [
+    "year"
+   ]
+  }
+ },
+ {
+  "key": "Agugliaro2026",
+  "label": "Agu26a",
+  "id": "doi:10.4171/DM/1057",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Examples for the standard conjecture of Hodge type",
+   "year": 2026,
+   "authors": "Thomas Agugliaro "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Agugliaro2025",
+  "label": "Agu25",
+  "id": "arXiv:2510.21562",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Standard conjecture of Hodge type for powers of abelian varieties",
+   "authors": "Thomas Agugliaro",
+   "published": "2025-10-24"
+  },
+  "why": {
+   "title": true,
+   "author": true
+  }
+ },
+ {
+  "key": "Harashita2026",
+  "label": "Har26",
+  "id": "arXiv:2610.01731",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "An explicit form of the standard conjecture of Hodge type for Hermitian varieties, with $p$-adic applications",
+   "authors": "Shushi Harashita",
+   "published": "2026-10-01"
+  },
+  "why": {
+   "title": true,
+   "author": true
+  }
+ },
+ {
+  "key": "Broe2026",
+  "label": "Bro26",
+  "id": "arXiv:2608.28651",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "The Tate conjecture for abelian fourfolds over finite fields",
+   "authors": "Matt Broe",
+   "published": "2026-08-19"
+  },
+  "why": {
+   "title": true,
+   "author": true
+  }
+ },
+ {
+  "key": "BroeJiang2026",
+  "label": "BJ26",
+  "id": "arXiv:2611.30237",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "The Tate conjecture for abelian fourfolds",
+   "authors": "Matt Broe, Ruofan Jiang",
+   "published": "2026-11-23"
+  },
+  "why": {
+   "title": true,
+   "author": true
+  }
+ },
+ {
+  "key": "Milne2016",
+  "label": "Mil15",
+  "id": "arXiv:1509.00797",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "The Riemann Hypothesis over Finite Fields: From Weil to the Present Day",
+   "authors": "James Milne",
+   "published": "2015-09-02"
+  },
+  "why": {
+   "title": true,
+   "author": true
+  }
+ },
+ {
+  "key": "Tate1965",
+  "label": "Tat65",
+  "id": "zbMATH 0213.22804",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Algebraic cycles and poles of zeta functions",
+   "year": "1965",
+   "zbmath": "0213.22804",
+   "authors": "Tate, John T."
+  }
+ },
+ {
+  "key": "KatzMessing1974",
+  "label": "KM74",
+  "id": "doi:10.1007/BF01405203",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Some consequences of the Riemann hypothesis for varieties over finite fields",
+   "year": 1974,
+   "authors": "Nicholas M. Katz  William Messing "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Milne2009b",
+  "label": "Mil09b",
+  "id": "doi:10.17323/1609-4514-2009-9-1-111-141",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Rational Tate Classes",
+   "year": 2009,
+   "authors": "J. Milne "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Fulton1998",
+  "label": "Ful98",
+  "id": "doi:10.1007/978-1-4612-1700-8",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Intersection Theory",
+   "year": 1998,
+   "authors": "William Fulton "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": [
+    "title"
+   ]
+  }
+ },
+ {
+  "key": "Charles2013",
+  "label": "Cha13",
+  "id": "doi:10.1007/s00222-012-0443-y",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "The Tate conjecture for K3 surfaces over finite fields",
+   "year": 2012,
+   "authors": "François Charles "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": [
+    "year"
+   ]
+  }
+ },
+ {
+  "key": "MadapusiPera2015",
+  "label": "MP15",
+  "id": "doi:10.1007/s00222-014-0557-5",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "The Tate conjecture for K3 surfaces in odd characteristic",
+   "year": 2014,
+   "authors": "Keerthi Madapusi Pera "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": [
+    "year"
+   ]
+  }
+ },
+ {
+  "key": "Deligne1972",
+  "label": "Del72",
+  "id": "doi:10.1007/BF01404126",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "La conjecture de Weil pour les surfacesK3",
+   "year": 1971,
+   "authors": "Pierre Deligne "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": [
+    "year"
+   ]
+  }
+ },
+ {
+  "key": "KugaSatake1967",
+  "label": "KS67",
+  "id": "doi:10.1007/BF01399540",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Abelian varieties attached to polarizedK 3-surfaces",
+   "year": 1967,
+   "authors": "Michio Kuga  Ichiro Satake "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Tate1966",
+  "label": "Tat66",
+  "id": "doi:10.1007/BF01404549",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Endomorphisms of abelian varieties over finite fields",
+   "year": 1966,
+   "authors": "John Tate "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Manin1963",
+  "label": "Man63",
+  "id": "doi:10.1070/RM1963v018n06ABEH001142",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "THE THEORY OF COMMUTATIVE FORMAL GROUPS OVER FIELDS OF FINITE CHARACTERISTIC",
+   "year": 1963,
+   "authors": "Yu I Manin "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Shimura1998",
+  "label": "Shi98",
+  "id": "doi:10.1515/9781400883943",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Abelian Varieties with Complex Multiplication and Modular Functions",
+   "year": 1998,
+   "authors": "Goro Shimura "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "BerthelotOgus1978",
+  "label": "BO78",
+  "id": "doi:10.1515/9781400867318",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Notes on Crystalline Cohomology. (MN-21)",
+   "year": 2015,
+   "authors": "Pierre Berthelot  Arthur Ogus "
+  },
+  "why": {
+   "title": true,
+   "year": false,
+   "author": true,
+   "allowed": [
+    "year"
+   ]
+  }
+ },
+ {
+  "key": "Ogus1979",
+  "label": "Ogu79",
+  "id": "zbMATH 0435.14003",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Supersingular K3 crystals",
+   "year": "1979",
+   "zbmath": "0435.14003",
+   "authors": "Ogus, Arthur"
+  }
+ },
+ {
+  "key": "Mazur1973",
+  "label": "Maz73",
+  "id": "doi:10.2307/1970906",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Frobenius and the Hodge Filtration (estimates)",
+   "year": 1973,
+   "authors": "B. Mazur "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Katz1979",
+  "label": "Kat79",
+  "id": "zbMATH 0426.14007",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Slope filtration of F-crystals",
+   "year": "1979",
+   "zbmath": "0426.14007",
+   "authors": "Katz, Nicholas M."
+  }
+ },
+ {
+  "key": "GilletMessing1987",
+  "label": "GM87",
+  "id": "doi:10.1215/S0012-7094-87-05527-X",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Cycle classes and Riemann-Roch for crystalline cohomology",
+   "year": 1987,
+   "authors": "Henri Gillet  William Messing "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "BeukersHeckman1989",
+  "label": "BH89",
+  "id": "doi:10.1007/BF01393900",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Monodromy for the hypergeometric function n F n ?1",
+   "year": 1989,
+   "authors": "F. Beukers  G. Heckman "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Katz1990",
+  "label": "Kat90",
+  "id": "doi:10.1515/9781400882434",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Exponential Sums and Differential Equations. (AM-124)",
+   "year": 1990,
+   "authors": "Nicholas M. Katz "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "BCM2015",
+  "label": "BCM15",
+  "id": "doi:10.4310/PAMQ.2015.v11.n4.a2",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Finite hypergeometric functions",
+   "year": 2015,
+   "authors": "Frits Beukers  Henri Cohen  Anton Mellit "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "BeukersDelaygue2022",
+  "label": "BD22",
+  "id": "doi:10.1016/j.indag.2022.04.002",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Some supercongruences of arbitrary length",
+   "year": 2022,
+   "authors": "Frits Beukers  Eric Delaygue "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "RobertsRV2022",
+  "label": "RRV22",
+  "id": "doi:10.1090/noti2491",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Hypergeometric Motives",
+   "year": 2022,
+   "authors": "David Roberts  Fernando Rodriguez Villegas "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Saito1994",
+  "label": "Sai94",
+  "id": "zbMATH 0833.14011",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Jacobi sum Hecke characters, de Rham discriminant, and the determinant of \\(\\ell\\)-adic cohomologies",
+   "year": "1994",
+   "zbmath": "0833.14011",
+   "authors": "Saito, Takeshi"
+  }
+ },
+ {
+  "key": "ElsenhansJahnel2011",
+  "label": "EJ11",
+  "id": "arXiv:1106.3953",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "On the characteristic polynomial of the Frobenius on étale cohomology",
+   "authors": "Andreas-Stephan Elsenhans, Jörg Jahnel",
+   "published": "2011-06-20"
+  },
+  "why": {
+   "title": true,
+   "author": true
+  }
+ },
+ {
+  "key": "Serre1973",
+  "label": "Ser73",
+  "id": "doi:10.1007/978-1-4684-9884-4",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "A Course in Arithmetic",
+   "year": 1973,
+   "authors": "Jean-Pierre Serre "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Serre1981",
+  "label": "Ser81",
+  "id": "doi:10.1007/BF02698692",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Quelques applications du théorème de densité de Chebotarev",
+   "year": 1981,
+   "authors": "Jean-Pierre Serre "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Landherr1935",
+  "label": "Lan35",
+  "id": "doi:10.1007/BF02940728",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Äquivalenz Hermitescher Formen über einem beliebigen algebraischen Zahlkörper",
+   "year": 1935,
+   "authors": "Walther Landherr "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "Scharlau1985",
+  "label": "Sch85",
+  "id": "doi:10.1007/978-3-642-69971-9",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "Quadratic and Hermitian Forms",
+   "year": 1985,
+   "authors": "Winfried Scharlau "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": [
+    "title"
+   ]
+  }
+ },
+ {
+  "key": "deMouraUllrich2021",
+  "label": "dMU21",
+  "id": "doi:10.1007/978-3-030-79876-5_37",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "The Lean 4 Theorem Prover and Programming Language",
+   "year": 2021,
+   "authors": "Leonardo de Moura  Sebastian Ullrich "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ },
+ {
+  "key": "mathlib2020",
+  "label": "mC20",
+  "id": "doi:10.1145/3372885.3373824",
+  "ok": true,
+  "found": {
+   "http": 200,
+   "title": "The lean mathematical library",
+   "year": 2020,
+   "authors": " The mathlib Community "
+  },
+  "why": {
+   "title": true,
+   "year": true,
+   "author": true,
+   "allowed": []
+  }
+ }
+]

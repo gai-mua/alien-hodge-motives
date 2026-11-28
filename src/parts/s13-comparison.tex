@@ -1,0 +1,79 @@
+% Section 13. Comparison with known results; what is new; the question of abelian type.
+\section{Comparison with known results}\label{sec:comparison}
+
+\subsection{The rank-two theorem of Ancona}\label{ss:ancona}
+The closest known result is Theorem~8.1 of \cite{Ancona2021}, recalled in \cref{ss:frontier-arithmetic}. Applied to the
+block $C$, it would require $C$ to be the realisation of a relative Chow motive over the ring of integers of a $q$-adic
+field, with a quadratic form, and the space of numerical classes of $C$ on the special fibre to have dimension two. The
+first condition holds under \cref{hyp:geometric}, since $C$ is cut out by the algebraic projector
+$\frac12(e-e\sigma e)$ from a smooth projective model. The second condition says that both Tate classes of $C$ are
+algebraic, which is the Tate conjecture for $C$. When it holds, Ancona's theorem and \cref{prop:cm} give the same
+conclusion. \Cref{prop:cm} is proved one class at a time, by the sign law; it applies when the numerical classes of $C$
+span a line, and it applies without knowing their dimension at all. In this sense the rank-two part of \cref{thm:A}
+extends Ancona's theorem from $\dim V_Z=2$ to $\dim V_Z\le2$ for these motives, by a different route: Ancona computes
+the $q$-adic periods of a lift through $p$-adic Hodge theory, whereas \cref{prop:ogus} reads the $q$-adic invariant from
+the crystalline Tate module of the special fibre.
+
+\subsection{CM lifts, K3 surfaces and Fermat varieties}\label{ss:other-methods}
+Ancona and Marmora \cite{AnconaMarmora2025} determine the discriminant and the Hilbert symbol of the intersection form for
+varieties with a CM lifting; this gives the signature modulo four. In the language of \cref{lem:real}, their theorem
+computes the finite invariants of the space of algebraic classes, and \cref{thm:decide} turns such a computation into
+positivity whenever the space has rank at most three. Our motives have no CM lift: the part $S$ is not of CM type, by
+the proof of \cref{thm:density}. Ito, Ito and Koshikawa \cite{ItoItoKoshikawa2025} treat self-products of K3 surfaces,
+using CM liftings and the Kuga--Satake construction; Harashita \cite{Harashita2026} treats Hermitian varieties, whose
+middle cohomology is spanned by linear subspaces. The motives \eqref{eq:worlds} are not Fermat or Jacobi-sum motives:
+their transcendental part $W$ is not of CM type.
+
+\subsection{The question of abelian type}\label{ss:abelian-type}
+The definite part $S_{\mathrm B}$, twisted by $\Q(1)$, is a rational Hodge structure of K3 type of rank three. By the
+Kuga--Satake construction it embeds, as a Hodge structure, into the endomorphisms of the cohomology of an abelian
+surface with quaternionic multiplication. If this embedding were induced by an algebraic correspondence between $X$ and
+an abelian variety, compatible with the intersection forms, then $\Hdg$ for the summand $S$ could in principle be
+reduced to Ancona's theorem for abelian fourfolds or to its extensions. No such correspondence is known. The
+conjectural relation of $S$ with the symmetric square of a weight-three newform of level $256$ (\cref{ss:numerics})
+points in a different direction: if it were realised by a correspondence with the square of an elliptic modular surface,
+the problem for $S$ would become $\Hdg$ for the square of a surface whose transcendental part is not of CM type and which
+is not a K3 surface, and this is not known either. We know no reduction of $\Hdg$ for the summand $\Mot$ of $X$ to a case
+settled before. Since our arguments do not need one, we do not pursue this.
+
+\subsection{The Tate conjecture and rational Tate classes}\label{ss:milne}
+Over the algebraic closure of a finite field, the Hodge-type conjecture for all varieties follows from the full Tate
+conjecture, by an argument of Milne through the motives of abelian varieties \cite[3.22]{Milne2016}; for abelian varieties it follows from the Hodge conjecture for complex abelian varieties of CM type
+\cite{Milne2002}. His theory of rational Tate classes \cite{Milne2009b} constructs, for abelian varieties over finite fields
+and assuming only the Hodge conjecture for CM abelian varieties, a $\Q$-structure on the spaces of Tate classes that is
+compatible with the theories over all fields and that would contain the algebraic classes. Part (b) of \AHCI{} is a
+conjecture of the same shape for arbitrary motives, and part (a) asks for $\Q$-structures, with the right signatures, on the
+blocks that are not potentially Tate as well. For the three motives of \cref{part:summit} our argument proves the
+positivity without constructing such a structure on the whole Tate part; for the plane $C$ it then produces one
+(\cref{thm:ahc1-case}).
+
+\subsection{The Hodge conjecture}\label{ss:hodge-conj}
+The Tate part of the motives \eqref{eq:worlds} at an inert prime is the reduction of a part of the Betti realisation that
+is not of Hodge type $(2,2)$: the plane $C_{\mathrm B}$ is of type $(3,1)+(1,3)$. The algebraic classes in $C$ therefore do not lift
+to algebraic classes in characteristic zero, even as Hodge classes, and no argument through the Hodge conjecture on a lift
+can reach them; they are exotic in the sense of Ancona \cite{Ancona2021}, Tate classes of the reduction that are not
+reductions of Hodge classes. The line $L$ is different: the eigenvalue of Frobenius on it is
+$\bigl(\frac{-2}{q}\bigr)$ in the normalisation of \cref{app:data}, a quadratic character, which is what one expects if $L$
+is the reduction of a Hodge class of $S_{\mathrm B}$ defined over $\Q(\sqrt{-2})$. We do not use this, and the argument of
+\cref{prop:line} does not depend on it.
+
+\subsection{What is new}\label{ss:new}
+The following statements are, to our knowledge and within the literature searched for \cref{sec:frontier}, not
+previously in the literature.
+\begin{enumerate}[label=\textup{(\arabic*)},leftmargin=2.2em]
+\item The Levelt splitting of \cref{prop:split}: at the fixed point of the inversion symmetry, an algebraic involution
+  splits a wall of rank three of a hypergeometric motive into a line and a CM plane whose local invariants are global, so
+  that the line is decided by its square class and the plane by the sign law.
+\item \Cref{thm:A}: the numerical Hodge-type conjecture for the summand of three hypergeometric motives of Hodge type
+  $(1,1,1,1,1)$ that are not of CM type and are not known to be reached from abelian varieties or K3 surfaces by an
+  algebraic correspondence, at all primes outside a finite set and a set of density zero, without the Tate conjecture
+  and without a CM lift, under \cref{hyp:geometric}.
+\item The location of the walls of these motives at the primes inert in the CM field of the plane $C$
+  (\cref{lem:cm-det}), and the sign reversal of \cref{thm:reversal} as a phenomenon in which the sign of algebraic
+  classes is the Newton--Hodge sign.
+\item The framework of Alien Hodge Motives and its principles: the Tate-free criterion and the wall equivalence of
+  \cref{sec:walls}, the sign law in rank two and the decidability dichotomy of \cref{sec:principles}, and the one-bit
+  reduction of rank-four walls.
+\end{enumerate}
+Item (2) rests on \cref{hyp:geometric}; for $\Hone$ its part (H2) is explicit, and for $\Sthreethree$ and $\Sthree$ it is
+assumed.

@@ -1,0 +1,194 @@
+% Section 6. The definition of Alien Hodge Motives, the classical case, block invariants, walls.
+\section{Alien Hodge Motives}\label{sec:definition}
+
+\subsection{The definition}\label{ss:def}
+Throughout, $q=p^a$ is a power of an odd prime, $k=\Fqbar$, and $m\ge1$. A quadratic space over a field $L$ means a
+finite-dimensional $L$-vector space with a nondegenerate symmetric bilinear form. An Alien Hodge Motive is written
+$\MotAH$; the subscript distinguishes the structure defined below from a motive, for which the letter $\Mot$ is
+kept.
+
+\begin{definition}[Alien Hodge Motive]\label{def:ahm}
+A pure \emph{Alien Hodge Motive} of weight $2m$ over $\Fq$ is a tuple
+\[
+  \MotAH=\bigl((M_\ell,\phi_\ell)_{\ell\ne p},\ (D,F),\ P,\ Z,\ \mathcal A\bigr)
+\]
+consisting of the following data.
+\begin{enumerate}[label=\textup{(AHM\arabic*)},leftmargin=4em]
+\item For every prime $\ell\ne p$, a quadratic space $M_\ell$ over $\Ql$ of rank $n$ with an isometry $\phi_\ell$, whose
+  characteristic polynomial is a fixed polynomial $P\in\Q[x]$ all of whose roots lie on the unit circle in every complex
+  embedding.
+\item A quadratic space $D$ over $K_0=W(k)[1/p]$ of rank $n$ with a $\sigma$-semilinear bijection $F$ such that
+  $\langle Fx,Fy\rangle=p^{2m}\sigma\langle x,y\rangle$, and such that the characteristic polynomial of the linear map
+  $F^a$ is $q^{mn}P(x/q^m)$.
+\item A finite-dimensional $\Q$-vector space $Z$ with a symmetric bilinear form, and for every $\ell\ne p$ a $\Q$-linear
+  map $Z\to\Tate_\ell(M)$ preserving the forms, together with a $\Q$-linear map $Z\to\{x\in D:Fx=p^mx\}$ preserving the
+  forms. Its elements are the \emph{algebraic classes} of~$\MotAH$.
+\item The Newton--Hodge type of each block, determined by $(D,F)$ (\cref{def:nh-sign}).
+\item A finite set $\mathcal A$ of \emph{local isometries}: for another Alien Hodge Motive $\MotAHp$ and blocks $B$ of
+  $\MotAH$ and $B'$ of $\MotAHp$ with the same polynomial, a family of isometries $B_\ell\to B'_\ell$ for $\ell\ne p$ and
+  $B_D\to B'_D$, compatible with Frobenius. We call $\mathcal A$ the \emph{atlas} of~$\MotAH$.
+\end{enumerate}
+A \emph{mixed} Alien Hodge Motive carries in addition a finite increasing filtration of each realisation, stable under
+Frobenius and compatible with the forms, and a nilpotent endomorphism $N$ of the associated graded spaces with
+$N\phi=q^{-1}\phi N$; the pure case is $N=0$. This paper uses only pure Alien Hodge Motives.
+\end{definition}
+
+The definition records what is visible from a finite field. The Hasse invariants of the spaces $M_\ell$ and of their
+blocks, and the invariants of $D$ and of its Tate module, are data; the atlas allows blocks of different motives to be
+compared place by place without a correspondence between them, which is the form in which the comparison with a CM
+lift enters the work of Ancona \cite{Ancona2021}. The word \emph{alien} refers to (AHM4): the sign that the theory
+attaches to a block at the archimedean place is read off the Frobenius at~$p$, and can differ from the sign of the
+block in any Betti realisation.
+
+\begin{example}[The motive of a summand]\label{ex:summand}
+Let $X$ be smooth projective of dimension $2m$ over $\Fq$ and $e$ a self-adjoint projector as in \cref{ss:frobenius},
+with $e$ acting on the primitive part of $H^{2m}$. Then $M_\ell=e\,\Het^{2m}(X_k,\Ql(m))$, the crystalline realisation
+$D=e\,\Hcris^{2m}(X_k/W)\otimes K_0$, the polynomial $P=P_M$, the space $Z=Z(M)$ of \cref{lem:alg-in-tate} with its
+crystalline classes (\cref{lem:cris-class}), and the empty atlas form an Alien Hodge Motive $\MotAH(X,e)$. The conditions
+(AHM1) and (AHM2) are the theorems of Deligne and of Katz and Messing; (AHM3) is \cref{lem:alg-in-tate} and
+\cref{lem:cris-class}.
+\end{example}
+
+\begin{example}[A supersingular K3 surface]\label{ex:k3}
+Let $Y$ be a K3 surface over $\Fq$ whose reduction to $\Fqbar$ is supersingular, with an ample class $\xi$, and let $e$ be
+the projector onto the primitive part of $H^2$; here $m=1$ and the relevant form is $-\langle\,,\rangle$. All
+Newton slopes of $H^2$ are $1$, so $P^2_\ell$ is potentially Tate, of rank $21$, with Newton--Hodge sign $(-1)^1$ for
+$\langle\,,\rangle$, that is, positive for $-\langle\,,\rangle$. By the Tate conjecture for K3 surfaces
+\cite{Charles2013,MadapusiPera2015} the space $Z$ of primitive algebraic classes has rank $21$ over $\Q$ after a finite
+extension of $\Fq$, and the Hodge index theorem says that $-\langle\,,\rangle$ is positive definite on it. Thus $Z$ itself
+is a rational form $U_\Tate$ whose localisations are the Tate spaces at all places and whose signature is the
+Newton--Hodge signature.
+
+Suppose $Y$ lifts to a K3 surface $\tilde Y$ over the ring of integers of a $p$-adic field, embedded in $\C$, with $\xi$
+lifting to an ample class. Let $T_{\mathrm B}$ be the transcendental part of the Betti cohomology of $\tilde Y_\C$, the
+orthogonal complement of its N\'eron--Severi group; it is a rational Hodge structure of type $(2,0)+(1,1)+(0,2)$ of rank
+$r\ge2$, and $\langle\,,\rangle$ has signature $(2,r-2)$ on it by \eqref{eq:hr-sign}. Let $V$ be the orthogonal complement
+of the specialisation of $\mathrm{NS}(\tilde Y)$ in $\mathrm{NS}(Y_{\Fqbar})_\Q$. Then $V$ and $T_{\mathrm B}$ are two rational
+quadratic spaces of rank $r$ with the same localisations at every $\ell\ne p$, both being the orthogonal complement of the
+specialised N\'eron--Severi group in $H^2_\ell$; but $V$ is negative definite, by the Hodge index theorem, whereas
+$T_{\mathrm B}$ has signature $(2,r-2)$. The positive plane of type $(2,0)+(0,2)$ has become, after supersingular reduction, a
+part of the space of algebraic classes with the sign of type $(1,1)$. This is the phenomenon of \cref{thm:reversal} in
+weight two, where it is a consequence of the Hodge index theorem; by \cref{lem:real} the two forms must then differ at
+$p$, and indeed $\ve_p(V)$ is computed from Ogus's crystal.
+\end{example}
+
+When every local isometry in the atlas is induced by an algebraic correspondence, $\MotAH(X,e)$ together with its atlas is
+determined by the Chow motive $(X,e)$ and the correspondences; in this sense an Alien Hodge Motive with $N=0$ and an
+algebraic atlas is a classical pure motive with additional data. The extra structure is the reading of signs.
+
+\subsection{Operations}\label{ss:operations}
+A \emph{morphism} $\MotAH\to\MotAHp$ of Alien Hodge Motives of the same weight is a family of linear maps of the realisations,
+$M_\ell\to M'_\ell$ for $\ell\ne p$ and $D\to D'$, commuting with Frobenius and with the forms up to a common rational factor,
+together with a $\Q$-linear map $Z\to Z'$ compatible with them. Direct sums are formed place by place, with the orthogonal
+sum of forms; tensor products are formed place by place, with the product forms, the tensor product of Frobenius maps,
+and $Z\otimes Z'\to Z(\MotAH\otimes\MotAHp)$; the weight is additive. For the motive of a summand these operations are those of
+Chow motives: the K\"unneth formula gives $\MotAH(X\times X',e\otimes e')=\MotAH(X,e)\otimes\MotAH(X',e')$, the exterior product of
+cycles providing the map on algebraic classes.
+
+\begin{lemma}\label{lem:nh-tensor}
+Let $B$ and $B'$ be Frobenius blocks of $\MotAH$ and $\MotAHp$, of weights $2m$ and $2m'$, with integral Newton slopes. Every
+Frobenius block of $B\otimes B'$ has the slopes $\lambda+\lambda'$, with $\lambda$ a slope of $B$ and $\lambda'$ one of $B'$, and the
+Newton--Hodge signature of $B\otimes B'$ is the signature of the tensor product of forms of signatures $\mathrm{NH}(B)$ and
+$\mathrm{NH}(B')$.
+\end{lemma}
+
+\begin{proof}
+The eigenvalues of $F$ on the tensor product of isocrystals are the products of eigenvalues, so the slopes add. A slope
+$\lambda+\lambda'$ is even exactly when $\lambda$ and $\lambda'$ have the same parity, and the tensor product of a definite form of sign
+$\epsilon$ with one of sign $\epsilon'$ has sign $\epsilon\epsilon'$; counting dimensions gives the statement.
+\end{proof}
+
+The lemma is the Newton--Hodge counterpart of the fact that the Hodge--Riemann signs \eqref{eq:hr-sign} are multiplicative
+under tensor products of polarised Hodge structures, the type $(p,q)\otimes(p',q')$ having sign $(-1)^{p+p'}$. In this sense
+the Newton--Hodge signature behaves like the signature of a polarised Hodge structure attached to the Newton polygon. It is
+a structure on the isocrystal and not on a lattice: it does not depend on a lift, and it is defined for every block.
+
+\subsection{Betti lifts}\label{ss:lifts}
+The motives of this paper come from varieties over number fields, and the essential additional datum is a global
+rational quadratic space.
+
+\begin{definition}[Betti lift]\label{def:lift}
+A \emph{Betti lift} of an Alien Hodge Motive $\MotAH$ is a quadratic space $V_{\mathrm B}$ over $\Q$ together with
+isometries $V_{\mathrm B}\otimes\Ql\simeq M_\ell$ for all $\ell\ne p$. If $V_{\mathrm B}$ carries a polarised Hodge
+structure of weight $2m$ whose form is the given one, we call the lift \emph{Hodge}.
+\end{definition}
+
+\begin{lemma}\label{lem:lift}
+Let $\mathcal X$ be smooth projective over $\Z[1/N]$, of relative dimension $2m$, let $e$ be a self-adjoint projector on
+the generic fibre acting on primitive $H^{2m}$, and let $q=p^a$ with $p\nmid N$. Then the Betti realisation
+$V_{\mathrm B}=e\,H^{2m}(\mathcal X(\C),\Q)(m)$ is a Hodge lift of $\MotAH(\mathcal X_{\Fq},e)$.
+\end{lemma}
+
+\begin{proof}
+Artin's comparison theorem identifies $V_{\mathrm B}\otimes\Ql$ with $e\,\Het^{2m}(\mathcal X_{\Qbar},\Ql(m))$, compatibly
+with cup products and with the action of correspondences \cite[Exp.~XI]{SGA4}; the smooth and proper base change theorem
+identifies the latter with $e\,\Het^{2m}(\mathcal X_{\Fqbar},\Ql(m))$, again compatibly with cup products, and the
+specialisation of the correspondence $e$ acts on the special fibre by the specialised cycle, compatibly with cycle
+classes \cite[Ch.~20]{Fulton1998}.
+\end{proof}
+
+A Betti lift fixes the discriminant and all Hasse invariants of the whole space $M_\ell$ as those of a single rational
+form. It does not fix the invariants of the individual blocks: the Frobenius decomposition $M_\ell=\bigoplus_fM_{\ell,f}$
+is a decomposition over $\Ql$, and there is in general no rational form whose localisations are the blocks. This is the
+source of the obstructions studied below.
+
+\subsection{The invariants of a block}\label{ss:block-invariants}
+Let $B$ be a block of $\MotAH$, with realisations $B_\ell$ for $\ell\ne p$. Its \emph{finite invariants} are the
+discriminants $d_\ell(B)$ and Hasse invariants $\ve_\ell(B)$ for $\ell\ne p$, and, when $B$ is a Tate block, the
+discriminant and Hasse invariant at $p$ of the $\Q_p$-space $T_p(B)=\{x\in B_D:Fx=p^mx\}$ when the latter is a lattice of
+full rank, which is the case for supersingular blocks (\cref{prop:ogus}). We write
+\[
+  \beta(B)=\prod_{v\ \text{finite}}\ve_v(B)\in\{\pm1\}
+\]
+for the product of the finite Hasse invariants, when it is defined; by \eqref{eq:product}, if $B$ is the localisation
+of a rational form $U$, then $\beta(B)=\ve_\infty(U)$. In the motive of a summand, $\ve_\ell(B)=1$ and $d_\ell(B)$ is a unit
+for all but finitely many $\ell$: for $\ell$ large, the integral cohomology is a unimodular lattice and the block is cut
+out of it by an idempotent of $\Z_\ell[\phi]$, so the block is unimodular.
+
+The following elementary observation is the reason binary blocks are special.
+
+\begin{lemma}[Discriminant of a binary block]\label{lem:disc-binary}
+Let $W$ be a binary quadratic space over a field $L$ of characteristic not $2$, and $\phi\in\SO(W)$ with characteristic
+polynomial $x^2-tx+1$, $t\ne\pm2$. Then $d(W)\equiv 4-t^2$ modulo squares.
+\end{lemma}
+
+\begin{proof}
+In a basis, let the Gram matrix be $Q=\bigl(\begin{smallmatrix}u&r\\r&s\end{smallmatrix}\bigr)$ and
+$\phi=\bigl(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\bigr)$ with $\phi^{\mathsf T}Q\phi=\mu Q$, $\det\phi=\mu$.
+The identity
+\[
+  (us-r^2)\bigl(4\mu-(a+d)^2\bigr)=\bigl((ub+rd)-(ra+sc)\bigr)^2
+\]
+holds as a consequence of the three entries of $\phi^{\mathsf T}Q\phi=\mu Q$ and of $\det\phi=\mu$: it is the linear
+combination $-s\cdot(1,1)+2r\cdot(1,2)-u\cdot(2,2)+(2r^2-2us)\cdot\det$ of these relations, as one checks by expansion.
+With $\mu=1$ and $a+d=t$, and since $us-r^2\ne0$ and $4-t^2\ne0$, the right-hand side is a nonzero square.
+\end{proof}
+\lean{AlienHodgeNode1.disc_similitude}
+
+Thus the discriminant of a non-Tate binary block is a rational number determined by $P$, positive since $|t|<2$. The
+Hasse invariant of the block is not determined: a binary space with a rotation of characteristic polynomial $x^2-tx+1$
+is a hermitian line over $L\otimes\Q(\sqrt{t^2-4})$, determined by one norm class.
+
+\subsection{Walls}\label{ss:walls}
+Let $\MotAH$ have a Betti lift $V_{\mathrm B}$, and suppose that the non-Tate part of $M_\ell$ is a sum of binary blocks.
+If the Tate part $\Tate$ has rank one, its discriminant is $d(V_{\mathrm B})\prod_f d(M_{\ell,f})$, the product over the
+non-Tate blocks, and by \cref{lem:disc-binary} this is a rational number independent of $\ell$; by
+\cref{lem:square-class} the sign of every algebraic class in $\Tate$ is then determined. If $\Tate$ has rank at least
+two, its discriminant is still determined, but its Hasse invariants are not: by \cref{lem:orth-hasse},
+\[
+  \ve_\ell(\Tate)=\ve_\ell(V_{\mathrm B})\,\ve_\ell(N)\,\hilb{d(\Tate)}{d(N)}{\ell},\qquad N=\Tate^\perp,
+\]
+and $\ve_\ell(N)$ depends on the unknown norm classes of the non-Tate blocks.
+
+\begin{definition}[Wall]\label{def:wall}
+Let $\MotAH$ be an Alien Hodge Motive with a Betti lift whose non-Tate part is a sum of binary blocks. A \emph{wall} of
+$\MotAH$ is a Tate part of rank at least two that admits no orthogonal decomposition, by algebraic correspondences defined
+over $\Fq$, into pieces each of which is either of rank one or has all its finite invariants determined by the Betti lift
+and by $P$. A prime $q$ is a \emph{wall point} of a motive over a number field when the reduction at $q$ is a wall.
+\end{definition}
+
+In the terminology of the introduction, a wall is an obstruction locus: the local data of the realisations do not
+determine the sign of the algebraic classes in it. The theorems of \cref{sec:walls} make this precise, and identify the
+missing datum with a statement about the transcendental blocks alone. The Levelt involutions of \cref{sec:levelt} are
+algebraic correspondences that split certain walls of rank three into a line and a block of rank two whose invariants
+are global.

@@ -1,0 +1,137 @@
+% Section 12c. The motive H2 at q = 5 and q = 7: every object of the theory in one example.
+\section{A complete example}\label{sec:example}
+
+We follow the motive $\Hone$ at the primes $5$ and $7$ through every notion of the paper, and then the motives
+$\Sthreethree$ and $\Sthree$ at their first split and inert primes. All numbers are exact; they are
+computed in the normalisation of Beukers, Cohen and Mellit (\cref{app:data}), with $c=1$.
+
+\subsection{The Betti lift}\label{ss:ex-betti}
+By \cref{prop:split}, the Betti realisation splits as $S_{\mathrm B}\oplus C_{\mathrm B}$, with Gram matrices
+\[
+  \begin{pmatrix}3&0&-10\\0&16&0\\-10&0&76\end{pmatrix}\quad\text{and}\quad\diag(-4,-64).
+\]
+Diagonalising, $S_{\mathrm B}\simeq\form{3,16,\frac{128}3}\simeq\form{3,1,6}$ and $C_{\mathrm B}\simeq\form{-1,-1}$ up to squares, so
+that
+\[
+  V_{\mathrm B}\simeq\form{3,1,6,-1,-1},\qquad d(V_{\mathrm B})\equiv2,\qquad \text{signature }(3,2).
+\]
+Its Hasse invariant at $\infty$ is $\hilb{-1}{-1}{\infty}=-1$; at every odd prime $\ell\ne3$ all entries are units and $\ve_\ell(V_{\mathrm B})=1$.
+
+\subsection{The prime \texorpdfstring{$5$}{5}}\label{ss:ex-5}
+The characteristic polynomial of the normalised Frobenius on the summand is
+\[
+  x^5+\tfrac{21}{25}x^4+\tfrac{26}{125}x^3+\tfrac{26}{125}x^2+\tfrac{21}{25}x+1
+  =(x+1)\Bigl(x^2+\tfrac65x+1\Bigr)\Bigl(x^2-\tfrac{34}{25}x+1\Bigr).
+\]
+The factor $x+1$ is the line $L$, with eigenvalue $\bigl(\frac{-2}5\bigr)=-1$. The factor $x^2+\frac65x+1$ is the plane $C$: its trace
+$-\frac65=\frac{a_5}5$ with $a_5=-6$ the fifth coefficient of $\eta(4\tau)^6$; its roots have $5$-adic valuations $\pm1$, so its Newton
+slopes are $1$ and $3$, and its Newton--Hodge type is the Hodge type $(3,1)+(1,3)$, as \cref{prop:cm-plane} predicts at a prime
+split in $\Q(i)$. The factor $x^2-\frac{34}{25}x+1$ is the transcendental plane $W$, of slopes $0$ and $4$. The Tate part is $L$
+alone, and by \cref{prop:line} an algebraic class on it has square in $u\,\Q^{\times2}$ with
+\[
+  u=d_S(4-t_W^2)=2048\cdot\tfrac{1344}{625}\equiv42.
+\]
+So the Hodge-type conjecture holds for the summand at $5$, whatever the Tate conjecture says. The blocks $C$ and $W$ are not
+Tate; \AHCI{}(a) predicts for each of them a reciprocity law for its hermitian classes (\cref{prop:ahc1-binary}), which is
+open (\cref{ss:prediction}).
+
+\subsection{The prime \texorpdfstring{$7$}{7}}\label{ss:ex-7}
+At $q=7$, inert in $\Q(i)$,
+\[
+  x^5+\tfrac{79}{49}x^4+\tfrac{30}{49}x^3-\tfrac{30}{49}x^2-\tfrac{79}{49}x-1=(x+1)(x-1)(x+1)\Bigl(x^2+\tfrac{30}{49}x+1\Bigr).
+\]
+The line $L$ has eigenvalue $\bigl(\frac{-2}7\bigr)=-1$; the plane $C$ has eigenvalues $\pm1$, a reflection, as \cref{lem:cm-det}
+predicts; $W$ has trace $-\frac{30}{49}$ and slopes $0$ and $4$. The Tate part $A=L\oplus C$ has rank three: this is a wall.
+
+\emph{Without the involution.} The Tate part does not split under Frobenius, and the local data of $A$ are not determined
+by the Betti lift alone. In the notation of \cref{ss:wall-equivalence}, $\Delta=t_W^2-4=-\frac{8704}{2401}$, so $-\Delta\equiv34$ and the
+rational model of $W$ is $N^0=\form{1,34}$, positive, with $s_N=1$. Then $d_A=d(V_{\mathrm B})/d(N^0)\equiv2\cdot34\equiv17$, and
+\[
+  \kappa_\infty=\ve_\infty(V_{\mathrm B})\,\ve_\infty(N^0)\,\hilb{17}{34}{\infty}=-1,\qquad
+  \kappa_7=\ve_7(V_{\mathrm B})\,\ve_7(N^0)\,\hilb{17}{34}{7}=1,
+\]
+the latter because all the numbers involved are units at $7$. With the crystalline invariant $\ve_7(A)=-1$ (\cref{prop:ogus} and
+the computation in the proof of \cref{cor:ten-walls}), the alien parity \eqref{eq:alien-parity} reads $(-1)(-1)(1)(1)=1$ and
+holds. By \cref{thm:general-wall}, an algebraic class in the plane $V^+$ of $A$ is positive if and only if
+$\prod_{\ell\ne7}\eta_\ell=1$, the Alien Hodge condition for $W$. This is where the theory stood before the Levelt splitting:
+an equivalence, with neither side known.
+
+\emph{With the involution.} The Levelt involution splits $A$ as $L\oplus C$, with global local data on each piece. On $L$ the
+square class is $u=2048\cdot\frac{8704}{2401}\equiv17$, positive. On $C$ the $\ell$-adic forms are those of $\form{-1,-1}$ and the
+crystalline Tate module is $\form{7u_2,7u_3}$ with $-u_2u_3$ a nonsquare modulo $7$; the sign law gives, for an algebraic class of
+square $r$, $\hilb{r}{-1}{7}=-1$, $\hilb{r}{-1}{2}=\hilb{-1}{-1}{2}=-1$ and $\hilb{r}{-1}{\ell}=1$ elsewhere, hence $\hilb{r}{-1}{\infty}=1$
+and $r>0$. The form on algebraic classes is positive definite, although the Betti form on $C_{\mathrm B}$ is negative.
+Reading the wall equivalence backwards (\cref{cor:ten-walls}), $\prod_{\ell\ne7}\eta_\ell=1$: the transcendental block $W$ at $7$
+satisfies the Alien Hodge condition, a statement about the hermitian classes of $W$ at the finitely many primes where they
+can be nontrivial, among them $2$, $3$ and $17$, which we do not know how to verify directly.
+
+\subsection{The motive \texorpdfstring{$\Sthreethree$}{S33}}\label{ss:ex-s33}
+For $\Sthreethree$ the Gram matrix of $S_{\mathrm B}$ has the leading minors $4$, $72$ and $648$. Hence
+$S_{\mathrm B}\simeq\form{4,18,9}$, which is $\form{1,2,1}$ up to squares, and $d_S\equiv2$; the plane $C_{\mathrm B}$ is $\form{-2,-18}\simeq\form{-2,-2}$, of discriminant $36\equiv1$, with $K=\Q(i)$. Thus
+$V_{\mathrm B}\simeq\form{1,2,1,-2,-2}$, of signature $(3,2)$ and discriminant $8\equiv2$.
+
+\emph{The split prime $13$.} The characteristic polynomial of $\phi$ is
+\[
+  (x+1)\Bigl(x^2+\tfrac{10}{13}x+1\Bigr)\Bigl(x^2-\tfrac{14}{169}x+1\Bigr).
+\]
+The line $L$ has eigenvalue $-1$. The plane $C$ has trace $-\frac{10}{13}$, of $13$-adic valuation $-1$, so its slopes are $1$
+and $3$; it is a rotation, as \cref{lem:cm-det} requires at a prime split in $\Q(i)$. The plane $W$ has
+$t_W=\frac{14}{169}$, of valuation $-2$, slopes $0$ and $4$. Here $4-t_W^2=\frac{114048}{28561}$ with $114048=2^7\cdot3^4\cdot11$,
+so $u=d_S(4-t_W^2)\equiv2\cdot22\equiv11$: algebraic classes on the Tate line have squares in $11\Q^{\times2}$.
+
+\emph{The inert prime $7$.} The characteristic polynomial is
+\[
+  (x-1)(x+1)^2\Bigl(x^2-\tfrac{26}{49}x+1\Bigr).
+\]
+The plane $C$ is a reflection, with eigenvalues $1$ and $-1$, and the line has eigenvalue $-1$; the Tate part $L\oplus C$
+has rank three. On $L$, $4-t_W^2=\frac{8928}{2401}$ with $8928=2^5\cdot3^2\cdot31$, so $u\equiv2\cdot62\equiv31$. On $C$, with $c=1$,
+an algebraic class of square $r$ satisfies $\hilb{r}{-36}{\ell}=\hilb{-2}{-18}{\ell}$ at $\ell\ne7$. As $-36\equiv-1$ and
+$\hilb{-2}{-18}{\ell}=\hilb{-2}{-2}{\ell}=\hilb{-2}{-1}{\ell}$, which is $-1$ at $\ell=2$ and $1$ at every odd $\ell$, the conditions read
+$\hilb{r}{-1}{2}=-1$ and $\hilb{r}{-1}{\ell}=1$ at the odd $\ell\ne7$; and $\hilb{r}{-1}{7}=-1$ by \cref{prop:ogus}, $-1$ being a
+nonsquare modulo $7$. Reciprocity gives $\hilb{r}{-1}{\infty}=1$, so $r>0$.
+
+Without the involution, the wall would be treated as in \cref{ss:ex-7}. The rational model of $W$ is
+$N^0=\form{1,-\Delta}\simeq\form{1,62}$, since $-\Delta=4-t_W^2\equiv62$; then $d_A\equiv2\cdot62\equiv31$,
+$\kappa_\infty=\ve_\infty(V_{\mathrm B})=\hilb{-2}{-2}{\infty}=-1$, and $\kappa_7=1$, all the numbers involved being units at $7$.
+With $\ve_7(A)=-1$ the alien parity \eqref{eq:alien-parity} holds, and the wall equivalence applies; the Levelt splitting
+resolves the wall, and, as for $\Hone$, the positivity transfers back to the Alien Hodge condition for $W$ at~$7$.
+
+\emph{The inert prime $11$.} Here $11\not\equiv1\pmod 6$ and the traces are computed over $\F_{121}$ (\cref{app:data}): the
+characteristic polynomial of $\phi^2$ is $(x-1)^3\bigl(x^2-\frac{21794}{14641}x+1\bigr)$. The trace of $\phi^2$ on $W$ is
+$t_W^2-2$, so $t_W^2=\frac{21794}{14641}+2=\bigl(\frac{226}{121}\bigr)^2$ and $t_W=\pm\frac{226}{121}$. The sign is not determined by
+$\phi^2$, and it is not needed: the square class of the line depends only on $t_W^2$, and
+$4-t_W^2=\frac{7488}{14641}$ with $7488=2^6\cdot3^2\cdot13$ gives $u\equiv2\cdot13=26$. The plane $C$ is a reflection
+(\cref{lem:cm-det}), so $\phi^2$ is the identity on it, in accordance with the factor $(x-1)^3$.
+
+\subsection{The motive \texorpdfstring{$\Sthree$}{S3}}\label{ss:ex-s3}
+For $\Sthree$ the leading minors of the Gram matrix of $S_{\mathrm B}$ are $5,120,3456$, so $S_{\mathrm B}\simeq\form{5,24,\frac{144}5}$ and
+$d_S=3456=2^7\cdot3^3\equiv6$; the plane $C_{\mathrm B}$ is $\form{-4,-48}\simeq\form{-1,-3}$, of discriminant $192\equiv3$, with
+$K=\Q(\sqrt{-3})$. A prime $q\ge5$ is inert in $K$ if and only if $q\equiv2\pmod3$, and then $q\not\equiv1\pmod6$, so at the
+inert primes the traces are always computed through $\phi^2$.
+
+\emph{The split prime $7$.} The characteristic polynomial of $\phi$ is
+\[
+  (x-1)\Bigl(x^2-\tfrac27x+1\Bigr)\Bigl(x^2+\tfrac{34}{49}x+1\Bigr).
+\]
+The line has eigenvalue $+1$; the plane $C$ has trace $\frac27$ and slopes $1$ and $3$; the plane $W$ has $t_W=-\frac{34}{49}$, and
+$4-t_W^2=\frac{8448}{2401}$ with $8448=2^8\cdot3\cdot11$, so $u\equiv6\cdot33\equiv22$.
+
+\emph{The split prime $13$.} The characteristic polynomial is
+$(x+1)\bigl(x^2+\frac{22}{13}x+1\bigr)\bigl(x^2-\frac{290}{169}x+1\bigr)$; here $4-t_W^2=\frac{30144}{28561}$ with
+$30144=2^6\cdot3\cdot157$, and $u\equiv6\cdot471\equiv314$.
+
+\emph{The inert prime $11$.} The characteristic polynomial of $\phi^2$ is $(x-1)^3\bigl(x^2-\frac{23618}{14641}x+1\bigr)$, so
+$t_W^2=\bigl(\frac{230}{121}\bigr)^2$, $4-t_W^2=\frac{5664}{14641}$ with $5664=2^5\cdot3\cdot59$, and $u\equiv6\cdot354\equiv59$. On
+the plane $C$, an algebraic class of square $r$ satisfies $\hilb{r}{-3}{\ell}=\hilb{-1}{-3}{\ell}$ at $\ell\ne11$, since $-192\equiv-3$;
+the right-hand side is $1$ at $\ell=2$, by \eqref{eq:hilbert-two} and $-3\equiv1\pmod4$, and
+$-1$ at $\ell=3$, where $\hilb{-1}{-3}{3}=\hilb{-1}{3}{3}=\bigl(\frac{-1}{3}\bigr)$. At $11$, $-3$ is not a square, and
+\cref{prop:ogus} gives $\hilb{r}{-3}{11}=-1$. Reciprocity gives $\hilb{r}{-3}{\infty}=(-1)(-1)=1$, so $r>0$. The value $r=11$
+satisfies all the conditions (\cref{ss:cert-local}).
+
+\subsection{What the example shows}\label{ss:ex-shows}
+At the split prime $5$ the Hodge-type conjecture on the summand reduces to a square-class computation on a line. At the
+inert prime $7$ it involves a wall of rank three, which the local data alone do not decide, and which the involution
+splits into a line and a CM plane. On the plane the sign of algebraic classes is the Newton--Hodge sign, opposite to the
+Betti sign. The positivity, once proved, gives information about the transcendental block, through reciprocity. All
+four phenomena (the line, the reversal, the wall equivalence, and the information transferred to $W$) are visible at one
+prime of one motive.

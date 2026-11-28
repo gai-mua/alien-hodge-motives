@@ -1,0 +1,518 @@
+'GaiMua.Research.StandardConjectures.AlienHodge.binary_sign_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodge.ahm_T1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodge.ahm_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodge.beta_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodge.sign_sq' depends on axioms: [propext, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodge.wall_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodge.wall_hr_iff_ahc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodge.ahc_of_tate_hr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodge.f_eq_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodge.lambda_of_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodge.asl_hr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodge.binary_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodge.wall_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeII.legendre_pm' depends on axioms: [propext]
+'GaiMua.Research.StandardConjectures.AlienHodgeII.sgn_pm' depends on axioms: [propext]
+'GaiMua.Research.StandardConjectures.AlienHodgeII.pm_mul' depends on axioms: [propext, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeII.hilbert_pm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeII.prod_pm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeII.list_prod_pm' depends on axioms: [propext, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeII.hasse_pm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeII.hInf_pm' depends on axioms: [propext]
+'GaiMua.Research.StandardConjectures.AlienHodgeII.hasseInf_pm' depends on axioms: [propext, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeII.eq_of_mul_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeII.kappa_pm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeII.kappaInf_pm' depends on axioms: [propext, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeII.kappa_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeII.kappa_erase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeII.hr_iff_ahc_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeII.pos_of_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeII.diag_triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeII.lambda_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeII.kappa_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeII.blocks_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.g_inf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.g_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.fixed_point_beta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.fixed_point_hr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.fixed_point_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q47' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q59' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q67' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q71' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q127' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q131' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q139' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q151' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q163' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q167' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q179' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q191' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q199' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q211' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeIII.wall_q307' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeNode1.sigma_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeNode1.sigma_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeNode1.sigma_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeNode1.form_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeNode1.form_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeNode1.form_sigma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeNode1.eplus_eigen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeNode1.eminus_eigen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeNode1.eigen_orth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeNode1.gram_minus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeNode1.gram_plus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeNode1.disc_similitude' depends on axioms: [propext, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeNode1.ogus_rank2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeNode1.unit_disc_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeNode1.hilbert_sq_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeNode1.hilbert_unit_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeNode1.ogus_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeNode1.line_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeNode1.cm_block_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeNode1.diag_pos_def' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeNode1.node1_hr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeNode1.cm_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.hilbert_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.cm_block_pos_ab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.ogus_bridge_ab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.world_hr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S33.sigma_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S33.sigma_A' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S33.sigma_B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S33.form_A' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S33.form_B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S33.form_sigma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S33.eigen_orth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S33.gram_minus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S33.gram_plus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S3.sigma_A' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S3.sigma_B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S3.form_A' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S3.form_B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S3.form_sigma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S3.eigen_orth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S3.gram_minus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.S3.gram_plus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.s33_q7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.s3_q5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWorlds.s3_q11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_D6_13_12' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_D6_19_8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_D6_37_31' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_D6_37_36' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_D6_43_16' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_D6_61_34' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_D6_61_41' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_D6_73_10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_D6_73_64' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_D6_79_41' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_7_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_7_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_7_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_11_10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_17_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_17_13' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_19_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_19_10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_19_18' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_23_17' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_23_19' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_23_22' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_29_16' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_29_20' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_31_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_31_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_31_25' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_31_26' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_37_9' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_37_33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_43_32' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_43_39' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_43_42' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_47_10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_47_33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_47_35' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_47_39' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_47_41' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_47_43' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_47_46' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_53_13' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_53_28' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_53_36' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_53_49' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_59_58' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_67_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_67_48' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_67_50' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_67_63' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_67_66' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_71_26' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_71_41' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_71_70' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_73_18' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_73_69' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_79_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_79_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_79_14' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_79_17' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_79_27' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_79_41' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_79_53' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_79_63' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_79_66' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_79_74' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H2_79_78' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H4_13_9' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H4_29_20' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H4_37_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H4_41_18' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H4_73_32' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H8_73_9' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H12_37_30' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H12_37_33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H12_61_25' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H12_73_12' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeWalls.wall_H12_73_69' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeTheory.bettiC_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeTheory.bettiC_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeTheory.alien_sign_flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeTheory.summand_hr_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeTheory.summand_hr_inert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgePrinciples.sign_core' depends on axioms: [propext, Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgePrinciples.rank2_sign_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgePrinciples.rank2_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgePrinciples.rank2_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgePrinciples.decide_le3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgePrinciples.decide_blocks' depends on axioms: [propext]
+'GaiMua.Research.StandardConjectures.AlienHodgePrinciples.blind_rank4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgePrinciples.odd_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgePrinciples.decide_nonvacuous' does not depend on any axioms
+'GaiMua.Research.StandardConjectures.AlienHodgeOverF.trace_form_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeOverF.anchor_principle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeOverF.anchor_necessary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeOverF.real_place_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeOverF.anchor_nonvacuous' does not depend on any axioms
+'GaiMua.Research.StandardConjectures.AlienHodgeDiscriminant.antipalindromic_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeDiscriminant.antipalindromic_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeDiscriminant.lines_same_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeDiscriminant.rank4_wall_bit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GaiMua.Research.StandardConjectures.AlienHodgeDiscriminant.antipalindromic_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

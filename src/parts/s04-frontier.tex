@@ -1,0 +1,173 @@
+% Section 4. The state of the two summits, and the gap the paper addresses.
+\section{The frontier}\label{sec:frontier}
+
+This section surveys what is known about the two summits, as of November 2026, and identifies the class of fourfolds to
+which the methods of the paper apply. Results that have appeared only as preprints are marked as such.
+
+\subsection{The arithmetic summit}\label{ss:frontier-arithmetic}
+For nearly fifty years after its formulation the Hodge-type conjecture saw little progress beyond divisors. Milne
+showed that the Hodge conjecture for complex abelian varieties of CM type would imply $\Hdg$ for abelian varieties in
+positive characteristic \cite{Milne2002}. The first unconditional case beyond divisors is Ancona's theorem that $\Hdg$
+holds for abelian fourfolds over any field \cite{Ancona2021}; Ancona describes it as ``the first unconditional result
+on the conjecture since its formulation''. His proof decomposes the motive of the fourfold into motives of rank two
+attached to quadratic forms, compares the intersection form on algebraic classes with a form on a CM lift place by
+place, and uses $p$-adic Hodge theory to compute the invariant at $p$; the product formula for Hilbert symbols then
+fixes the sign. His Theorem~8.1 concerns a motive $M$ over the ring of integers of a $p$-adic field with a quadratic form
+$q$: if the Betti realisation $V_{\mathrm B}$ of $M$ and the space $V_Z$ of numerical classes of its special fibre both
+have dimension two, and $q$ polarises $V_{\mathrm B}$, then $q$ is positive definite on~$V_Z$ \cite[Thm.~8.1]{Ancona2021}.
+For a motive of Hodge type $(1,-1)+(-1,1)$ the polarisation is negative definite on $V_{\mathrm B}$, so the theorem
+already exhibits a reversal of sign between the Betti form and the form on algebraic classes; \cref{sec:reversal}
+returns to this.
+
+The method has since been extended in three directions. Ito, Ito and Koshikawa proved $\Hdg$ for the square of a K3
+surface and for all powers of certain K3 surfaces, using CM liftings and the Kuga--Satake construction
+\cite{ItoItoKoshikawa2025}. Koshikawa proved the numerical form for the square of a simple abelian variety of prime
+dimension \cite{Koshikawa2024}. Agugliaro constructed, for every prime $p$ and every $g>4$, infinitely many abelian
+varieties of dimension $g$ over $\overline{\F}_p$ satisfying $\Hdg$, with Tate classes that are neither Lefschetz
+classes nor specialisations of Hodge classes of CM lifts \cite{Agugliaro2026}, and proved $\Hdg$ for powers of abelian
+threefolds (preprint, \cite{Agugliaro2025}). Ancona and Marmora proved that for varieties over finite fields with a CM
+lifting, such as abelian varieties and products of K3 surfaces, the signature predicted by $\Hdg$ holds modulo four:
+the discriminant and the Hilbert symbol of the intersection form are those predicted \cite{AnconaMarmora2025}.
+Harashita gave an elementary proof of $\Hdg$ for Hermitian hypersurfaces, whose middle cohomology is spanned by linear
+subspaces, with an explicit $p$-adic bound (preprint, \cite{Harashita2026}).
+
+On the side of the Tate conjecture, which together with $\Hdg$ yields $D$, Broe proved the Tate conjecture for abelian
+fourfolds over finite fields, deducing all the standard conjectures for them (preprint, \cite{Broe2026}), and Broe and
+Jiang extended it to abelian fourfolds over finitely generated fields (preprint, \cite{BroeJiang2026}); both reduce to
+Markman's algebraicity of Weil classes \cite{Markman2025}. Milne's survey \cite{Milne2016} describes the relation
+between the Tate conjecture, the Hodge-type conjecture and the Riemann hypothesis over finite fields.
+
+Every unconditional case above is of abelian or K3 type, or is spanned by linear cycles: the motive in question is
+reached from abelian varieties or K3 surfaces by known algebraic correspondences, or has all its cohomology algebraic.
+The methods use either a CM lift, whose Betti realisation supplies the sign at the archimedean place, or a
+representation-theoretic argument on a motive with large symmetry.
+
+\subsection{The methods}\label{ss:frontier-methods}
+The proofs of the arithmetic cases share a structure, which we describe because the method of this paper modifies it.
+
+\emph{Reduction to small blocks.} Ancona decomposes the motive of an abelian fourfold $A$ over $\Fqbar$ by means of
+Lefschetz classes and Frobenius into pieces on which the question reduces either to Lefschetz classes, for which
+positivity follows from the Hodge index theorem and the structure of the Lefschetz ring, or to ``exotic'' motives of rank
+two whose algebraic classes are not Lefschetz \cite[\S\S5--7]{Ancona2021}. This is a decomposition by algebraic
+correspondences into blocks of small rank, as in \cref{thm:decide}.
+
+\emph{A global form.} An abelian variety over a finite field, with a choice of CM structure, lifts to an abelian scheme
+with complex multiplication over the ring of integers of a $p$-adic field, by a theorem of Tate in Honda--Tate theory, and
+the motivic decomposition lifts with it \cite[Thm.~6.10, Cor.~6.12]{Ancona2021}. The exotic motive of rank two thereby
+becomes the special fibre of a motive over the $p$-adic ring whose Betti realisation is a rational quadratic plane
+$V_{\mathrm B}$ with a polarisation. The $\ell$-adic realisations of the special fibre, for $\ell\ne p$, are the localisations
+of $V_{\mathrm B}$, by smooth proper base change. Ancona works with numerical equivalence throughout, because it is not
+known that homological equivalence commutes with extension of scalars \cite[Rem.~6.9]{Ancona2021}.
+
+\emph{The invariant at $p$.} The quadratic space of numerical classes $V_Z$, of dimension two, and $V_{\mathrm B}$ are compared
+at every place. At $\ell\ne p$ they agree. At $\infty$, $V_{\mathrm B}$ has the sign of the polarisation. At $p$, the comparison
+goes through the crystalline realisation and $p$-adic Hodge theory: Ancona computes the $p$-adic periods of the lift and
+shows that the Hasse invariant of $V_Z\otimes\Q_p$ is the one that makes the product formula for $V_Z$ consistent with a
+positive definite form \cite[\S\S10--13]{Ancona2021}. Reciprocity then forces $V_Z$ to be positive definite.
+
+The theorem of Ancona and Marmora extends the computation at $p$ to all motives with a CM lift, and obtains the
+discriminant and the Hasse invariant of the space of algebraic classes in general \cite{AnconaMarmora2025}; the
+statement modulo four is what \cref{lem:real} allows one to deduce from such a computation. Ito, Ito and Koshikawa combine
+their earlier results on CM liftings of K3 surfaces and on the Tate conjecture for the square of a K3 surface with the
+positivity of the Rosati involution on the Kuga--Satake abelian variety \cite{ItoItoKoshikawa2025,KugaSatake1967}. The
+Tate conjecture for K3 surfaces themselves is due to Charles and to Madapusi Pera \cite{Charles2013,MadapusiPera2015},
+again through the Kuga--Satake construction, which Deligne had used to prove the Weil conjectures for K3 surfaces
+\cite{Deligne1972}.
+
+In these arguments the global form at the archimedean place is supplied by a lift of CM type, and the sign of the
+algebraic classes is obtained by comparing the lift with the special fibre at $p$ through $p$-adic Hodge theory; the sign
+of a block on the lift and the sign of the algebraic classes in its reduction need not agree (\cref{rem:ahc1-evidence}). (Harashita's
+proof for Hermitian varieties is different in kind: the middle cohomology is spanned by explicit linear cycles and the
+intersection matrix is computed directly.) The method of \cref{part:summit} keeps the reduction to small blocks and the reciprocity
+argument, but obtains the global forms from the Betti realisation of a lift that is \emph{not} of CM type, through an
+algebraic involution, and obtains the invariant at $p$ from Ogus's classification of supersingular K3 crystals rather
+than from $p$-adic periods.
+
+\subsection{The geometric summit}\label{ss:frontier-geometric}
+Over $\C$ the Lefschetz conjecture is known for abelian varieties \cite{Lieberman1968}, for varieties whose cohomology
+is spanned by algebraic classes, and in the following cases among fourfolds and their higher-dimensional relatives.
+Charles and Markman proved all the standard conjectures for hyper-K\"ahler varieties deformation equivalent to Hilbert
+schemes of points on K3 surfaces, by Verbitsky's theory of hyperholomorphic sheaves \cite{CharlesMarkman2013}. Foster
+proved $B$ for hyper-K\"ahler varieties of generalised Kummer type in certain degrees and then for those of dimension
+$4d$ (preprints, \cite{Foster2023,Foster2025}). Voisin proved $B$ in degree two for hyper-K\"ahler fourfolds covered by
+Lagrangian subvarieties that have Picard number one and are general in moduli, and showed that for Lagrangian
+fibrations $B$ in degree two follows from the SYZ conjecture on the divisor classes of such fibrations
+\cite{Voisin2022}. Ancona, Cavicchi, Laterveer and
+Sacc\`a proved $B$ for the hyper-K\"ahler tenfolds of Laza, Sacc\`a and Voisin, through a relative form of the
+conjecture for Lagrangian fibrations satisfying the hypotheses of Ng\^o's support theorem (preprint, \cite{ACLS2023}),
+and Hartlieb and Shah proved it for all hyper-K\"ahler varieties of OG10 type (preprint, \cite{HartliebShah2026}).
+Arapura's notion of motivation gives $B$ for moduli spaces of sheaves on curves and surfaces that are motivated by the
+underlying curve or surface \cite{Arapura2006}.
+
+The methods for the geometric summit share a different structure. A criterion recorded by Charles and Markman reduces
+$B(X)$ in a given degree to the existence of algebraic correspondences whose images span the cohomology in that degree
+\cite[\S2]{CharlesMarkman2013}. For varieties of $K3^{[n]}$-type the required correspondences come from a moduli space $M$ of
+sheaves on a K3 surface: the characteristic class of a universal family on $M\times M$, transported along a family of
+deformations, remains algebraic on every projective fibre, by Markman's theorem relying on Verbitsky's hyperholomorphic
+sheaves \cite[Thm.~4.1]{CharlesMarkman2013}, and a study of the cohomology ring shows that it generates enough. The
+results for OG10 type use twisted hyperholomorphic sheaves built from Lagrangian fibrations \cite{HartliebShah2026};
+Arapura's results reduce to curves and surfaces through dominating correspondences \cite{Arapura2006}. In each case an algebraic cycle is produced by a geometric
+construction tied to the specific type of the variety.
+
+Two results bear directly on \cref{sec:ahc2}. Maulik, Shen and Yin proved that the decomposition theorem for the
+Hitchin fibration is induced by algebraic cycles, and that the inverse of the relative hard Lefschetz isomorphism is
+induced by a relative algebraic correspondence (preprint, \cite{MaulikShenYin2024}); this is the motivic decomposition
+conjecture of Corti and Hanamura \cite{CortiHanamura2000} and the relative Lefschetz conjecture in one case. De Cataldo
+and Migliorini's Hodge-theoretic proof of the decomposition theorem \cite{deCataldoMigliorini2005} supplies the two
+commuting Lefschetz actions on which \AHCII{} is built. Beilinson showed that the standard conjectures would follow from
+the existence of a motivic $t$-structure, or from a weak form of Suslin's Lawson homology conjecture
+\cite{Beilinson2012}.
+
+For a general fourfold over $\C$ none of these applies, and $B$ is open; it is open already in degree two for general
+threefolds (\cref{ss:known}).
+
+\subsection{A summary}\label{ss:summary-table}
+\Cref{tab:known} summarises the classes of varieties of dimension four or of the relevant degree for which one of the
+two summits is known, with the method. Entries marked P are preprints.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.36\textwidth}>{\raggedright\arraybackslash}p{.26\textwidth}
+  >{\raggedright\arraybackslash}p{.3\textwidth}@{}}
+\toprule
+Class & Statement & Method\\\midrule
+divisors, any dimension, any characteristic & $\Hdg$ for $j=1$ & Hodge index theorem \cite{Grothendieck1958}\\
+abelian varieties & $B$ & Lieberman \cite{Lieberman1968}\\
+abelian fourfolds over $\Fqbar$ & $\Hdg$ & rank-two motives, $p$-adic periods \cite{Ancona2021}\\
+squares and powers of K3 surfaces over $\Fqbar$ & $\Hdg$ & CM lifts, Kuga--Satake \cite{ItoItoKoshikawa2025}\\
+squares of simple abelian varieties of prime dimension & numerical $\Hdg$ & \cite{Koshikawa2024}\\
+powers of abelian threefolds; examples in every $g>4$ & $\Hdg$ & \cite{Agugliaro2025} (P), \cite{Agugliaro2026}\\
+CM-liftable varieties over $\Fqbar$ & signature mod $4$ & Hilbert symbol at $p$ \cite{AnconaMarmora2025}\\
+Hermitian hypersurfaces & $\Hdg$ & linear cycles \cite{Harashita2026} (P)\\
+abelian fourfolds over $\Fqbar$ & Tate, hence $D$ & Weil classes \cite{Broe2026,BroeJiang2026} (P)\\
+$K3^{[n]}$ type & $B$, all & hyperholomorphic sheaves \cite{CharlesMarkman2013}\\
+generalised Kummer type & $B$ & \cite{Foster2023,Foster2025} (P)\\
+OG10 type & $B$ & Lagrangian fibrations \cite{ACLS2023,HartliebShah2026} (P)\\
+Hitchin systems & relative $B$, decomposition & \cite{MaulikShenYin2024} (P)\\
+unirational fourfolds, moduli of sheaves on curves and surfaces & $B$ & motivation \cite{Arapura2006}\\
+\midrule
+hypergeometric summands of three fourfolds of Hodge type $(1,1,1,1,1)$ & numerical $\Hdg$ outside $E\cup T$, under \cref{hyp:geometric}
+  & Levelt splitting, Ogus, reciprocity (this paper)\\
+\bottomrule
+\end{tabular}
+\caption{Known cases of the two summits and nearby statements.}\label{tab:known}
+\end{table}
+
+\subsection{The gap}\label{ss:gap}
+The fourfolds over finite fields for which $\Hdg$ in codimension two is unknown include all those whose middle
+cohomology contains a transcendental part with $h^{4,0}>0$ that is not of abelian or K3 type in the above sense: the
+part is not known to be reached from abelian varieties or K3 surfaces by an algebraic correspondence compatible with
+the intersection forms. For such a part there is no CM lift to supply the archimedean sign, and no known algebraic
+correspondence to transport positivity from a case already settled. Hypergeometric motives of weight four with Hodge
+numbers $(1,1,1,1,1)$ are of this kind; the Dwork family of sextic fourfolds
+\[
+  x_0^6+x_1^6+\dots+x_5^6-6\psi\,x_0x_1\cdots x_5=0
+\]
+is the classical example, and its primitive middle cohomology carries such a motive. At a prime where the Tate classes
+of such a motive form a block of rank three that does not split, the local data do not determine the sign; we call such
+a prime a \emph{wall} (\cref{def:wall}). The Dwork walls are not resolved in this paper. What we show is that when an
+algebraic involution splits the Tate part into pieces of rank at most two, the local data do determine the sign, and
+the sign is the Newton--Hodge sign rather than the Betti sign. Among the hypergeometric data of rank at most eight with
+$\beta\equiv\alpha+\frac12$, the three motives \eqref{eq:worlds} are the only ones of rank five with Hodge numbers
+$(1,1,1,1,1)$ (\cref{prop:scan}).

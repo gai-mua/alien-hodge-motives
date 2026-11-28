@@ -1,0 +1,354 @@
+% Section 11. Proof of the fixed-point theorem.
+\section{Proof of the fixed-point theorem}\label{sec:proof}
+
+Throughout this section $\Mot$ is one of $\Hone$, $\Sthreethree$, $\Sthree$, \cref{hyp:geometric} is assumed, $X$, $e$,
+$\sigma$ and $E$ are as there, and $q\notin E$ is a prime; $\ell$ denotes a prime different from $q$. We write
+$M_\ell=S_\ell\oplus C_\ell$ for the Levelt splitting of the $\ell$-adic realisation at $q$ (\cref{ss:splitting}), $\phi$
+for the normalised Frobenius, $K=K_\Mot$, $d_S>0$ for the Gram determinant of $S_{\mathrm B}$ and $a,b<0$ for the diagonal
+entries of the cup product on $C$, so that $C_\ell\simeq\form{a,b}\otimes\Ql$ for every $\ell\ne q$.
+
+The space of algebraic classes is taken modulo numerical equivalence: we write $\mathcal Z$ for the $\Q$-vector space of
+codimension-two cycles on $X_{\Fqbar}$ with rational coefficients, projected by $e$, modulo numerical equivalence. Its
+elements are represented by their classes in $M_\ell$ and in the crystalline realisation, and the intersection form on
+$\mathcal Z$ is computed in either. This is the numerical form of $\Hdg$ (\cref{rem:numerical}).
+
+\subsection{The structure of Frobenius}\label{ss:frob-structure}
+The map $\phi$ preserves $S_\ell$ and $C_\ell$, since $\sigma$ is defined over $\Q$, and is orthogonal on each. Its
+characteristic polynomials on $S_\ell$ and on $C_\ell$ have rational coefficients independent of $\ell$: they are computed
+by the traces of the correspondences $\Gamma_{\Frob^n}\circ e(1\pm\sigma)/2$, which are rational numbers by the Lefschetz
+trace formula, together with the theorem of Katz and Messing.
+
+On $S_\ell$, of rank three, $\phi$ has the eigenvalue $\lambda=\det(\phi|S_\ell)=\pm1$, and its other two eigenvalues
+$\zeta,\zeta^{-1}$ are the roots of $x^2-tx+1$ with $t\in\Q$.
+
+\begin{definition}[Exceptional primes]\label{def:exceptional}
+The prime $q$ is \emph{$W$-exceptional} if $\zeta$ is a root of unity, and \emph{$C$-exceptional} if $q$ splits in $K$
+and $C_\ell$ is potentially Tate. We write $T$ for the set of exceptional primes.
+\end{definition}
+
+Since $x^2-tx+1$ has rational coefficients, $\zeta$ is a root of unity exactly when $t\in\{-2,-1,0,1,2\}$.
+
+\begin{lemma}\label{lem:frob-structure}
+Let $q\notin E\cup T$. Then the $\lambda$-eigenspace $L$ of $\phi$ on $S_\ell$ is a line, its orthogonal complement
+$W=L^\perp\cap S_\ell$ is a binary block on which $\phi\in\SO(W)$ has characteristic polynomial $x^2-tx+1$ with
+$t^2<4$, and the Tate part of $M_\ell$ is $L$ if $C_\ell$ is not potentially Tate, and $L\oplus C_\ell$ otherwise.
+\end{lemma}
+
+\begin{proof}
+Since $q$ is not $W$-exceptional, $\zeta\ne\pm1$ and $\zeta$ is not a root of unity, so the eigenvalue $\lambda$ has
+multiplicity one and $W=\ker(\phi^2-t\phi+1)$ is a $\phi$-stable plane orthogonal to $L$ (\cref{ss:frobenius}), on which
+$\det\phi=\zeta\zeta^{-1}=1$. The roots lie on the unit circle and are not real, so $t^2<4$. The Tate part of $S_\ell$ is
+$L$, and $C_\ell$ is either potentially Tate or contains no potentially Tate vector at all: if $\phi|C_\ell$ had one
+eigenvalue a root of unity, the other, being its inverse or its conjugate over $\Q$, would be one too.
+\end{proof}
+
+\begin{lemma}[The splitting of algebraic classes]\label{lem:alg-split}
+Let $q\notin E\cup T$. Then $\mathcal Z=\mathcal Z^+\oplus\mathcal Z^-$ orthogonally, where $\mathcal Z^\pm$ is the
+$(\pm1)$-eigenspace of the action of $\sigma$; the classes of $\mathcal Z^+$ lie in $L$ and those of $\mathcal Z^-$ lie in
+$C_\ell$. If $C_\ell$ is not potentially Tate, $\mathcal Z^-=0$.
+\end{lemma}
+
+\begin{proof}
+The correspondence $e\sigma e$ acts on cycles and on numerical classes, compatibly with the cycle class maps, and its
+square is $e$; the projectors $\frac12(e\pm e\sigma e)$ have rational coefficients, so $\mathcal Z=\mathcal
+Z^+\oplus\mathcal Z^-$. The action of $\sigma$ on $M_\ell$ is $\pm\sigH$, an isometry of $S$, hence of the cup product
+$cS$; so the two eigenspaces are orthogonal, in $M_\ell$ and in $\mathcal Z$. By \cref{lem:alg-in-tate} the classes lie
+in the Tate part, which is $L\oplus C_\ell$ or $L$ by \cref{lem:frob-structure}; the classes of $\mathcal Z^+$ lie in the
+Tate part of $S_\ell$, which is $L$, and those of $\mathcal Z^-$ in the Tate part of $C_\ell$.
+\end{proof}
+
+\subsection{The line}\label{ss:line}
+
+\begin{proposition}[The line]\label{prop:line}
+Let $q\notin E\cup T$. Then $\dim\mathcal Z^+\le1$, and every nonzero $z\in\mathcal Z^+$ has $\langle z,z\rangle>0$.
+\end{proposition}
+
+\begin{proof}
+For every $\ell\ne q$, $d(S_\ell)\equiv c^3d_S\equiv c\,d_S$, and $d(W)\equiv4-t^2$ by \cref{lem:disc-binary}; so
+$L\simeq\form{u}\otimes\Ql$ with
+\[
+  u=c\,d_S\,(4-t^2)\in\Q_{>0}.
+\]
+The line $L$ is nondegenerate, so a nonzero vector of it has nonzero square. Let $z\in\mathcal Z^+$ be nonzero, with
+$v=\langle z,z\rangle$. If $v=0$, the class of $z$ in $L$ is zero for every $\ell$, and then $z$ is orthogonal to all of
+$\mathcal Z$ (by \cref{lem:alg-split} and since $z$ has zero image in $L$), so $z=0$ in $\mathcal Z$; hence $v\ne0$. The
+class of $z$ spans $L$, so $v\equiv u$ in $\Ql^\times/\Ql^{\times2}$ for every $\ell\ne q$, that is, $uv$ is a square in
+$\Ql$ for all $\ell\ne q$. By \cref{lem:square-class}, $v>0$. If $z,z'\in\mathcal Z^+$, their classes are proportional in
+$L$, and the ratio is $\langle z,z'\rangle/\langle z,z\rangle\in\Q$, so $z'$ is a rational multiple of $z$ modulo the
+classes with zero image, which are zero in $\mathcal Z$; hence $\dim\mathcal Z^+\le1$.
+\end{proof}
+\lean{AlienHodgeNode1.line_pos,AlienHodgeNode1.disc_similitude,SpinorTate.sign_by_square_class}
+
+The proposition uses no information at $q$ beyond the characteristic polynomial: the sign of the algebraic classes on
+the line is fixed by the rational number $c\,d_S(4-t^2)$, that is, by the Betti form on $S_{\mathrm B}$ and by the
+discriminant of the transcendental plane $W$. This is where the Levelt splitting does its work. Without $\sigma$, the
+Tate part at an inert prime would be the rank-three space $L\oplus C$, whose square class is still global but whose Hasse
+invariants are not (\cref{ss:walls}).
+
+\subsection{The crystalline input}\label{ss:ogus}
+Let $H\subset e\,\Hcris^4(X_k/W)$, $k=\Fqbar$, $W=W(k)$, be the integral $(-1)$-eigen-summand of $e\sigma e$, with the cup
+product and with $\Phi=q^{-1}F$, where $F$ is the $\sigma$-semilinear crystalline Frobenius. (Here $q$ is a prime, so
+$F$ is the Frobenius of \cref{lem:cris-class}, with $p=q$.)
+
+\begin{proposition}[Ogus]\label{prop:ogus}
+Suppose $q\notin E$ and that $C_\ell$ is potentially Tate. Then $(H,\Phi)$ is a supersingular K3 crystal of rank two in
+the sense of \cite[Def.~3.1]{Ogus1979}. Its Tate module $T_H=\{x\in H:\Phi x=qx\}$ is a free $\Z_q$-module of rank two,
+and there are units $u_2,u_3\in\Z_q^\times$ such that
+\[
+  T_H\simeq\form{q\,u_2,\ q\,u_3},\qquad -u_2u_3\ \text{is not a square modulo}\ q,
+\]
+so that $T_H\otimes\Q_q$ is anisotropic and $\ve_q(T_H\otimes\Q_q)=-1$. The crystalline class of every element of
+$\mathcal Z^-$ lies in $T_H\otimes\Q_q$.
+\end{proposition}
+
+\begin{proof}
+The conditions of \cite[Def.~3.1]{Ogus1979} are: (a) $q^2H\subset\Phi(H)$, (b) $\Phi\otimes k$ has rank one, (c) the form
+is perfect, (d) $\langle\Phi x,\Phi y\rangle=q^2\sigma\langle x,y\rangle$. Condition (d) holds because the cup product
+$H^4\times H^4\to H^8$ is compatible with $F$, and $F$ acts on $H^8$ of the fourfold by $q^4$. Condition (c) is part
+of (H3). For (a) and (b): $C_{\mathrm B}$ has Hodge type $(3,1)+(1,3)$ (\cref{prop:split}), so the de Rham realisation of
+the summand has Hodge numbers $h^{3,1}=h^{1,3}=1$; by (H3) and Mazur's theorem \cite{Mazur1973}, in the form of
+\cite[Thm.~8.26]{BerthelotOgus1978} for a summand cut out by a projector compatible with the Hodge filtration and with
+Frobenius, the image of $F$ on $H$ is $qH'+q^3H''$ for a splitting $H=H'\oplus H''$ into rank-one summands, so that
+$\Phi(H)=H'+q^2H''$, which gives (a) and (b). The crystal is supersingular: the eigenvalues of $\phi$ on $C_\ell$ are roots
+of unity, so by the theorem of Katz and Messing all slopes of $F$ on $H$ are $2$, and all slopes of $\Phi$ are~$1$.
+
+For a supersingular K3 crystal of rank $n$ over $k$, $p=q>2$, Ogus proves that $T_H$ is free of rank $n$ with
+nondegenerate form \cite[Thm.~3.3]{Ogus1979}, that the $q$-adic valuation of its discriminant is $2\sigma_0$ with
+$\sigma_0\ge1$ and its Hasse invariant is $-1$ \cite[Prop.~3.13]{Ogus1979}, and that $T_H\simeq(T_0,q\langle\,,\rangle_0)
+\oplus(T_1,\langle\,,\rangle_1)$ with perfect forms, $T_0$ of rank $2\sigma_0$, and the discriminant $d_0$ of
+$\langle\,,\rangle_0$ satisfying $\bigl(\frac{d_0}{q}\bigr)=-\bigl(\frac{-1}{q}\bigr)^{\sigma_0}$ \cite[Thm.~3.4]{Ogus1979}. For
+$n=2$ we have $\sigma_0=1$ and $T_1=0$; diagonalising the perfect binary form $\langle\,,\rangle_0$ over $\Z_q$ as
+$\form{u_2,u_3}$ gives the stated shape, and $\bigl(\frac{u_2u_3}{q}\bigr)=-\bigl(\frac{-1}{q}\bigr)$ says that $-u_2u_3$ is a
+nonsquare. A binary form whose discriminant is minus a nonsquare is anisotropic.
+
+Finally, if $Z$ is a cycle of codimension two on $X_k$, its crystalline class satisfies $F(\cl Z)=q^2\cl(Z)$ by
+\cref{lem:cris-class}, and the projection to $H\otimes\Q_q$ commutes with $F$, so $\Phi$ fixes it up to the factor $q$:
+$\Phi x=qx$. An element $x\in H\otimes\Q_q$ with $\Phi x=qx$ lies in $T_H\otimes\Q_q$, since $q^Nx\in H$ for $N$ large and
+then $q^Nx\in T_H$.
+\end{proof}
+\lean{AlienHodgeNode1.ogus_rank2,AlienHodgeNode1.unit_disc_square}
+
+\subsection{The CM block}\label{ss:cm}
+
+\begin{proposition}[The CM block]\label{prop:cm}
+Let $q\notin E\cup T$ be inert in $K$. Then every nonzero $z\in\mathcal Z^-$ has $r=\langle z,z\rangle>0$.
+\end{proposition}
+
+\begin{proof}
+If $C_\ell$ is not potentially Tate, $\mathcal Z^-=0$. Otherwise let $z\in\mathcal Z^-$ be nonzero. Its crystalline class
+$z_{\mathrm{cris}}$ lies in the anisotropic plane $T_H\otimes\Q_q$ (\cref{prop:ogus}). If $z_{\mathrm{cris}}=0$, then $z$ is
+orthogonal to every algebraic class, the intersection form being computed crystalline, so $z=0$ in $\mathcal Z$;
+hence $z_{\mathrm{cris}}\ne0$ and $r=\langle z_{\mathrm{cris}},z_{\mathrm{cris}}\rangle\ne0$. For the same reason the
+$\ell$-adic class of $z$ is nonzero for every $\ell\ne q$.
+
+At $\ell\ne q$: $C_\ell\simeq\form{a,b}\otimes\Ql$ represents $r$, so $\hilb{r}{-ab}{\ell}=\hilb{a}{b}{\ell}$ by
+\cref{lem:binary-rep}.
+
+At $q$: $T_H\otimes\Q_q\simeq\form{qu_2,qu_3}$ represents $r$, so $\hilb{r}{-q^2u_2u_3}{q}=\ve_q(T_H\otimes\Q_q)=-1$ by
+\cref{lem:binary-rep} and \cref{prop:ogus}. Since $q$ is inert in $K=\Q(\sqrt{-ab})$ and $q\nmid ab$ (as $q\notin E$),
+$-ab$ is a unit nonsquare modulo $q$; so is $-u_2u_3$; their ratio is a square in $\Q_q$, and therefore
+$\hilb{r}{-ab}{q}=\hilb{r}{-u_2u_3}{q}=\hilb{r}{-q^2u_2u_3}{q}=-1$.
+
+Reciprocity: $\hilb{a}{b}{q}=1$ since $a,b$ are units at $q$, and $\hilb{a}{b}{\infty}=-1$ since $a,b<0$; so
+$\prod_{\ell\ne q}\hilb{a}{b}{\ell}=-1$, the product over the finite places other than $q$. Then
+\[
+  \hilb{r}{-ab}{\infty}=\hilb{r}{-ab}{q}\prod_{\ell\ne q}\hilb{r}{-ab}{\ell}=(-1)\prod_{\ell\ne q}\hilb{a}{b}{\ell}=1.
+\]
+Since $-ab<0$, this says $r>0$.
+\end{proof}
+\lean{AlienHodgeWorlds.cm_block_pos_ab,AlienHodgeWorlds.ogus_bridge_ab,AlienHodgeNode1.cm_block_pos,AlienHodgeNode1.ogus_bridge,AlienHodgePrinciples.rank2_odd}
+
+The proof is the odd case of the sign law (\cref{cor:odd-even}), with the $q$-adic symbol supplied by Ogus. It
+treats one class at a time: it does not use that $C_\ell$ is spanned by algebraic classes. The Lean statement
+\code{AlienHodgeWorlds.cm_block_pos_ab} is the reciprocity argument with the local symbols as hypotheses, and
+\code{ogus_bridge_ab} is the step from Ogus's normal form to the symbol at $q$.
+
+\subsection{The determinant on the CM block}\label{ss:cm-det}
+Let $\ve_C$ be the character $\Frob_q\mapsto\det(\phi|C_\ell)$ of $\Gal(\Qbar/\Q)$; it is quadratic, and unramified
+outside $\ell$ and the bad primes of the datum, by (H1).
+
+\begin{lemma}\label{lem:cm-det}
+$\ve_C=\chi_K$, the quadratic character of $K$. Consequently, at a prime $q\notin E$ inert in $K$, $\phi$ acts on
+$C_\ell$ as a reflection, with eigenvalues $1$ and $-1$, and $C_\ell$ is potentially Tate; at a prime split in $K$, $\phi$
+acts on $C_\ell$ as a rotation.
+\end{lemma}
+
+\begin{proof}
+Complex conjugation acts on $C_{\mathrm B}\otimes\C=H^{3,1}\oplus H^{1,3}$ through the real Frobenius $F_\infty$, which
+exchanges $H^{3,1}$ and $H^{1,3}$; so it is an involution of trace zero on a plane, with determinant $-1$. By the
+comparison isomorphism, $\ve_C$ is odd. Next, if $C_\ell$ is not potentially Tate at a prime $q$, then $\phi|C_\ell$ is not
+a reflection (a reflection has eigenvalues $\pm1$), so $\ve_C(q)=1$. The computations of \cref{app:data} exhibit, for
+every quadratic character $\chi\ne1,\chi_K$ unramified outside $\ell$ and the bad primes of the datum, a prime $q$ with
+$\chi(q)=-1$ at which $C_\ell$ is not potentially Tate; so $\ve_C\notin\{\chi\}$. Hence $\ve_C\in\{1,\chi_K\}$, and as $\ve_C$
+is odd, $\ve_C=\chi_K$. An element of $\Orth(2)$ of determinant $-1$ is a reflection; one of determinant $1$ is a
+rotation.
+\end{proof}
+
+The lemma is the rank-two case of the discriminant-field principle (\cref{ss:disc-field}): $F_C=\Q(\sqrt{-d(C_{\mathrm
+B})})=K$. It locates the walls: at the primes inert in $K$ the Tate part is $L\oplus C$, of rank three, and at the split
+primes it is the line $L$, except at the exceptional primes.
+
+\subsection{The density of the exceptional primes}\label{ss:density}
+
+We first record a lemma on the orthogonal group in three variables. Let $V$ be a nondegenerate quadratic space of
+dimension three over $\Ql$, $G\subset\Orth(V)$ a compact $\ell$-adic Lie subgroup with Lie algebra $\mathfrak g\subset\mathfrak{so}(V)$,
+and $\psi=\tr-\det$, a locally analytic function on $G$, invariant under conjugation.
+
+\begin{lemma}\label{lem:fibres}
+If $\dim\mathfrak g\ge2$, every fibre of $\psi$ has empty interior in $G$, and so has Haar measure zero.
+\end{lemma}
+
+\begin{proof}
+Suppose $\psi$ is constant on a neighbourhood of $g\in G$. Since $\det$ is locally constant, so is $\tr$, and for $X\in\mathfrak g$ and
+$s$ small $\tr(g\exp(sX))=\sum_k\frac{s^k}{k!}\tr(gX^k)$ is constant; hence $\tr(gX^k)=0$ for all $X\in\mathfrak g$ and $k\ge1$. These are
+polynomial identities in $X$, so they hold on $\mathfrak g\otimes\Qlbar$. We work over $\Qlbar$, where $V$ has a basis $e_1,e_2,e_3$ with Gram matrix antidiagonal, $\langle e_1,e_3\rangle=\langle e_2,e_2\rangle=1$,
+and $\mathfrak{so}(V)\simeq\mathfrak{sl}_2$ has the basis $H=\diag(1,0,-1)$, $N_+$ and $N_-$, with $N_+e_1=0$, $N_+e_2=e_1$,
+$N_+e_3=-e_2$ and $N_-$ its transpose with respect to the form. A subalgebra of dimension at least two of $\mathfrak{sl}_2$ is
+conjugate to the Borel subalgebra spanned by $H$ and $N_+$, or is everything; so after conjugation $\mathfrak g\otimes\Qlbar$
+contains $H$ and $N_+$. From $\tr(gH^k)=0$ for $k=1,2$ we get $g_{11}-g_{33}=0$ and $g_{11}+g_{33}=0$, so $g_{11}=g_{33}=0$; from
+$N_+^2e_3=-e_1$ and $N_+^2e_1=N_+^2e_2=0$ we get $\tr(gN_+^2)=-g_{31}=0$. Therefore $ge_1=g_{21}e_2$. But $e_1$ is isotropic and $e_2$ is not,
+and $g$ is an isometry, so $g_{21}=0$ and $ge_1=0$, which is impossible. A closed subset with empty interior that is the fibre
+of a locally analytic function is a locally analytic subset of positive codimension, and has measure zero
+\cite[n$^\circ$6.4]{Serre1981}.
+\end{proof}
+
+\begin{theorem}\label{thm:density}
+The set $T$ of exceptional primes has natural density zero.
+\end{theorem}
+
+\begin{proof}
+Fix a prime $\ell$ ($\ell=3$ for $\Hone$ and $\ell=5$ for $\Sthreethree$ and $\Sthree$), and let $G_S$ and $G_C$ be the
+closures of the images of $\Gal(\Qbar/\Q)$ in $\Orth(S_\ell)$ and $\Orth(C_\ell)$, compact $\ell$-adic Lie groups.
+Frobenius elements at primes outside $E\cup\{\ell\}$ are defined up to conjugation. By the Chebotarev density theorem in
+the form of \cite[n$^\circ$2.1, Th.~1]{Serre1981}, applied to the finite quotients of $G_S$ and $G_C$, the set of primes
+whose Frobenius lies in a closed subset of Haar measure zero stable under conjugation has density zero; this is the
+argument of \cite[Introduction]{Serre1981} for supersingular primes of elliptic curves.
+
+\emph{$W$-exceptional primes.} These are the primes whose Frobenius lies in
+$\Psi_S=\{g\in G_S:\tr(g)-\det(g)\in\{-2,-1,0,1,2\}\}$, a closed set stable under conjugation: for $g$ with eigenvalues
+$\lambda,\zeta,\zeta^{-1}$, $\lambda=\det g$, one has $\tr g-\det g=\zeta+\zeta^{-1}$. We show that $\Psi_S$ has measure zero by
+examining the Lie algebra $\mathfrak g$ of $G_S$.
+\begin{itemize}[leftmargin=2.2em]
+\item If $\mathfrak g=0$, then $G_S$ is finite and every Frobenius has finite order, so every prime is $W$-exceptional.
+\item If $\mathfrak g$ is spanned by a nilpotent element, then an open subgroup of $G_S$ consists of unipotent elements,
+  and every eigenvalue of every Frobenius is a root of unity.
+\item If $\mathfrak g$ is spanned by a semisimple element $X$, then $X$ has eigenvalues $0,\pm\mu$ with $\mu\ne0$; it fixes a line
+  $L'$ and acts on the plane $W'=L'^\perp$ with eigenvalues $\pm\mu$. Every $g\in G_S$ normalises $\Q_\ell X$, so
+  $gXg^{-1}=\pm X$. If the sign is $+$, $g$ preserves $L'$ and commutes with $X$ on $W'$, so it acts on $W'$ as an element of the
+  torus $T_0$ centralising $X$; if it is $-$, $g$ exchanges the $\pm\mu$-eigenvectors and acts on $W'$ as a reflection. The sign
+  is a continuous homomorphism $G_S\to\{\pm1\}$, hence a quadratic character $\chi$ of $\Gal(\Qbar/\Q)$ unramified outside
+  $\ell$ and the bad primes of the datum, and every prime with $\chi(q)=-1$ is $W$-exceptional. On the kernel of $\chi$, which is open, $\psi(g)=\zeta+\zeta^{-1}$
+  where $g$ rotates $W'$ by $\zeta$, a non-constant analytic function on each coset of $T_0\cap G_S$, whose fibres have measure
+  zero.
+\item If $\dim\mathfrak g\ge2$, the fibres of $\psi$ have measure zero by \cref{lem:fibres}.
+\end{itemize}
+The computations of \cref{app:data} exclude the first two cases and the third case with $\chi\ne1$: there is a prime at which
+$W$ is not potentially Tate, and for every quadratic character $\chi\ne1$ unramified outside $\ell$ and the bad primes of the datum
+there is a prime $q$ with $\chi(q)=-1$ at which $W$ is not potentially Tate. In the remaining cases $\Psi_S$, a finite union of
+fibres of $\psi$, has measure zero.
+
+\emph{$C$-exceptional primes.} By \cref{lem:cm-det}, at a split prime $\phi$ acts on $C_\ell$ as a rotation, and it is
+potentially Tate only if its trace lies in $\{-2,-1,0,1,2\}$. The group $G_C^0=G_C\cap\SO(C_\ell)$ has index at most two in
+$G_C$; it is a compact subgroup of the one-dimensional $\ell$-adic Lie group $\SO(C_\ell)$, and it is infinite, since
+$C_\ell$ is not potentially Tate at some split prime (\cref{app:data}), where Frobenius is a rotation of infinite order. A
+compact subgroup of dimension zero is finite, so $G_C^0$ has dimension one and is open in $\SO(C_\ell)$. The trace is a
+non-constant analytic function on $G_C^0$, so the elements of $G_C^0$ with trace in a finite set form a closed set,
+stable under conjugation, of Haar measure zero in $G_C$, and the $C$-exceptional primes have density zero.
+\end{proof}
+
+\begin{remark}\label{rem:T-finite}
+We do not know whether $T$ is finite. For $\Hone$, among the primes $5\le q\le97$ the only exceptional prime is $q=31$,
+where $W$ is Tate; for $\Sthreethree$ and $\Sthree$ no prime $q\le97$ that we computed is exceptional
+(\cref{app:data}). The $W$-exceptional primes are the primes at which the binary motive $W$, which is not of CM type by
+the theorem just proved, has a Frobenius of finite order; for motives of this kind the expected number of such primes
+up to $x$ is bounded, but we do not know a proof.
+\end{remark}
+
+\subsection{Examples}\label{ss:examples}
+We follow the proof at the first inert primes, in the normalisation of \cref{app:data} and with $c=1$ for definiteness;
+a different value of $c$ multiplies every square class below by $c$ and changes nothing in the signs.
+
+\emph{The motive $\Hone$ at $q=7$.} Here $q\equiv3\pmod4$ is inert in $K=\Q(i)$. The exact computation gives
+$t_W=-\frac{30}{49}$ on $W$, so $4-t_W^2=\frac{8704}{2401}$, and $8704=2^9\cdot17$; the Gram determinant of $S_{\mathrm B}$ is
+$d_S=2048=2^{11}$. The square class of the line is
+\[
+  u=d_S(4-t_W^2)\equiv2\cdot2\cdot17\equiv17,
+\]
+and \cref{prop:line} says that every nonzero algebraic class on $L$ has a square in $17\Q^{\times2}$, which is positive. The
+block $C$ is $\form{-4,-64}\simeq\form{-1,-1}$. A nonzero algebraic class $z\in C$, if there is one, has square $r$ represented
+by $\form{-1,-1}$ at every $\ell\ne7$, so $\hilb{r}{-1}{\ell}=\hilb{-1}{-1}{\ell}$, which is $-1$ at $\ell=2$ and $1$ at the odd
+$\ell\ne7$; and by \cref{prop:ogus}, $\hilb{r}{-1}{7}=-1$. Then $\hilb{r}{-1}{\infty}=(-1)(-1)=1$, and $r>0$. The class $r=7$
+satisfies all these conditions, by the certificates of \cref{ss:cert-local}.
+
+The same conclusion can be reached without separating $L$ from $C$ at the level of classes, by treating the Tate part
+$A=L\oplus C$ as one ternary block. For $\ell\ne7$, $A_\ell\simeq G\otimes\Ql$ with $G=\form{17,-1,-1}$; reciprocity gives
+$\prod_{\ell\ne7}\ve_\ell(A)=\ve_\infty(G)\,\ve_7(G)=(-1)\cdot1=-1$, and at $7$ the crystalline Tate space has Hasse invariant
+$-1$ (the line contributes a symbol $\hilb{x}{u_2u_3}{7}=1$, since $u_2u_3$ is a square modulo $7$). Hence
+$\beta(A)=\prod_{v<\infty}\ve_v(A)=1$. This is the computation that the formal companion records at $24$ inert primes
+(\cref{ss:cert-local}). It shows that $A$ has the local invariants of a positive definite form; since $A$ has rank three,
+\cref{thm:decide} then gives positivity on the algebraic classes, provided they span~$A$. The class-by-class argument of
+\cref{prop:line} and \cref{prop:cm} does not need this proviso.
+
+\emph{The motive $\Hone$ at $q=5$.} Here $q$ splits in $\Q(i)$, the CM plane is a rotation and not Tate, and the Tate part is
+the line. The computation gives $t_W=\frac{34}{25}$, $4-t_W^2=\frac{1344}{625}$, $1344=2^6\cdot21$, and $u\equiv2\cdot21=42$.
+Algebraic classes on $L$ have squares in $42\Q^{\times2}$.
+
+\emph{The motive $\Sthreethree$ at $q=7$.} Again $q$ is inert in $\Q(i)$. The CM plane is $\form{-2,-18}\simeq\form{-2,-2}$, of
+discriminant $36\equiv1$, and $-ab=-36\equiv-1$ is a nonsquare modulo $7$. For a class of square $r$ the local conditions are
+$\hilb{r}{-36}{\ell}=\hilb{-2}{-18}{\ell}$ at $\ell\ne7$ and $\hilb{r}{-36}{7}=-1$, and they force $r>0$; the value $r=7$
+satisfies them at $2$ and $3$ (\cref{ss:cert-local}).
+
+\emph{The motive $\Sthree$ at $q=5$ and $q=11$.} These primes are inert in $\Q(\sqrt{-3})$. The CM plane is $\form{-4,-48}$, of
+discriminant $192\equiv3$, and $-192\equiv-3$ is a nonsquare modulo $5$ and modulo $11$. The local conditions read
+$\hilb{r}{-192}{\ell}=\hilb{-4}{-48}{\ell}$ at $\ell\ne q$ and $\hilb{r}{-192}{q}=-1$, and $r=q$ satisfies them at $\ell=2,3$.
+At $q=7$, which splits in $\Q(\sqrt{-3})$, the computation shows that $C$ is not Tate, in accordance with \cref{lem:cm-det}.
+
+\subsection{The exceptional prime \texorpdfstring{$31$}{31}}\label{ss:31}
+At $q=31$, which is inert in $\Q(i)$, the motive $\Hone$ has $t_W=2$ in the normalisation of \cref{app:data}: Frobenius acts on
+$W$ with characteristic polynomial $(x-1)^2$, and the whole motive is potentially Tate. The Levelt involution still splits
+it, as $S\oplus C$, and the argument of \cref{prop:cm} applies to $C$ without change. The part $S$, however, is now a Tate
+block of rank three. Its $\ell$-adic realisations are those of the positive definite rational form $c\,S_{\mathrm B}$, so by
+\cref{thm:decide} and reciprocity its algebraic classes form a positive definite space if they span $S$ and if the
+crystalline space $T(S)=\{x\in S_D:Fx=q^2x\}$ has the Hasse invariant of $c\,S_{\mathrm B}\otimes\Q_{31}$. The second condition is a
+statement about a crystal of a type not covered by Ogus's theory: the Hodge numbers of $S$ are $h^{4,0}=h^{2,2}=h^{0,4}=1$,
+so after division by $q^2$ the Frobenius is not integral, and $S$ is not a K3 crystal. Without the second condition, and
+without the Tate conjecture for $S$, the method gives no conclusion at $q=31$, and $31$ belongs to the exceptional set $T$.
+
+The phenomenon is general: a $W$-exceptional prime is one at which the transcendental plane, of Newton slopes $0$ and $4$
+at the ordinary primes, becomes supersingular, and the block $S$ becomes a Tate block of the Hodge type $(4,0)+(2,2)+(0,4)$.
+The invariant at $q$ that would decide it is the Hasse invariant of the Tate module of a supersingular crystal of this
+type. An analogue of Ogus's theorem for such crystals would remove the $W$-exceptional primes from \cref{thm:A}.
+
+\subsection{Where the hypotheses are used}\label{ss:hyp-used}
+For the reader who wishes to check the dependence of \cref{thm:A} on the geometric inputs, we list the steps of the proof
+and what each uses.
+\begin{itemize}[leftmargin=2.2em]
+\item The structure of Frobenius (\cref{lem:frob-structure}) uses (H1), to identify the $\ell$-adic realisations with the
+  Betti lift (\cref{lem:lift}); the action of $\sigma$ (H2), to split them; and Deligne's theorem and the theorem of Katz and
+  Messing, for the rationality of the characteristic polynomials.
+\item The splitting of algebraic classes (\cref{lem:alg-split}) uses only that $\sigma$ is an algebraic correspondence defined
+  over $\Q$ that acts on the summand by an isometry (H2), and \cref{lem:alg-in-tate}.
+\item The line (\cref{prop:line}) uses the comparison of $\ell$-adic and Betti forms (H1), \cref{lem:disc-binary}, and
+  \cref{lem:square-class}; no information at $q$.
+\item The crystalline input (\cref{prop:ogus}) uses (H3): the integral model, torsion-free crystalline cohomology,
+  degeneration, integrality of the projectors and perfectness of the form on the summand $H$; and Mazur's and Ogus's
+  theorems.
+\item The CM block (\cref{prop:cm}) uses \cref{prop:ogus}, the comparison at $\ell\ne q$ (H1), and $q\nmid ab$ (H3).
+\item The determinant on $C$ (\cref{lem:cm-det}) uses the Hodge type of $C_{\mathrm B}$ (H1, H2) and the computations of \cref{app:data}.
+\item The density (\cref{thm:density}) uses the computations of \cref{app:data} and Serre's form of the Chebotarev theorem.
+\end{itemize}
+No step uses the Tate conjecture, a CM lift of $X$, or the Hodge conjecture.
+
+\subsection{Proof of \texorpdfstring{\cref{thm:A}}{Theorem A}}\label{ss:proof-A}
+Let $q\notin E\cup T$. By \cref{lem:alg-split}, $\mathcal Z=\mathcal Z^+\oplus\mathcal Z^-$ orthogonally, with the classes of
+$\mathcal Z^+$ in the line $L$ and those of $\mathcal Z^-$ in $C_\ell$, which gives (ii) together with \cref{lem:cm-det}: at
+a prime split in $K$, $C_\ell$ is not potentially Tate (as $q$ is not $C$-exceptional) and $\mathcal Z^-=0$. By
+\cref{prop:line} the form is positive definite on $\mathcal Z^+$, and by \cref{prop:cm} it is positive on every nonzero
+element of $\mathcal Z^-$ when $q$ is inert, so positive definite on $\mathcal Z^-$. An orthogonal sum of positive
+definite spaces is positive definite, which is (i). The Betti form on $C_{\mathrm B}$ is $c$ times a negative definite
+form (\cref{prop:split}), and \cref{prop:cm} gives (iii). The exceptional set $T$ has density zero by
+\cref{thm:density}, and for $\Hone$ the statement about the primes $q\le97$ is \cref{ss:data-classify}. No step uses the Tate
+conjecture or a lifting with complex multiplication: \cref{prop:line} uses only $\ell$-adic realisations and the
+characteristic polynomial, \cref{prop:cm} uses one algebraic class at a time and the crystalline realisation of $X$
+itself. \qed
+\lean{AlienHodgeNode1.node1_hr,AlienHodgeNode1.diag_pos_def,AlienHodgeWorlds.world_hr,AlienHodgeTheory.summand_hr_split,AlienHodgeTheory.summand_hr_inert}

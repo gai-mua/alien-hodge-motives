@@ -1,0 +1,424 @@
+⚠ [6311/6507] Replayed GaiMua.Research.StandardConjectures.Fujiki
+warning: GaiMua\Research\StandardConjectures\Fujiki.lean: imports `Mathlib.Data.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua\Research\StandardConjectures\Fujiki.lean: imports `Mathlib.Algebra.BigOperators.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua\Research\StandardConjectures\Fujiki.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua/Research/StandardConjectures/Fujiki.lean:1:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+info: GaiMua/Research/StandardConjectures/Fujiki.lean:59:42: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: GaiMua/Research/StandardConjectures/Fujiki.lean:93:28: This simp argument is unused:
+  Finset.sum_ite_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ite_mul, mul_ite, Finset.sum_ite_eq']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: GaiMua/Research/StandardConjectures/Fujiki.lean:95:28: This simp argument is unused:
+  Finset.sum_ite_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ite_mul, mul_ite, Finset.sum_ite_eq', hS c 0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: GaiMua/Research/StandardConjectures/Fujiki.lean:111:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: GaiMua/Research/StandardConjectures/Fujiki.lean:118:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: GaiMua/Research/StandardConjectures/Fujiki.lean:151:42: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GaiMua/Research/StandardConjectures/Fujiki.lean:151:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GaiMua/Research/StandardConjectures/Fujiki.lean:218:29: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: GaiMua/Research/StandardConjectures/Fujiki.lean:225:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: GaiMua/Research/StandardConjectures/Fujiki.lean:262:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [6312/6507] Ran GaiMua.Research.StandardConjectures.Fujiki:irArts
+warning: GaiMua\Research\StandardConjectures\Fujiki.lean: imports `Mathlib.Data.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua\Research\StandardConjectures\Fujiki.lean: imports `Mathlib.Algebra.BigOperators.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua\Research\StandardConjectures\Fujiki.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6313/6507] Replayed GaiMua.Research.StandardConjectures.BridgeTransport
+warning: GaiMua\Research\StandardConjectures\BridgeTransport.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua\Research\StandardConjectures\BridgeTransport.lean: imports `Mathlib.Data.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua/Research/StandardConjectures/BridgeTransport.lean:2:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+warning: GaiMua/Research/StandardConjectures/BridgeTransport.lean:27:0: automatically included section variable(s) unused in theorem `GaiMua.Research.StandardConjectures.Bridge.trace_transport`:
+  [DecidableEq m]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq m] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6314/6507] Ran GaiMua.Research.StandardConjectures.BridgeTransport:irArts
+warning: GaiMua\Research\StandardConjectures\BridgeTransport.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua\Research\StandardConjectures\BridgeTransport.lean: imports `Mathlib.Data.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6315/6507] Replayed GaiMua.Research.StandardConjectures.MukaiBridge
+warning: GaiMua/Research/StandardConjectures/MukaiBridge.lean:46:86: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GaiMua/Research/StandardConjectures/MukaiBridge.lean:46:86: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GaiMua/Research/StandardConjectures/MukaiBridge.lean:88:76: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [formT, Matrix.mul_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: GaiMua/Research/StandardConjectures/MukaiBridge.lean:100:48: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GaiMua/Research/StandardConjectures/MukaiBridge.lean:100:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6391/6507] Replayed GaiMua.Research.StandardConjectures.Sl2Unique
+warning: GaiMua\Research\StandardConjectures\Sl2Unique.lean: imports `Mathlib.Algebra.Lie.Sl2` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua\Research\StandardConjectures\Sl2Unique.lean: imports `Mathlib.Algebra.Lie.OfAssociative` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua\Research\StandardConjectures\Sl2Unique.lean: imports `Mathlib.LinearAlgebra.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua/Research/StandardConjectures/Sl2Unique.lean:171:50: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GaiMua/Research/StandardConjectures/Sl2Unique.lean:175:50: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GaiMua/Research/StandardConjectures/Sl2Unique.lean:171:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GaiMua/Research/StandardConjectures/Sl2Unique.lean:175:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6392/6507] Ran GaiMua.Research.StandardConjectures.Sl2Unique:irArts
+warning: GaiMua\Research\StandardConjectures\Sl2Unique.lean: imports `Mathlib.Algebra.Lie.Sl2` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua\Research\StandardConjectures\Sl2Unique.lean: imports `Mathlib.Algebra.Lie.OfAssociative` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua\Research\StandardConjectures\Sl2Unique.lean: imports `Mathlib.LinearAlgebra.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6399/6507] Replayed GaiMua.Research.StandardConjectures.Statements
+warning: GaiMua\Research\StandardConjectures\Statements.lean: imports `Mathlib.LinearAlgebra.Eigenspace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua\Research\StandardConjectures\Statements.lean: imports `Mathlib.LinearAlgebra.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6400/6507] Ran GaiMua.Research.StandardConjectures.Statements:irArts
+warning: GaiMua\Research\StandardConjectures\Statements.lean: imports `Mathlib.LinearAlgebra.Eigenspace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua\Research\StandardConjectures\Statements.lean: imports `Mathlib.LinearAlgebra.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6403/6507] Replayed GaiMua.Research.StandardConjectures.Kleiman
+warning: GaiMua\Research\StandardConjectures\Kleiman.lean: imports `Mathlib.LinearAlgebra.Eigenspace.Minpoly` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua/Research/StandardConjectures/Kleiman.lean:93:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [6404/6507] Ran GaiMua.Research.StandardConjectures.Kleiman:irArts
+warning: GaiMua\Research\StandardConjectures\Kleiman.lean: imports `Mathlib.LinearAlgebra.Eigenspace.Minpoly` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6423/6507] Replayed GaiMua.Research.StandardConjectures.Window
+warning: GaiMua\Research\StandardConjectures\Window.lean: imports `Mathlib.LinearAlgebra.QuadraticForm.Signature` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua\Research\StandardConjectures\Window.lean: imports `Mathlib.LinearAlgebra.QuadraticForm.Radical` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6424/6507] Ran GaiMua.Research.StandardConjectures.Window:irArts
+warning: GaiMua\Research\StandardConjectures\Window.lean: imports `Mathlib.LinearAlgebra.QuadraticForm.Signature` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua\Research\StandardConjectures\Window.lean: imports `Mathlib.LinearAlgebra.QuadraticForm.Radical` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6429/6507] Replayed GaiMua.Research.StandardConjectures.Models
+warning: GaiMua\Research\StandardConjectures\Models.lean: imports `Mathlib.Algebra.DualNumber` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua/Research/StandardConjectures/Models.lean:143:67: Unused tactic linter: `ring` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GaiMua/Research/StandardConjectures/Models.lean:146:67: Unused tactic linter: `ring` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GaiMua/Research/StandardConjectures/Models.lean:149:24: This simp argument is unused:
+  TrivSqZeroExt.fst_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cp, cq, cr, cs, TrivSqZeroExt.snd_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: GaiMua/Research/StandardConjectures/Models.lean:197:22: This simp argument is unused:
+  OfNat.ofNat_ne_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ne_eq, not_false_eq_true, forall_const, one_ne_zero, Nat.add_eq_zero_iff, and_false, false_and,
+    not_true_eq_false, IsEmpty.forall_iff] at a1 a2 a3 b1 b2 b3 ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: GaiMua/Research/StandardConjectures/Models.lean:199:13: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GaiMua/Research/StandardConjectures/Models.lean:199:17: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GaiMua/Research/StandardConjectures/Models.lean:199:17: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [6430/6507] Ran GaiMua.Research.StandardConjectures.Models:irArts
+warning: GaiMua\Research\StandardConjectures\Models.lean: imports `Mathlib.Algebra.DualNumber` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6433/6507] Replayed GaiMua.Research.StandardConjectures.MotiveTorus
+warning: GaiMua/Research/StandardConjectures/MotiveTorus.lean:136:91: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GaiMua/Research/StandardConjectures/MotiveTorus.lean:136:95: Unused tactic linter: `norm_num` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GaiMua/Research/StandardConjectures/MotiveTorus.lean:136:192: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GaiMua/Research/StandardConjectures/MotiveTorus.lean:136:196: Unused tactic linter: `norm_num` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GaiMua/Research/StandardConjectures/MotiveTorus.lean:137:91: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GaiMua/Research/StandardConjectures/MotiveTorus.lean:137:95: Unused tactic linter: `norm_num` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GaiMua/Research/StandardConjectures/MotiveTorus.lean:139:192: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GaiMua/Research/StandardConjectures/MotiveTorus.lean:139:196: Unused tactic linter: `norm_num` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GaiMua/Research/StandardConjectures/MotiveTorus.lean:136:95: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GaiMua/Research/StandardConjectures/MotiveTorus.lean:136:196: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GaiMua/Research/StandardConjectures/MotiveTorus.lean:137:95: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GaiMua/Research/StandardConjectures/MotiveTorus.lean:139:196: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [6897/7329] Replayed GaiMua.Research.StandardConjectures.MotiveBlocks
+warning: GaiMua\Research\StandardConjectures\MotiveBlocks.lean: imports `Mathlib.Analysis.Matrix.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6898/7329] Ran GaiMua.Research.StandardConjectures.MotiveBlocks:irArts
+warning: GaiMua\Research\StandardConjectures\MotiveBlocks.lean: imports `Mathlib.Analysis.Matrix.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6899/7329] Replayed GaiMua.Research.StandardConjectures.LatticeK3n
+warning: GaiMua\Research\StandardConjectures\LatticeK3n.lean: imports `Mathlib.Data.Nat.Prime.Int` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6900/7329] Ran GaiMua.Research.StandardConjectures.LatticeK3n:irArts
+warning: GaiMua\Research\StandardConjectures\LatticeK3n.lean: imports `Mathlib.Data.Nat.Prime.Int` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6901/7329] Replayed GaiMua.Research.StandardConjectures.HermitianBlock
+warning: GaiMua\Research\StandardConjectures\HermitianBlock.lean: imports `Mathlib.Data.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua\Research\StandardConjectures\HermitianBlock.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6902/7329] Ran GaiMua.Research.StandardConjectures.HermitianBlock:irArts
+warning: GaiMua\Research\StandardConjectures\HermitianBlock.lean: imports `Mathlib.Data.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua\Research\StandardConjectures\HermitianBlock.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6927/7329] Replayed GaiMua.Research.StandardConjectures.RankOneTate
+warning: GaiMua\Research\StandardConjectures\RankOneTate.lean: imports `Mathlib.Analysis.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6928/7329] Ran GaiMua.Research.StandardConjectures.RankOneTate:irArts
+warning: GaiMua\Research\StandardConjectures\RankOneTate.lean: imports `Mathlib.Analysis.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6939/7329] Replayed GaiMua.Research.StandardConjectures.EndTypeAlg
+warning: GaiMua\Research\StandardConjectures\EndTypeAlg.lean: imports `Mathlib.LinearAlgebra.Vandermonde` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6940/7329] Ran GaiMua.Research.StandardConjectures.EndTypeAlg:irArts
+warning: GaiMua\Research\StandardConjectures\EndTypeAlg.lean: imports `Mathlib.LinearAlgebra.Vandermonde` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6941/7329] Replayed GaiMua.Research.StandardConjectures.ProductPieces
+warning: GaiMua/Research/StandardConjectures/ProductPieces.lean:78:97: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [vecMulVec_apply, Matrix.mulVec, dotProduct, Finset.mul_sum, mul_comm, mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [6945/7329] Replayed GaiMua.Research.StandardConjectures.SigCriterion
+warning: GaiMua\Research\StandardConjectures\SigCriterion.lean: imports `Mathlib.LinearAlgebra.QuadraticForm.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua/Research/StandardConjectures/SigCriterion.lean:35:0: automatically included section variable(s) unused in theorem `GaiMua.Research.StandardConjectures.SigCriterion.finrank_subprod`:
+  [LinearOrder 𝕜]
+  [IsStrictOrderedRing 𝕜]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder 𝕜] [IsStrictOrderedRing 𝕜] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: GaiMua/Research/StandardConjectures/SigCriterion.lean:87:33: `QuadraticMap.neg_apply` has been deprecated: Use `neg_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.neg_apply` to `neg_apply x`).
+
+Hint: Replace the deprecated name:
+  Q̵u̵a̵d̵r̵a̵t̵i̵c̵M̵a̵p̵.̵neg_apply
+warning: GaiMua/Research/StandardConjectures/SigCriterion.lean:102:35: `QuadraticMap.neg_apply` has been deprecated: Use `neg_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.neg_apply` to `neg_apply x`).
+
+Hint: Replace the deprecated name:
+  Q̵u̵a̵d̵r̵a̵t̵i̵c̵M̵a̵p̵.̵neg_apply
+warning: GaiMua/Research/StandardConjectures/SigCriterion.lean:105:35: `QuadraticMap.neg_apply` has been deprecated: Use `neg_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.neg_apply` to `neg_apply x`).
+
+Hint: Replace the deprecated name:
+  Q̵u̵a̵d̵r̵a̵t̵i̵c̵M̵a̵p̵.̵neg_apply
+⚠ [6946/7329] Ran GaiMua.Research.StandardConjectures.SigCriterion:irArts
+warning: GaiMua\Research\StandardConjectures\SigCriterion.lean: imports `Mathlib.LinearAlgebra.QuadraticForm.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6947/7329] Replayed GaiMua.Research.StandardConjectures.SignedPerm
+warning: GaiMua\Research\StandardConjectures\SignedPerm.lean: imports `Mathlib.LinearAlgebra.StdBasis` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua\Research\StandardConjectures\SignedPerm.lean: imports `Mathlib.LinearAlgebra.Span.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua/Research/StandardConjectures/SignedPerm.lean:35:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: GaiMua/Research/StandardConjectures/SignedPerm.lean:42:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [6948/7329] Ran GaiMua.Research.StandardConjectures.SignedPerm:irArts
+warning: GaiMua\Research\StandardConjectures\SignedPerm.lean: imports `Mathlib.LinearAlgebra.StdBasis` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua\Research\StandardConjectures\SignedPerm.lean: imports `Mathlib.LinearAlgebra.Span.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6949/7329] Replayed GaiMua.Research.StandardConjectures.EndWorldFormal
+warning: GaiMua/Research/StandardConjectures/EndWorldFormal.lean:112:0: automatically included section variable(s) unused in theorem `GaiMua.Research.StandardConjectures.EndWorldFormal.quotient_HS`:
+  [FiniteDimensional 𝕜 M₁]
+  [FiniteDimensional 𝕜 M₂]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional 𝕜 M₁] [FiniteDimensional 𝕜 M₂] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: GaiMua/Research/StandardConjectures/EndWorldFormal.lean:124:0: automatically included section variable(s) unused in theorem `GaiMua.Research.StandardConjectures.EndWorldFormal.curveBlock_apply`:
+  [LinearOrder 𝕜]
+  [IsStrictOrderedRing 𝕜]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder 𝕜] [IsStrictOrderedRing 𝕜] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: GaiMua/Research/StandardConjectures/EndWorldFormal.lean:153:33: `QuadraticMap.neg_apply` has been deprecated: Use `neg_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.neg_apply` to `neg_apply x`).
+
+Hint: Replace the deprecated name:
+  Q̵u̵a̵d̵r̵a̵t̵i̵c̵M̵a̵p̵.̵neg_apply
+warning: GaiMua/Research/StandardConjectures/EndWorldFormal.lean:167:5: Variable name `hp₁` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp₁
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6951/7329] Replayed GaiMua.Research.StandardConjectures.UnitaryModel
+warning: GaiMua/Research/StandardConjectures/UnitaryModel.lean:49:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: GaiMua/Research/StandardConjectures/UnitaryModel.lean:187:33: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: GaiMua/Research/StandardConjectures/UnitaryModel.lean:205:20: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: GaiMua/Research/StandardConjectures/UnitaryModel.lean:187:15: This simp argument is unused:
+  dite_eq_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx', dif_pos]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [6967/7329] Replayed GaiMua.Research.StandardConjectures.BlockSite
+warning: GaiMua/Research/StandardConjectures/BlockSite.lean:64:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: GaiMua/Research/StandardConjectures/BlockSite.lean:66:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: GaiMua/Research/StandardConjectures/BlockSite.lean:70:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: GaiMua/Research/StandardConjectures/BlockSite.lean:75:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [8146/8186] Replayed GaiMua.Research.StandardConjectures.SpinorTate
+warning: GaiMua\Research\StandardConjectures\SpinorTate.lean: imports `Mathlib.NumberTheory.LSeries.PrimesInAP` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua\Research\StandardConjectures\SpinorTate.lean: imports `Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua/Research/StandardConjectures/SpinorTate.lean:57:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [8147/8186] Ran GaiMua.Research.StandardConjectures.SpinorTate:irArts
+warning: GaiMua\Research\StandardConjectures\SpinorTate.lean: imports `Mathlib.NumberTheory.LSeries.PrimesInAP` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GaiMua\Research\StandardConjectures\SpinorTate.lean: imports `Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [8152/8186] Replayed GaiMua.Research.StandardConjectures.ShimuraW8E
+warning: GaiMua/Research/StandardConjectures/ShimuraW8E.lean:33:58: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8154/8186] Replayed GaiMua.Research.StandardConjectures.ShimuraW8H
+warning: GaiMua/Research/StandardConjectures/ShimuraW8H.lean:107:22: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: GaiMua/Research/StandardConjectures/ShimuraW8H.lean:107:53: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: GaiMua/Research/StandardConjectures/ShimuraW8H.lean:108:19: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: GaiMua/Research/StandardConjectures/ShimuraW8H.lean:108:50: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: GaiMua/Research/StandardConjectures/ShimuraW8H.lean:109:14: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: GaiMua/Research/StandardConjectures/ShimuraW8H.lean:109:45: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8158/8186] Replayed GaiMua.Research.StandardConjectures.RSLTheory
+warning: GaiMua/Research/StandardConjectures/RSLTheory.lean:178:23: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [zero_mul, pow_zero, one_mul, pow_one, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8184/8186] Built AlienHodgeMotives (10s)
+Build completed successfully (8186 jobs).
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     ✔ [8184/8186] Built AlienHodgeMotives (11s)
+Build completed successfully (8186 jobs).

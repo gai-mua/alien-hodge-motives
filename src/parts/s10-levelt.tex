@@ -1,0 +1,352 @@
+% Section 10. Symmetric hypergeometric motives, the geometric inputs, the Levelt involution and the splitting.
+\section{Symmetric hypergeometric motives and the Levelt splitting}\label{sec:levelt}
+
+\subsection{Hypergeometric motives}\label{ss:hgm}
+Let $\alpha=(\alpha_1,\dots,\alpha_n)$ and $\beta=(\beta_1,\dots,\beta_n)$ be multisets of rational numbers modulo $\Z$,
+disjoint, and each a union of full Galois orbits (so that $\prod_j(x-e^{2\pi i\alpha_j})$ and
+$\prod_j(x-e^{2\pi i\beta_j})$ have rational coefficients). Let $A$ and $B$ be the companion matrices of these two
+polynomials. Levelt's theorem \cite[Thm.~3.5]{BeukersHeckman1989} says that a representation of the free group on two
+generators in which the generators act with these characteristic polynomials and the quotient $A^{-1}B$ acts as a
+pseudo-reflection is unique up to conjugation, and it is irreducible because $\alpha$ and $\beta$ are disjoint
+\cite[Prop.~3.3]{BeukersHeckman1989}. The local system on $\PP^1\smallsetminus\{0,1,\infty\}$ with this monodromy is
+the hypergeometric local system $\hyp(\alpha;\beta)$, and its fibres form a variation of Hodge structure; when
+$\alpha$ and $\beta$ are defined over $\Q$ it underlies a family of motives over $\Q(t)$, the hypergeometric motive
+$\hyp(\alpha;\beta\mid t)$, whose trace of Frobenius at a good prime is a finite hypergeometric sum
+\cite{Katz1990,BCM2015,RobertsRV2022}. When $\alpha$ and $\beta$ are each stable under $x\mapsto -x$, the group
+$\langle A,B\rangle\subset\GL_n(\Q)$ preserves a nondegenerate symmetric or alternating form, unique up to a scalar
+\cite[\S4]{BeukersHeckman1989}; for $n$ odd it is symmetric.
+
+The Hodge numbers of $\hyp(\alpha;\beta\mid t)$ are read off from the interlacing pattern of $\alpha$ and $\beta$ on the
+circle \cite{RobertsRV2022}. For the three data \eqref{eq:worlds} the motive has rank $5$, weight $4$ and Hodge numbers
+$(1,1,1,1,1)$; the Betti realisation is therefore a polarised Hodge structure of signature $(3,2)$ by
+\eqref{eq:hr-sign}.
+
+\subsection{Hodge numbers}\label{ss:zigzag}
+The Hodge numbers of $\hyp(\alpha;\beta\mid t)$ are given by the zigzag rule \cite{RobertsRV2022}: arrange the elements of
+$\alpha$ and $\beta$, taken in $[0,1)$, in increasing order, with $\beta$ before $\alpha$ at equal values; walk through
+them, lowering a counter by one at each element of $\beta$ and raising it by one at each element of $\alpha$, and record the
+value of the counter after each element of $\alpha$. The recorded values, shifted so that the smallest is zero, are the
+Hodge indices $p$ of the $n$ Hodge numbers $h^{p,w-p}$, and $w$ is their range. For $\Hone$ the five elements of $\beta$
+come first and bring the counter to $-5$; the five elements of $\alpha$ then record $-4,-3,-2,-1,0$, so $w=4$ and the Hodge
+numbers are $(1,1,1,1,1)$. For $\Sthreethree$ the order is $0,\frac16,\frac16$ (counter $-3$), then
+$\frac13,\frac13,\frac12,\frac23,\frac23$, recording $-2,-1,0,1,2$, then $\frac56,\frac56$; for $\Sthree$ it is $0,0,0,\frac16$
+(counter $-4$), then $\frac13,\frac12,\frac12,\frac12,\frac23$, recording $-3,-2,-1,0,1$, then $\frac56$. In all three cases
+the Hodge numbers are $(1,1,1,1,1)$ and the weight is four.
+
+The local monodromies are also visible in the data. At $t=0$ the monodromy has the eigenvalues $e^{2\pi i\beta_j}$; for
+$\Hone$ it is unipotent with a single Jordan block of size five, the point of maximal unipotent monodromy. At $t=\infty$
+it has the eigenvalues $e^{2\pi i\alpha_j}$, here $-1$ with multiplicity five, again in a single Jordan block, since a
+companion matrix is cyclic. At $t=1$ the monodromy $A^{-1}B$ is a pseudo-reflection; for the three data it has
+determinant $-1$ (as $\det A=-1$ and $\det B=1$), and as it preserves the invariant symmetric form it is the reflection in
+a vector of nonzero square, the vanishing cycle.
+
+\subsection{The inversion symmetry}\label{ss:inversion}
+Suppose $\beta\equiv\alpha+\frac12$ modulo~$\Z$. Pulling back by $\iota(t)=1/t$ exchanges the punctures $0$ and
+$\infty$, so $\iota^*\hyp(\alpha;\beta)$ has local monodromies with eigenvalues $e^{2\pi i\beta_j}$ at $\infty$ and
+$e^{2\pi i\alpha_j}$ at $0$, and the pseudo-reflection at $1$. Tensoring with the rank-one system with monodromy $-1$ at
+$0$ and at $\infty$ multiplies both local monodromies by $-1$, which shifts both parameter sets by $\frac12$, and
+$\beta+\frac12\equiv\alpha$. By Levelt's theorem the twisted pull-back is isomorphic to $\hyp(\alpha;\beta)$, and on the
+fibre at the fixed point $t=-1$ of $\iota$, where the rank-one system is trivialised, the isomorphism becomes an
+automorphism $\sigma_*$ of the fibre that intertwines the monodromy representation with its transform. In terms of $A$
+and $B$ this is the condition
+\begin{equation}\label{eq:levelt-relations}
+  \sigma A\sigma^{-1}=-B^{-1},\qquad \sigma B\sigma^{-1}=-A^{-1}.
+\end{equation}
+
+The symmetry is visible in the traces of Frobenius. Let $q$ be a power of an odd prime with $q\equiv1$ modulo the
+denominators of $\alpha$ and $\beta$, put $Q=q-1$, fix a generator $\omega$ of the character group of $\F_q^\times$, and let
+$g(k)=\sum_{x\in\F_q^\times}\omega(x)^k\psi(x)$ be the Gauss sums for a nontrivial additive character $\psi$. The finite
+hypergeometric function of Beukers, Cohen and Mellit \cite{BCM2015} is
+\begin{equation}\label{eq:bcm}
+  H_q(\alpha;\beta\mid t)=\frac1{1-q}\sum_{m=0}^{Q-1}\prod_{j=1}^n\frac{g(m+\alpha_jQ)\,g(-m-\beta_jQ)}{g(\alpha_jQ)\,g(-\beta_jQ)}
+  \,\omega\bigl((-1)^nt\bigr)^m,
+\end{equation}
+which is, up to a power of $q$ fixed by the data, the trace of Frobenius on the fibre of the hypergeometric motive at
+$t\in\F_q^\times\smallsetminus\{1\}$.
+
+\begin{proposition}[Inversion of traces]\label{prop:trace-inversion}
+Suppose $\alpha$ and $\beta$ are stable under $x\mapsto-x$ modulo $\Z$, $\beta\equiv\alpha+\frac12$, $n$ is odd, and $q$ is as above.
+Let $\varphi$ be the quadratic character of $\F_q^\times$. Then for every $t\in\F_q^\times$,
+\[
+  H_q(\alpha;\beta\mid t)=\varphi(-t)\,H_q(\alpha;\beta\mid t^{-1}).
+\]
+In particular the trace at the fixed point $t=-1$ is invariant, and the identity expresses the twist by $-t$ of the
+inversion symmetry of \cref{ss:inversion}.
+\end{proposition}
+
+\begin{proof}
+Substituting $m\mapsto-m$ in \eqref{eq:bcm} replaces the numerator by $\prod_jg(-m+\alpha_jQ)g(m-\beta_jQ)$ and the character by
+$\omega((-1)^nt)^{-m}=\omega((-1)^nt^{-1})^m$. As $\alpha$ and $\beta$ are stable under negation, the numerator is
+$\prod_jg(m+\beta_jQ)g(-m-\alpha_jQ)$, and the denominator $\prod_jg(\alpha_jQ)g(-\beta_jQ)$ equals $\prod_jg(\beta_jQ)g(-\alpha_jQ)$. Hence
+$H_q(\alpha;\beta\mid t)=H_q(\beta;\alpha\mid t^{-1})$. Next, substituting $m\mapsto m+\frac Q2$ in the sum defining
+$H_q(\alpha;\beta\mid s)$, and using $\alpha+\frac12\equiv\beta$ and $\beta+\frac12\equiv\alpha$, transforms the numerator into that of
+$H_q(\beta;\alpha\mid s)$ and multiplies the character by $\omega((-1)^ns)^{Q/2}=\varphi((-1)^ns)$; the denominators agree by the
+same stability under negation. Hence $H_q(\beta;\alpha\mid s)=\varphi((-1)^ns)H_q(\alpha;\beta\mid s)$. With $s=t^{-1}$ and $n$ odd,
+$\varphi((-1)^nt^{-1})=\varphi(-t)$, and the two identities give the claim.
+\end{proof}
+
+The identity has been checked numerically for the three data at $q=13$ and $q=37$ and all $t$. It is the arithmetic
+counterpart of the relations \eqref{eq:levelt-relations}: the twist by $\varphi(-t)$ is the twist by the rank-one system with
+monodromy $-1$ at $0$ and $\infty$, trivial at $t=-1$.
+
+\begin{proposition}[The Levelt involution]\label{prop:levelt}
+For each of the three data \eqref{eq:worlds}, with $A$ and $B$ as in \cref{app:certificates}, the signed anti-diagonal
+permutation matrix
+\[
+  \sigH=\begin{pmatrix}0&0&0&0&1\\0&0&0&-1&0\\0&0&1&0&0\\0&-1&0&0&0\\1&0&0&0&0\end{pmatrix}
+\]
+satisfies $\sigH^2=1$ and \eqref{eq:levelt-relations}, that is $B\sigH A=-\sigH$ and $A\sigH B=-\sigH$, and it
+preserves the invariant form $S$. Every $\sigma\in\GL_5(\Q)$ with $\sigma^2=1$ satisfying \eqref{eq:levelt-relations}
+is $\pm\sigH$.
+\end{proposition}
+
+\begin{proof}
+The identities are equalities of integer matrices, verified by the Lean kernel. If $\sigma$ also satisfies
+\eqref{eq:levelt-relations}, then $\sigH^{-1}\sigma$ commutes with $A$ and with $B$, hence is a scalar $\lambda$ by
+irreducibility and Schur's lemma, and $\sigma^2=\lambda^2\sigH^2=1$ forces $\lambda=\pm1$.
+\end{proof}
+\lean{AlienHodgeNode1.sigma_sq,AlienHodgeNode1.sigma_A,AlienHodgeNode1.sigma_B,AlienHodgeNode1.form_sigma,AlienHodgeWorlds.S33.sigma_A,AlienHodgeWorlds.S33.sigma_B,AlienHodgeWorlds.S33.form_sigma,AlienHodgeWorlds.S3.sigma_A,AlienHodgeWorlds.S3.sigma_B,AlienHodgeWorlds.S3.form_sigma}
+
+The same matrix serves for all three data. In each case the eigenvalues of $B$ are those of $-A$, since
+$\beta\equiv\alpha+\frac12$, so that the characteristic polynomial of $B$ is $-f(-x)$ for the characteristic polynomial
+$f$ of $A$; the relations \eqref{eq:levelt-relations} are consistent because $\alpha$ is stable under $x\mapsto-x$, so
+that $-B^{-1}$ and $A$ have the same eigenvalues.
+
+\begin{remark}[The other intertwiner]\label{rem:other}
+Whether the pulled-back loops around $0$ and $\infty$ appear as the local monodromies or as their inverses depends on
+orientation conventions. With the other convention the relations become $\sigma A\sigma^{-1}=-B$ and
+$\sigma B\sigma^{-1}=-A$. For each of the three data these also have a solution with $\sigma^2=1$, unique up to sign,
+namely $\diag(1,-1,1,-1,1)$, and it preserves $S$; but its eigenspaces have signatures $(2,1)$ and $(1,1)$ for $S$. These
+signatures are impossible for sub-Hodge structures of a Hodge structure of type $(1,1,1,1,1)$, since by
+\eqref{eq:hr-sign} every such sub-Hodge structure is a sum of pieces $(4,0)+(0,4)$, $(3,1)+(1,3)$ and $(2,2)$, of
+signatures $(2,0)$, $(0,2)$ and $(1,0)$. Hence that candidate cannot be the action of an algebraic correspondence, and
+whichever convention applies, an algebraic intertwiner acts by $\pm\sigH$.
+\end{remark}
+
+\subsection{The geometric inputs}\label{ss:hypothesis}
+We now state precisely what we assume about the geometric realisation of the three motives.
+
+\begin{hypothesis}[Geometric inputs]\label{hyp:geometric}
+Let $\Mot$ be one of $\Hone$, $\Sthreethree$, $\Sthree$.
+\begin{enumerate}[label=\textup{(H\arabic*)},leftmargin=3em]
+\item \emph{Model.} There are an open subset $U\subset\PP^1_\Q\smallsetminus\{0,1,\infty\}$ containing $-1$ and stable
+  under $t\mapsto 1/t$, a smooth projective morphism $f\colon\mathcal X\to U$ of relative dimension four, and a
+  self-adjoint relative idempotent correspondence $e$ on $\mathcal X/U$ with rational coefficients, acting on the
+  cohomology of the fibres through their primitive $H^4$, such that $e\,R^4f_*\Q(2)$ is isomorphic to the hypergeometric
+  local system $\hyp(\alpha;\beta)$ as a polarised variation of Hodge structure, the polarisation corresponding to the cup
+  product. We put $X=\mathcal X_{-1}$, a smooth projective fourfold over $\Q$, and $M_{\mathrm B}=e\,H^4(X(\C),\Q)(2)$.
+  The identification is also arithmetic: for every prime $\ell$, the realisation $M_\ell=e\,\Het^4(X_{\Qbar},\Ql(2))$ is,
+  as a representation of $\Gal(\Qbar/\Q)$, the fibre at $-1$ of the $\ell$-adic hypergeometric local system of Katz
+  \cite[Ch.~8]{Katz1990}. In particular $M_\ell$ is unramified outside $\ell$ and the \emph{bad primes of the datum},
+  namely $2$ for $\Hone$ and $2,3$ for $\Sthreethree$ and $\Sthree$, and at every other prime $q\ne\ell$ the trace of the
+  $r$-th power of Frobenius on $M_\ell$ is given by the finite hypergeometric sum \eqref{eq:bcm} over $\F_{q^r}$ at
+  $t=-1$, for every $r$ with $q^r\equiv1$ modulo the denominators of the datum, up to the twist by a quadratic
+  character unramified outside the bad primes of the datum.
+\item \emph{Inversion.} There is an algebraic correspondence $\sigma$ on $X$, defined over $\Q$, with $\sigma e=e\sigma$
+  and $(e\sigma e)^2=e$, whose action on $M_{\mathrm B}$ is an intertwiner of the monodromy as in
+  \eqref{eq:levelt-relations}, in the basis of $M_{\mathrm B}$ in which the monodromy at the base point $-1$ is generated
+  by $A$ and $B$.
+\item \emph{Integrality.} There is a finite set $E$ of primes, containing the bad primes of the datum and the primes of
+  bad reduction of $\mathcal X$ at $t=-1$, such that for every prime $q\notin E$: $X$ has a smooth projective model over $\Z_{(q)}$ whose
+  crystalline cohomology is torsion-free with degenerate Hodge--de Rham spectral sequence; $e$ and $\sigma$ extend to
+  correspondences over $\Z_{(q)}$ acting on integral crystalline cohomology; the two eigen-summands of $e\sigma e$ in
+  $e\,\Hcris^4(X_{\Fqbar}/W)$ are lattices on which the cup product is perfect; and $q\ge5$.
+\end{enumerate}
+\end{hypothesis}
+
+Part (H1) is the statement that the hypergeometric motive is realised geometrically, with an algebraic projector, in a
+smooth projective family. For hypergeometric motives defined over $\Q$ this is due to Katz \cite[Ch.~8]{Katz1990},
+with explicit models in terms of the parameters by Beukers, Cohen and Mellit \cite{BCM2015}; the smooth projective model
+and the algebraicity of the projector onto the summand, as a relative correspondence, are the conditions under which we
+use it. The arithmetic part of (H1) is what makes the finite hypergeometric sums the traces of Frobenius on the
+realisations of $X$, and it confines the ramification of $M_\ell$ to the bad primes of the datum and $\ell$; the
+computations of \cref{app:data} and the exclusion of quadratic characters in \cref{lem:cm-det} and \cref{thm:density}
+use it in this form. A quadratic twist multiplies the normalised Frobenius by $\pm1$; it changes neither which
+blocks are potentially Tate, nor the determinant of Frobenius on a plane, nor the numbers $4-t^2$ that enter the
+square classes below, and these are the only features of the traces that the proofs use. For $\Hone$ the family is the double cover
+\[
+  \mathcal X_t:\quad y^2=x_1x_2x_3x_4(1-x_1)(1-x_2)(1-x_3)(1-x_4)(1-t\,x_1x_2x_3x_4)
+\]
+of $\Aff^4$, suitably compactified and resolved, and $e$ projects onto a summand of the part on which $y\mapsto-y$
+acts by $-1$; its period over the cube $[0,1]^4$ is a hypergeometric function (\cref{prop:euler}), which identifies the summand
+with $\hyp((\frac12)^5;0^5\mid t)$. The existence of $e$
+as an algebraic correspondence is part of (H1).
+
+\begin{proposition}[The Euler period]\label{prop:euler}
+For $\abs t<1$, write $P_t(x)=x_1\cdots x_4(1-x_1)\cdots(1-x_4)(1-t\,x_1\cdots x_4)$. The integral of the holomorphic form
+$\omega_t=dx_1\wedge\dots\wedge dx_4/y$ of $\mathcal X_t$ over the real cycle lying above the cube $[0,1]^4$ is
+\[
+  \int_{[0,1]^4}\frac{dx_1\cdots dx_4}{\sqrt{P_t(x)}}
+  =\pi^4\,{}_5F_4\Bigl(\tfrac12,\tfrac12,\tfrac12,\tfrac12,\tfrac12;1,1,1,1;t\Bigr).
+\]
+\end{proposition}
+
+\begin{proof}
+Expand $(1-tx_1\cdots x_4)^{-1/2}=\sum_{k\ge0}\frac{(1/2)_k}{k!}t^k(x_1\cdots x_4)^k$, which converges uniformly on the cube for
+$\abs t<1$, and integrate term by term. Each factor gives a Beta integral,
+\[
+  \int_0^1x^{k-1/2}(1-x)^{-1/2}dx=B\bigl(k+\tfrac12,\tfrac12\bigr)=\frac{\Gamma(k+\frac12)\Gamma(\frac12)}{\Gamma(k+1)}
+  =\pi\,\frac{(1/2)_k}{k!},
+\]
+using $\Gamma(k+\frac12)=(1/2)_k\sqrt\pi$ and $\Gamma(\frac12)=\sqrt\pi$. Hence the integral is
+$\pi^4\sum_k\frac{(1/2)_k^5}{k!^5}t^k$, which is the stated series.
+\end{proof}
+
+The function ${}_5F_4((\frac12)^5;1^4;t)$ satisfies the hypergeometric differential equation of order five whose local
+exponents are $0,0,0,0,0$ at $t=0$ and $\frac12,\dots,\frac12$ at $t=\infty$, and whose monodromy is the hypergeometric group
+with parameters $\alpha=(\frac12)^5$ and $\beta=0^5$ \cite{BeukersHeckman1989}. Its periods over the other cycles of the
+summand span the solution space. This identifies, over the disc $\abs t<1$ and then by continuation over
+$\PP^1\smallsetminus\{0,1,\infty\}$, the variation of Hodge structure of the summand of (H1) with $\hyp(\alpha;\beta)$ for $\Hone$,
+once one knows that the summand has rank five; the rank is part of (H1).
+
+Part (H2) is the geometric form of the inversion symmetry. For $\Hone$ it is explicit: the substitution
+\[
+  \sigma(x_1,\dots,x_4,y)=\Bigl(\frac1{x_1},\dots,\frac1{x_4},\ \frac{y}{(x_1x_2x_3x_4)^2}\Bigr)
+\]
+transforms the right-hand side of the equation of $\mathcal X_t$ into $-t\,(x_1x_2x_3x_4)^{-4}$ times the right-hand side
+of the equation of $\mathcal X_{1/t}$. It therefore maps $\mathcal X_t$ birationally to the quadratic twist of $\mathcal X_{1/t}$
+by $-t$, and at $t=-1$, where the twist is trivial, it is a birational involution of $\mathcal X_{-1}$ over $\Q$. The
+closure of its graph is a correspondence on the resolution $X$. In the family it covers $t\mapsto1/t$, so on the
+summand it induces a morphism of variations of Hodge structure from $\iota^*\hyp(\alpha;\beta)$, twisted, to
+$\hyp(\alpha;\beta)$; contributions from the exceptional loci of the resolution factor through the cohomology of
+varieties of smaller dimension, which carries no constituent isomorphic to the irreducible variation
+$\hyp(\alpha;\beta)$ of Hodge level four, and so vanish on the summand. On the fibre at $-1$ the induced map is therefore
+an intertwiner as in \eqref{eq:levelt-relations}. For $\Sthreethree$ and $\Sthree$ we have not written down a model on
+which the symmetry is visible, and (H2) is an assumption.
+
+Part (H3) holds for all but finitely many primes for any smooth projective model: the de Rham cohomology of a smooth
+projective scheme over $\Z[1/N]$ is finitely generated, so its torsion and the failure of degeneration are supported at
+finitely many primes; crystalline cohomology is de Rham cohomology at good primes; the denominators of $e$ and $\sigma$
+are finitely many primes; and the discriminant of the cup product on each integral eigen-summand is a nonzero rational
+number. We let $E$ be the set of these primes, together with $2$, $3$ and the primes dividing the constant $c$ of
+\cref{prop:cup}.
+
+\subsection{The splitting}\label{ss:splitting}
+
+\begin{proposition}[The cup product]\label{prop:cup}
+Under (H1), the cup product on $M_{\mathrm B}$ is $c\cdot S$ for a rational number $c>0$, where $S$ is the invariant form of
+\cref{app:certificates}.
+\end{proposition}
+
+\begin{proof}
+The cup product on the fibres of $e\,R^4f_*\Q(2)$ is a flat symmetric form, so on $M_{\mathrm B}$ it is invariant under the
+monodromy group $\langle A,B\rangle$. The invariant symmetric forms form a line, by irreducibility and Schur's lemma, so the
+cup product is $cS$ with $c\in\Q^\times$, both forms being rational. The cup product has signature $(3,2)$
+(\cref{ss:hgm}); the form $S$ has signature $(3,2)$ by \cref{prop:split} below. Hence $c>0$.
+\end{proof}
+\lean{AlienHodgeNode1.form_A,AlienHodgeNode1.form_B,AlienHodgeWorlds.S33.form_A,AlienHodgeWorlds.S33.form_B,AlienHodgeWorlds.S3.form_A,AlienHodgeWorlds.S3.form_B}
+
+The value of $c$ is not needed. If the Picard--Lefschetz formula is normalised so that the vanishing cycle at $t=1$ has
+self-intersection $\pm2$, one expects $c$ to be a power of~$2$; we do not use this, and include the primes dividing $c$
+in~$E$.
+
+\begin{proposition}[The Levelt splitting]\label{prop:split}
+Let $S_{\mathrm B}$ and $C_{\mathrm B}$ be the $(+1)$- and $(-1)$-eigenspaces of $\sigH$ in $M_{\mathrm B}=\Q^5$. They are
+orthogonal for $S$, of ranks three and two, with bases
+\[
+  S_{\mathrm B}=\langle e_3,\ e_4-e_2,\ e_1+e_5\rangle,\qquad C_{\mathrm B}=\langle e_2+e_4,\ e_5-e_1\rangle,
+\]
+and Gram matrices given in \cref{tab:gram}. The form is positive definite on $S_{\mathrm B}$ and negative definite on
+$C_{\mathrm B}$. Under (H1) and (H2), $S_{\mathrm B}$ and $C_{\mathrm B}$ are sub-Hodge structures of $M_{\mathrm B}$, of types
+$(4,0)+(2,2)+(0,4)$ and $(3,1)+(1,3)$ respectively, and $C_{\mathrm B}$ has complex multiplication by the imaginary quadratic
+field $K_\Mot=\Q(\sqrt{-d(C_{\mathrm B})})$.
+\end{proposition}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}llllll@{}}
+\toprule
+$\Mot$ & Gram on $S_{\mathrm B}$ & minors & Gram on $C_{\mathrm B}$ & $d(C_{\mathrm B})$ & $K_\Mot$\\\midrule
+$\Hone$ & $\begin{pmatrix}3&0&-10\\0&16&0\\-10&0&76\end{pmatrix}$ & $3,48,2048$ &
+  $\diag(-4,-64)$ & $256\equiv1$ & $\Q(i)$\\[6pt]
+$\Sthreethree$ & $\begin{pmatrix}4&0&-10\\0&18&0\\-10&0&34\end{pmatrix}$ & $4,72,648$ &
+  $\diag(-2,-18)$ & $36\equiv1$ & $\Q(i)$\\[6pt]
+$\Sthree$ & $\begin{pmatrix}5&0&-14\\0&24&0\\-14&0&68\end{pmatrix}$ & $5,120,3456$ &
+  $\diag(-4,-48)$ & $192\equiv3$ & $\Q(\sqrt{-3})$\\
+\bottomrule
+\end{tabular}
+\caption{The Levelt splitting: Gram matrices of the invariant form $S$ in the bases of \cref{prop:split}, the leading
+principal minors on $S_{\mathrm B}$, the discriminant of $C_{\mathrm B}$ modulo squares, and the CM field.}\label{tab:gram}
+\end{table}
+
+\begin{proof}
+The eigenvector relations, the orthogonality and the Gram matrices are identities of integer matrices verified by the
+kernel. The leading minors on $S_{\mathrm B}$ are positive, so the form is positive definite there (Sylvester), and the
+Gram matrix on $C_{\mathrm B}$ is diagonal with negative entries. By (H2) the action of $\sigma$ on $M_{\mathrm B}$ is
+$\pm\sigH$ (\cref{prop:levelt}), and it is a morphism of Hodge structures, being induced by an algebraic correspondence;
+so its eigenspaces are sub-Hodge structures. By \eqref{eq:hr-sign} and \cref{prop:cup}, a sub-Hodge structure of rank
+three on which the polarisation is positive definite is of type $(4,0)+(2,2)+(0,4)$, and one of rank two on which it is
+negative definite is of type $(3,1)+(1,3)$. A rational Hodge structure $V$ of rank two and type $(p,q)+(q,p)$ with $p\ne
+q$, polarised by a form of discriminant $d$, has its Mumford--Tate group inside the orthogonal similitude group of the
+form, whose identity component is the torus attached to $\Q(\sqrt{-d})$; the centraliser of this torus in $\End(V)$ is
+$\Q(\sqrt{-d})$, acting by Hodge endomorphisms.
+\end{proof}
+\lean{AlienHodgeNode1.eplus_eigen,AlienHodgeNode1.eminus_eigen,AlienHodgeNode1.eigen_orth,AlienHodgeNode1.gram_plus,AlienHodgeNode1.gram_minus,AlienHodgeWorlds.S33.eigen_orth,AlienHodgeWorlds.S33.gram_plus,AlienHodgeWorlds.S33.gram_minus,AlienHodgeWorlds.S3.eigen_orth,AlienHodgeWorlds.S3.gram_plus,AlienHodgeWorlds.S3.gram_minus,AlienHodgeWorlds.minors}
+
+Under the comparison isomorphisms of \cref{lem:lift}, $\sigma$ splits every realisation of $\Mot$ at a prime $q\notin
+E$: for $\ell\ne q$, $M_\ell=S_\ell\oplus C_\ell$ orthogonally, with $S_\ell\simeq cS_{\mathrm B}\otimes\Ql$ and $C_\ell\simeq
+cC_{\mathrm B}\otimes\Ql$, and Frobenius commutes with the splitting, since $\sigma$ is defined over~$\Q$. We write
+$d_S\in\Q_{>0}$ for the Gram determinant of $S_{\mathrm B}$ and $a,b<0$ for the diagonal entries of the Gram matrix of $C$ in
+the cup product, so that $C_\ell\simeq\form{a,b}\otimes\Ql$ with $a=c\cdot(-4)$, $b=c\cdot(-64)$ for $\Hone$, and similarly
+for the others.
+
+\subsection{The vanishing cycle}\label{ss:vanishing}
+The splitting of \cref{prop:split} is a splitting of the fibre at $-1$, not of the local system: the monodromy group
+$\langle A,B\rangle$ is irreducible, and $\sigH$ does not commute with it but intertwines it with its transform
+\eqref{eq:levelt-relations}. The monodromy at $t=1$ shows this concretely.
+
+\begin{proposition}\label{prop:vanishing}
+For each of the three data \eqref{eq:worlds}, let $R=A^{-1}B$ be the monodromy at $t=1$, and let
+\[
+  \delta=(x,0,y,0,1)^{\mathsf T},\qquad (x,y)=(5,10),\ (3,5),\ (4,7)
+\]
+for $\Hone$, $\Sthreethree$ and $\Sthree$. Then $R$ is the orthogonal reflection $v\mapsto v-2\frac{S(v,\delta)}{S(\delta,\delta)}\delta$,
+with $S(\delta,\delta)=128$, $18$ and $72$ respectively, and $\sigH\delta=-A\delta$. In the decomposition
+$\delta=\delta_S+\delta_C$ along $S_{\mathrm B}\oplus C_{\mathrm B}$ both components are nonzero, with
+\[
+  \bigl(S(\delta_S,\delta_S),S(\delta_C,\delta_C)\bigr)=(384,-256),\quad(36,-18),\quad(180,-108).
+\]
+\end{proposition}
+
+\begin{proof}
+The companion matrices $A$ and $B$ differ only in their last columns, so $B-A=w\,e_5^{\mathsf T}$ for the difference $w$ of
+these columns, and $R-1=A^{-1}w\,e_5^{\mathsf T}$ has rank one: $R$ fixes the hyperplane $e_5^\perp$ (for the standard
+pairing) pointwise. Its determinant is $\det B/\det A=1/(-1)=-1$. An isometry of a nondegenerate quadratic space that
+fixes a hyperplane pointwise and has determinant $-1$ is the reflection in a vector orthogonal to that hyperplane, and
+this vector spans the image of $R-1$, the line through $A^{-1}w$. For $\Hone$, $w=(2,0,20,0,10)^{\mathsf T}$, and one checks
+that $A\delta=(-1,0,-10,0,-5)^{\mathsf T}=-\frac12w$, so the image is spanned by $\delta$; similarly
+$A\delta=-(1,0,5,0,3)^{\mathsf T}$ and $A\delta=-(1,0,7,0,4)^{\mathsf T}$ for the two other data, which are
+again multiples of $w$. With the matrices $S$ of
+\cref{app:certificates}, $S(\delta,\delta)=3\cdot25+3\cdot100+3+2(-250+175-50)=128$ for $\Hone$, and similarly $18$ and $72$. The
+matrix $\sigH$ reverses the order of the coordinates and changes the signs of the second and fourth, so
+$\sigH\delta=(1,0,y,0,x)^{\mathsf T}$, which is $-A\delta$ in each case. Finally, in the bases of \cref{prop:split},
+$xe_1+e_5=\frac{x+1}2(e_1+e_5)-\frac{x-1}2(e_5-e_1)$, so $\delta_S=ye_3+\frac{x+1}2(e_1+e_5)$ and
+$\delta_C=-\frac{x-1}2(e_5-e_1)$; the squares follow from \cref{tab:gram}: for $\Hone$, $S(\delta_C,\delta_C)=4\cdot(-64)=-256$
+and $S(\delta_S,\delta_S)=128+256=384$.
+\end{proof}
+
+The relation $\sigH\delta=-A\delta$ is forced by \eqref{eq:levelt-relations}: conjugation by $\sigH$ takes $R=A^{-1}B$ to
+$(-B)(-A^{-1})=BA^{-1}=ARA^{-1}$, the reflection in $A\delta$, so $\sigH\delta=\pm A\delta$. Since $\delta$ has a nonzero
+component in each eigenspace, $R$ preserves neither $S_{\mathrm B}$ nor $C_{\mathrm B}$. The Galois group, on the other hand, acts on the fibre at $-1$ through
+automorphisms that commute with $\sigma$, because $\sigma$ is defined over $\Q$. The splitting is therefore invisible to
+the monodromy of the family and visible to arithmetic and to the Hodge structure of one fibre: it is a property of
+the fixed point of the inversion, of the Hodge structure there, and of the action of Frobenius on its realisations.
+
+\subsection{The scan}\label{ss:scan}
+
+\begin{proposition}\label{prop:scan}
+There are $146$ hypergeometric data $(\alpha,\beta)$ defined over $\Q$ with $\beta\equiv\alpha+\frac12$, $\alpha$ a
+union of Galois orbits of roots of unity of order at most $30$, and rank at most eight. Up to the exchange of $\alpha$
+and $\beta$, which corresponds to $t\mapsto1/t$, exactly three of them have rank five and Hodge numbers $(1,1,1,1,1)$:
+the data \eqref{eq:worlds}. Four of them, up to the exchange, have rank seven and weight four; their Hodge numbers are
+$(2,1,1,1,2)$ for three of them and $(1,1,3,1,1)$ for one.
+\end{proposition}
+
+\begin{proof}
+This is a finite enumeration, with the Hodge numbers computed from the interlacing of $\alpha$ and $\beta$; the list is
+in the deposit (\cref{app:data}).
+\end{proof}
+
+The rank-seven data are the subject of \cref{sec:rank7}. In rank five, the three motives are the only ones in this
+range to which the argument of the next section applies.

@@ -1,0 +1,5 @@
+Re-run of the axiom report, 2026-11-28 (lake env lean PrintAxioms.lean, LEAN_NUM_THREADS=5).
+exit status: 0; standard error: empty.
+output: byte-identical to axioms.log of 2026-11-27 (518 lines; 210 theorems, each depending on no axioms other than propext, Classical.choice and Quot.sound, two of them on none).
+The run of 2026-11-27 recorded in status.log ended with exit status 1 although its output is the same; the axioms reported are unaffected.
+SHA-256 of axioms.log: 50e92d23e1204ebb11c1e1aaafb4243eebc2d550e5a062901598b941a81167d1

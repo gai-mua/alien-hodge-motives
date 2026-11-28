@@ -1,0 +1,92 @@
+% Section 12. Sign reversal under supersingular specialisation.
+\section{Sign reversal under supersingular specialisation}\label{sec:reversal}
+
+\subsection{The phenomenon}\label{ss:reversal}
+Part (iii) of \cref{thm:A} deserves a separate statement, because it is the reason for the name of the theory.
+
+\begin{theorem}[Sign reversal]\label{thm:reversal}
+Let $\Mot$ be one of the three motives \eqref{eq:worlds}, under \cref{hyp:geometric}, and let $q\notin E\cup T$ be a prime
+inert in $K_\Mot$. Then:
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.2em]
+\item every nonzero vector of $C_{\mathrm B}$ has negative square for the cup product;
+\item $C_\ell$ is potentially Tate, of Newton slopes $(2,2)$, Newton--Hodge type $(2,2)+(2,2)$ and Newton--Hodge sign $+$;
+\item every algebraic class in $C$ that is not numerically trivial has positive square.
+\end{enumerate}
+\end{theorem}
+\lean{AlienHodgeTheory.alien_sign_flip,AlienHodgeTheory.bettiC_neg,AlienHodgeTheory.bettiC_eq}
+
+\begin{proof}
+(i) is \cref{prop:split} and $c>0$. (ii) is \cref{lem:cm-det} and \cref{prop:ogus}: the slopes of a potentially Tate
+block of weight four are all $2$. (iii) is \cref{prop:cm}.
+\end{proof}
+
+The sign of an algebraic class is therefore not the sign of the block in which it lies in the Betti realisation of a
+lift. In the Betti realisation, $C_{\mathrm B}$ is a rational Hodge structure of type $(3,1)+(1,3)$, and by
+\eqref{eq:hr-sign} it is negative. After reduction modulo an inert prime it becomes supersingular, and the algebraic
+classes that it may contain are positive, as $\Hdg$ requires, and as the Newton--Hodge sign of \cref{def:nh-sign}
+predicts. The Newton polygon, not the Hodge filtration of the lift, carries the sign.
+
+This is consistent with the general expectation. On a lift $\mathcal X$ over a $q$-adic ring, a class that becomes
+algebraic on the special fibre need not lift as a Hodge class; the Hodge structure of the generic fibre and the
+algebraic classes of the special fibre are related only through the crystalline realisation, and the comparison of
+quadratic forms across this specialisation is the subject of Ancona's work \cite{Ancona2021}. In his Theorem~8.1, for an
+orthogonal motive $M$ of rank two over the ring of integers of a $q$-adic field whose Betti form is a polarisation and
+whose space of numerical classes on the special fibre has dimension two, the conclusion is that the numerical classes
+form a positive definite plane. When the polarisation is negative definite, as for Hodge type $(3,1)+(1,3)$ in weight
+four, this is a sign reversal of the same kind, obtained when the whole plane is algebraic.
+
+\subsection{The reversal in weight two}\label{ss:weight-two}
+In weight two the reversal is classical, and it helps to see why the Newton polygon is the right guide. Let $Y$ be a K3
+surface over $\Fq$ with supersingular reduction, lifted to characteristic zero, as in \cref{ex:k3}. On the lift, the
+transcendental lattice contains a plane of Hodge type $(2,0)+(0,2)$ on which the intersection form is positive; after
+reduction it is part of the space of algebraic classes, on which the Hodge index theorem forces the form to be negative on
+primitive classes. The two rational forms, the transcendental lattice of the lift and the corresponding space of algebraic
+classes of the reduction, have the same $\ell$-adic localisations for $\ell\ne p$, and their signatures differ by two; by
+\cref{lem:real} they differ at $p$, and the difference is the non-neutrality of the Tate module of the supersingular K3
+crystal \cite[Prop.~3.13]{Ogus1979}. The Newton slopes of the reduction are all $1$, which is the Hodge index of the type
+$(1,1)$, and the sign of the algebraic classes is the sign of that type.
+
+\Cref{thm:reversal} is the same phenomenon in weight four, for a plane of Hodge type $(3,1)+(1,3)$ that is not part of a
+family of algebraic classes in characteristic zero. The weight-two case follows from the Hodge index theorem, which is
+available for divisors in every characteristic; in weight four there is no such theorem, and the reversal has to be
+proved. In our case the proof is the sign law, with the crystalline symbol supplied by Ogus's theorem applied to the
+twist $C(1)$, which has the shape of a K3 crystal of rank two.
+
+\subsection{The mechanism in one case}\label{ss:example}
+For $\Hone$ at $q=7$ the reversal can be followed by hand. The block $C_\ell$ is $\form{-c,-c}\otimes\Ql$, the norm form of
+$\Q(i)$ scaled by $-c$. Since $-1$ is not a square modulo $7$, a non-neutral binary $\Z_7$-form of the shape of
+\cref{prop:ogus} is $\form{7u_2,7u_3}$ with $u_2u_3$ a square, for instance $\form{7,7}$. Suppose an algebraic class has
+square $r$. Then $r$ is represented by $\form{-c,-c}$ at every $\ell\ne7$ and by the anisotropic plane at $7$. Take for
+illustration $c=1$ and $r=7$: then $\hilb{7}{-1}{7}=\bigl(\frac{-1}{7}\bigr)=-1$, $\hilb{7}{-1}{2}=\hilb{-1}{-1}{2}=-1$, and
+the symbols at all other places are trivial, so $r=7$ is locally represented everywhere it has to be, and $r>0$. A
+negative value such as $r=-7$ satisfies the condition at $7$, since $\hilb{-7}{-1}{7}=\bigl(\frac{-1}{7}\bigr)=-1$, but
+fails at $2$: $-7$ is a square in $\Q_2$, so $\hilb{-7}{-1}{2}=1\ne\hilb{-1}{-1}{2}$. Reciprocity is what forbids every
+negative value at once: by the computation in the proof of \cref{prop:cm}, the conditions at the finite places force
+$\hilb{r}{-1}{\infty}=1$.
+\lean[ss:example]{AlienHodgeNode1.cm_nonvacuous,AlienHodgePrinciples.odd_nonvacuous}
+
+\subsection{Numerical illustrations}\label{ss:numerics}
+The following facts about $\Hone$ were found by exact computation (\cref{app:data}) and are not used in the proofs.
+They concern the normalisation of the traces of Frobenius given by the finite hypergeometric sums of Beukers, Cohen and
+Mellit \cite{BCM2015}, which may differ from the geometric normalisation on $X$ by a quadratic twist; such a twist does
+not change which blocks are potentially Tate.
+\begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+\item For all $166$ primes $5\le q<1000$ the exact first and second power sums of $\phi$ are those of a decomposition
+  $L\oplus C\oplus W$ in which $\phi$ acts on $L$ by $\bigl(\frac{-2}{q}\bigr)$ and on $C$ with characteristic polynomial
+  $x^2-\frac{a_q}{q}x+\chi_{-4}(q)$, where $\sum a_nq^n=\eta(4\tau)^6\in S_3(\Gamma_0(16),\chi_{-4})$ is the CM newform of
+  weight three and level $16$.
+\item In this decomposition $W$ is Tate only at $q=31$, where $\phi|_W$ has characteristic polynomial $(x-1)^2$.
+\end{enumerate}
+For all three motives, \cref{tab:lines} lists, at the primes computed over $\F_q$, the trace of Frobenius on $W$ and the
+square class of the line $L$, $u=d_S(4-t_W^2)$, with $c=1$. In every case $u>0$, as \cref{prop:line} requires: the sign of the
+line is fixed by the global data and does not depend on the prime. At the inert primes the plane $C$ is Tate as well, and
+its algebraic classes are positive by \cref{prop:cm}, although $C_{\mathrm B}$ is negative definite.
+
+\input{generated/tab-lines.tex}
+
+The identification of $C$ with the motive of $\eta(4\tau)^6$ agrees with the factorisation of the zeta function at
+$t=-1$ recorded by Beukers and Delaygue \cite[\S4]{BeukersDelaygue2022}. They also identify, conjecturally, the factor
+of the zeta function belonging to $W$: its trace at $p$ is $\bigl(\frac{-8}{p}\bigr)(\gamma_p^2-2p^2)$, where $\gamma_p$
+is the $p$-th coefficient of a newform $g\in S_3(\Gamma_0(256),\chi_{-4})$ \cite[Conj.~1.4 and \S4]{BeukersDelaygue2022}.
+The shape of this formula suggests that $S$ is related to a twist of the symmetric square of the motive of $g$; that
+$W$ is not of CM type is part of the proof of \cref{thm:density}. We return to this in \cref{ss:abelian-type}.

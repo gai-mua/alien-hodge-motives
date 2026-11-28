@@ -1,0 +1,259 @@
+% Section 15. Alien Hodge Conjecture I and the arithmetic summit.
+\section{Alien Hodge Conjecture I}\label{sec:ahc1}
+
+\subsection{The statement}\label{ss:ahc1-statement}
+Let $X$ be a smooth projective variety of dimension $2m$ over $\Fq$, $q=p^a$ with $p$ odd, and let $\xi$ be an ample
+class. Write $P_\ell\subset\Het^{2m}(X_{\Fqbar},\Ql(m))$ and $P_D\subset\Hcris^{2m}(X_{\Fqbar}/W)\otimes K_0$ for the
+primitive parts, the kernels of $\cup\,\xi$, with the forms $(-1)^m\langle\,,\rangle$, and decompose them into Frobenius
+blocks as in \cref{ss:frobenius}, taking the potentially Tate part $\Tate$ as one block. For a block $B$ that is not
+potentially Tate, with irreducible polynomial $f$, the field $E_B=\Q[x]/(f)$ is a CM field (the roots of $f$ lie on the
+unit circle and are not real), and $B_\ell$ is a free $E_B\otimes\Ql$-module of rank one on which the form is the trace of
+a hermitian form, $\phi$ acting as the class of $x$. Let $\mathcal Z_{\mathrm{pr}}$ be the $\Q$-space of primitive
+codimension-$m$ cycles on $X_{\Fqbar}$ modulo numerical equivalence, with the form $(-1)^m(\,\cdot\,)$.
+
+\begin{conjecture}[Alien Hodge Conjecture I: Newton--Hodge signs]\label{conj:ahc1}
+\leavevmode
+\begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+\item For every Frobenius block $B$ of $P$ there is a rational quadratic space $U_B$ with
+  $U_B\otimes\Ql\simeq B_\ell$ for every $\ell\ne p$, whose signature is the Newton--Hodge signature of $B$
+  (\cref{def:nh-sign}, taken for the form $(-1)^m\langle\,,\rangle$). If $B$ is not potentially Tate, $U_B$ is the trace
+  form of an $E_B$-hermitian space whose localisations are the hermitian spaces $B_\ell$. If $B=\Tate$, then moreover
+  $U_\Tate\otimes\Q_p$ is isometric to the $\Q_p$-space $\{x\in\Tate_D:Fx=p^mx\}$.
+\item \emph{(Rational skeleton.)} The space $\mathcal Z_{\mathrm{pr}}$ embeds isometrically into $U_\Tate$.
+\end{enumerate}
+\end{conjecture}
+
+For a Tate block the Newton--Hodge signature is definite and positive for the form $(-1)^m\langle\,,\rangle$, since all
+slopes equal $m$; so (a) asserts in particular that the local invariants of $\Tate$, at all finite places, are those of
+a positive definite rational form. Part (b) is in the spirit of Milne's rational Tate classes \cite{Milne2009b}: a
+rational structure on the Tate classes for which the algebraic classes are rational. For the blocks that are not
+potentially Tate, (a) is a statement about realisations only, and it is the part of the conjecture that goes beyond the
+Hodge-type conjecture. At a wall of rank three it implies the Alien Hodge condition of \cref{def:ahc-wall}, by the
+computation that follows that definition.
+
+\begin{example}[Supersingular K3 surfaces]\label{ex:ahc1-k3}
+The analogue of \AHCI{} in weight two holds for a supersingular K3 surface $Y$ over $\Fq$ (\cref{ex:k3}). Its primitive
+cohomology is one potentially Tate block, of Newton--Hodge signature positive definite for $-\langle\,,\rangle$; the Tate
+conjecture \cite{Charles2013,MadapusiPera2015} gives a rational space of algebraic classes whose localisations are the
+Tate spaces, and the Hodge index theorem says that it is positive definite for $-\langle\,,\rangle$. Hence $U_\Tate$ can be taken
+to be the space of primitive algebraic classes itself, and both parts hold. The example is not evidence for part (a) in
+its non-trivial form, since there are no blocks that are not potentially Tate; it shows that the normalisations of the
+conjecture are the right ones.
+\end{example}
+
+\begin{remark}[Evidence]\label{rem:ahc1-evidence}
+Suppose $X$ admits a lift with complex multiplication, in the sense that its motive over $\Fqbar$ is the reduction of a
+CM motive over a number field. Then each block $B$ is the reduction of a piece $V_B$ of the Betti realisation of the lift
+on which the CM field acts, and $V_B$ is a global hermitian space whose localisations at $\ell\ne p$ are the $B_\ell$. Its
+signature is the Hodge signature of the lift. By the theorem of Shimura and Taniyama \cite{Shimura1998}, the Newton
+slopes of $B$ are determined by the CM type of the lift and the decomposition of $p$ in the CM field; they agree with the
+Hodge indices of the lift when $p$ splits completely, and not in general: for the plane $C$ of \cref{thm:A}, which is of
+CM type, the Hodge type is $(3,1)+(1,3)$ and at an inert prime the slopes are $(2,2)$. When the two signatures differ,
+\AHCI{}(a) asks for a global space other than $V_B$, with the same localisations at $\ell\ne p$ and with the Newton--Hodge
+signature; by reciprocity such a space differs from $V_B$ at $p$. For Tate blocks this is the computation of Ancona and
+Marmora, who determine the discriminant and the Hasse invariant at $p$ of the algebraic classes for CM-liftable
+varieties \cite{AnconaMarmora2025}, and of Ancona's Theorem~8.1 in rank two. The motives of \cref{part:summit} show the
+same phenomenon for a block $C$ whose ambient motive has no CM lift.
+\end{remark}
+
+\subsection{Local--global reformulation}\label{ss:ahc1-local-global}
+Part (a) of \AHCI{} is an existence statement for rational quadratic and hermitian spaces with prescribed local
+invariants, and the classical local--global theorems turn it into conditions on the local data alone. We record this for
+Tate blocks and for binary blocks, which are the cases met in this paper.
+
+\begin{proposition}[Tate blocks]\label{prop:ahc1-tate-local}
+Let $\Tate$ be the potentially Tate part of $P$, of rank $n$, and suppose that its discriminants at all finite places,
+including the $\Q_p$-space $\Tate_p=\{x\in\Tate_D:Fx=p^mx\}$, are the images of one rational number $d$. Then
+\AHCI{}\textup{(a)} holds for $\Tate$ if and only if $d>0$, $\beta(\Tate)=\prod_{v<\infty}\ve_v(\Tate_v)=1$, and, when $n\le2$,
+the local spaces satisfy the conditions that every form of rank $n$ satisfies: $\ve_v=1$ for all $v$ if $n=1$, and $\ve_v=1$ at
+every place where $-d$ is a square if $n=2$.
+\end{proposition}
+
+\begin{proof}
+A rational quadratic space with the localisations $\Tate_v$ and positive definite has discriminant $d$ modulo squares, so
+$d>0$, and Hasse invariant $1$ at the real place, so $\prod_{v<\infty}\ve_v=1$ by reciprocity; the conditions for $n\le2$ are
+the conditions satisfied by any form of rank $n$ \cite[Ch.~IV, \S2.2]{Serre1973}. Conversely, local data satisfying these
+conditions, together with the positive definite real form of discriminant $d>0$ and Hasse invariant $1$, are those of a
+rational form by the existence theorem \cite[Ch.~IV, \S3.3, Prop.~7]{Serre1973}, and a rational form is determined by its
+localisations (Hasse--Minkowski).
+\end{proof}
+
+Thus for the Tate part, \AHCI{}(a) is the statement that the finite Hasse product of \cref{ss:block-invariants} is trivial;
+this is the form in which the invariant $\beta$ entered \cref{sec:walls}. Combined with \cref{thm:decide}, it gives
+\cref{thm:ahc1-tate} below.
+
+\begin{proposition}[Binary blocks]\label{prop:ahc1-binary}
+Let $B$ be a binary block of $P$ that is not potentially Tate, with polynomial $x^2-tx+1$, $\Delta=t^2-4$ and
+$E_B=\Q(\sqrt\Delta)$, an imaginary quadratic field, and suppose its Newton slopes are integers. Then $p$ splits in
+$E_B$. For $\ell\ne p$ let $a_\ell\in\Ql^\times$ be the
+hermitian class of $B_\ell$ (\cref{lem:hermitian}), and let $\varsigma\in\{\pm1\}$ be the Newton--Hodge sign of $B$ for the form
+$(-1)^m\langle\,,\rangle$. Then \AHCI{}\textup{(a)} holds for $B$ if and only if
+\[
+  \prod_{\ell\ne p}\hilb{a_\ell}{\Delta}{\ell}=\varsigma.
+\]
+\end{proposition}
+
+\begin{proof}
+If $p$ were not split in $E_B$, the two roots $\zeta,\bar\zeta$ of $x^2-tx+1$ would be conjugate over $\Q_p$, hence have the same
+$p$-adic valuation, which is then zero since $\zeta\bar\zeta=1$; the block would be supersingular and so potentially Tate
+(\cref{ss:isocrystals}), contrary to the hypothesis. Since $p$ splits, the slopes of $B$ are $m\pm\lambda$ with $\lambda\ne0$; when $\lambda$ is an
+integer, as in \cref{def:nh-sign}, the two slopes have the same parity and $B$ has a definite Newton--Hodge sign
+$\varsigma$.
+
+A global hermitian line over $E_B$ is $\Tr(a\,u\bar v)$ with $a\in\Q^\times$, and by \cref{lem:hermitian} its localisation at
+$\ell$ is isometric to $B_\ell$, compatibly with the action of $E_B$, if and only if $a\equiv a_\ell$ modulo norms from
+$E_B\otimes\Ql$. Its signature is that of $\form{2a,-2a\Delta}$, definite of sign $\sgn(a)$. Thus \AHCI{}(a) asks for $a\in\Q^\times$
+with $\sgn(a)=\varsigma$ and $a\equiv a_\ell$ modulo local norms for all $\ell\ne p$; at $p$ every element is a local norm, since $p$
+splits. By global class field theory for the quadratic extension $E_B/\Q$ the sequence
+\[
+  \Q^\times/N(E_B^\times)\longrightarrow\bigoplus_v\Q_v^\times/N(E_{B,v}^\times)\xrightarrow{\ \prod_v\hilb{\,\cdot\,}{\Delta}{v}\ }\{\pm1\}
+  \longrightarrow1
+\]
+is exact, the sum running over all places, so a family of local classes, almost all trivial, comes from a global $a$ if
+and only if the product of their norm residue symbols is $1$ \cite{Landherr1935}, \cite[Ch.~10]{Scharlau1985}. The local
+classes here are $a_\ell$ at $\ell\ne p$, trivial at $p$, and $\varsigma$ at $\infty$, where $\hilb{\varsigma}{\Delta}{\infty}=\varsigma$
+because $\Delta<0$. The condition is $\prod_{\ell\ne p}\hilb{a_\ell}{\Delta}{\ell}\cdot\varsigma=1$.
+\end{proof}
+
+For the transcendental plane $W$ of a wall of rank three in weight four, ordinary of slopes $0$ and $4$, $\varsigma=+1$,
+and with the rational model $N^0=\form{1,-\Delta}$, for which $2a=1$, one has $\eta_\ell=\hilb{2a_\ell}{\Delta}{\ell}$ and $s_N=1$.
+Since $\prod_{\ell\ne p}\hilb{2}{\Delta}{\ell}=\hilb{2}{\Delta}{\infty}\hilb{2}{\Delta}{p}=1$, the condition of
+\cref{prop:ahc1-binary} is exactly the Alien Hodge condition of \cref{def:ahc-wall}.
+
+\subsection{The implications}\label{ss:ahc1-implications}
+
+\begin{theorem}\label{thm:ahc1-summit}
+If \AHCI{} holds for a smooth projective fourfold $X$ over $\Fqbar$, then the numerical Hodge-type conjecture holds for
+$X$ in codimension two. In particular \AHCI{} for all smooth projective fourfolds over finite fields implies the
+arithmetic summit, in its numerical form.
+\end{theorem}
+
+\begin{proof}
+By (b), $\mathcal Z_{\mathrm{pr}}$ embeds isometrically in $U_\Tate$, which is positive definite by (a). A subspace of a
+positive definite space is positive definite. The case of divisors is the Hodge index theorem.
+\end{proof}
+\lean{AlienHodge.asl_hr,AlienHodgeII.pos_of_blocks}
+
+The proof is formal, and (b) alone, granted that $U_\Tate$ is positive definite, implies the conclusion. The following
+remark makes the relation between (b) and the Hodge-type conjecture precise.
+
+\begin{remark}\label{rem:b-equivalent}
+Assume (a) for $\Tate$. If $\mathcal Z_{\mathrm{pr}}$ is positive definite and $\mathcal Z_{\mathrm{pr}}\otimes\Q_v$ embeds
+isometrically into $U_\Tate\otimes\Q_v$ for every finite place $v$, then (b) holds, by the Hasse--Minkowski theorem for the
+representation of one rational form by another \cite[Ch.~IV, \S3]{Serre1973}; at the real place the embedding exists
+because both spaces are positive definite. Thus, granted (a) and the local embeddings, (b) is equivalent to the
+numerical Hodge-type conjecture. The content of \AHCI{} beyond $\Hdg$ lies in part~(a).
+\end{remark}
+
+\begin{theorem}\label{thm:ahc1-tate}
+Let $X$ be a smooth projective fourfold over $\Fq$. Suppose that \AHCI{}\textup{(a)} holds for the potentially Tate part
+$\Tate$ of $P$, that $\Tate$ has rank at most three, and that the Tate conjecture holds for $\Tate$ in the form that
+$\mathcal Z_{\mathrm{pr}}\otimes\Q_v\simeq\Tate_v$ for every finite place $v$ (with $\Tate_p=\{x\in\Tate_D:Fx=p^2x\}$). Then the
+intersection form on $\mathcal Z_{\mathrm{pr}}$ is positive definite.
+\end{theorem}
+
+\begin{proof}
+Under the hypotheses, $\mathcal Z_{\mathrm{pr}}$ is a rational form of rank at most three whose localisations at all
+finite places are those of the positive definite form $U_\Tate$. By \cref{thm:decide} it is positive definite.
+\end{proof}
+\lean{AlienHodgePrinciples.decide_le3,GaiMua.Base.ModFour.local_data_mod4}
+
+Here part (a) is used in an essential way, and part (b) is not assumed. In rank four the theorem fails in this form, by
+\cref{prop:blind}.
+
+\begin{theorem}\label{thm:ahc1-wall}
+At a wall of rank three of a motive with a Betti lift, at which the transcendental block $W$ is ordinary and the alien
+parity \eqref{eq:alien-parity} holds, \AHCI{}\textup{(a)} for $W$ implies that every algebraic class of the Tate part is
+positive. Conversely, the Tate conjecture and the Hodge-type conjecture on the Tate part imply the Alien Hodge
+condition for $W$.
+\end{theorem}
+
+\begin{proof}
+\AHCI{}(a) for $W$ gives a global hermitian line $U_W$ with the localisations $W_\ell$ and positive signature; the
+computation following \cref{def:ahc-wall} shows that $W$ then satisfies the Alien Hodge condition, and
+\cref{thm:general-wall}, applied with the line $L$ (which is decided by \cref{lem:square-class} as in \cref{ss:walls}) and
+any algebraic class of $V^+$, gives the first statement. The second is \cref{thm:tate-hdg-ahc}.
+\end{proof}
+\lean{AlienHodgeII.hr_iff_ahc_local,AlienHodge.ahc_of_tate_hr}
+
+\subsection{Sums and products}\label{ss:ahc1-formal}
+Part (a) of \AHCI{} is a statement about realisations only, and it behaves well under the operations of
+\cref{ss:operations}. We record this for Tate parts, where the statement is cleanest. For an Alien Hodge Motive $\MotAH$ of
+weight $2m$ over $\Fq$ with potentially Tate part $\Tate$, we say that $\Tate$ \emph{has a rational form} if there is a
+positive definite rational quadratic space $U$, for the form $(-1)^m\langle\,,\rangle$, with $U\otimes\Ql\simeq\Tate_\ell$ for
+every $\ell\ne p$ and $U\otimes\Q_p\simeq\Tate_p=\{x\in\Tate_D:Fx=p^mx\}$; this is part (a) of \cref{conj:ahc1} for the
+Tate block.
+
+\begin{proposition}\label{prop:ahc1-formal}
+Let $\MotAH$ and $\MotAHp$ be Alien Hodge Motives over $\Fq$ of weights $2m$ and $2m'$, with potentially Tate parts $\Tate$ and
+$\Tate'$ that have rational forms $U$ and $U'$.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.2em]
+\item If $m=m'$, the potentially Tate part $\Tate\oplus\Tate'$ of $\MotAH\oplus\MotAHp$ has the rational form $U\oplus U'$.
+\item The summand $\Tate\otimes\Tate'$ of $\MotAH\otimes\MotAHp$ is potentially Tate, $(\Tate\otimes\Tate')_p=\Tate_p\otimes\Tate'_p$,
+  and $U\otimes U'$ is a positive definite rational form of it for $(-1)^{m+m'}\langle\,,\rangle$. If the potentially Tate part
+  of $\MotAH\otimes\MotAHp$ is $\Tate\otimes\Tate'$, it has a rational form.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) The Frobenius blocks of a direct sum are the sums of the blocks with the same polynomial, so the potentially Tate
+part of $\MotAH\oplus\MotAHp$ is $\Tate\oplus\Tate'$, at every $\ell$ and at $p$; an orthogonal sum of positive definite spaces is
+positive definite, and localisation commutes with orthogonal sums.
+
+(ii) The eigenvalues of $\phi$ on $\Tate_\ell\otimes\Tate'_\ell$ are products of roots of unity, so the summand is potentially
+Tate. The form on $\MotAH\otimes\MotAHp$ is the product form, and
+$(-1)^{m+m'}\langle x\otimes x',y\otimes y'\rangle=(-1)^m\langle x,y\rangle\cdot(-1)^{m'}\langle x',y'\rangle$; the tensor product of
+two positive definite spaces is positive definite, as one sees in orthogonal bases, and $(U\otimes U')\otimes\Ql=
+(U\otimes\Ql)\otimes(U'\otimes\Ql)\simeq\Tate_\ell\otimes\Tate'_\ell$. At $p$, if $Fx=p^mx$ and $Fx'=p^{m'}x'$ then
+$F(x\otimes x')=p^{m+m'}x\otimes x'$, so $\Tate_p\otimes\Tate'_p\subset(\Tate\otimes\Tate')_p$. Both sides are $\Q_p$-structures
+of the same $K_0$-space: by \cref{ss:isocrystals}, $\Tate_p\otimes K_0=\Tate_D$ and $\Tate'_p\otimes K_0=\Tate'_D$, so the left
+side spans $\Tate_D\otimes\Tate'_D$, and the right side, being the space of fixed points of the slope-zero $\sigma$-linear
+bijection $p^{-m-m'}F$ on the supersingular space $\Tate_D\otimes\Tate'_D$, is a $\Q_p$-structure of it as well. Hence
+they have the same dimension and are equal, and $U\otimes U'\otimes\Q_p\simeq\Tate_p\otimes\Tate'_p$.
+\end{proof}
+
+The proposition does not extend to part (b), and this is as it should be. The algebraic classes of $X\times X'$ are not
+all products of algebraic classes of $X$ and $X'$, and the positivity of the new ones is not a formal consequence of the
+positivity on the factors: the Hodge-type conjecture for $X\times X$ is the hypothesis of Grothendieck's derivation of the
+Riemann hypothesis (\cref{ss:road}), not a consequence of $\Hdg(X)$. Part (a), on the other hand, concerns the local
+invariants of the realisations, which are compatible with tensor products by \cref{lem:nh-tensor}; for blocks that are not
+potentially Tate, the same argument shows that $U_B\otimes U_{B'}$ is a rational form of $B\otimes B'$ with the Newton--Hodge
+signature, although $B\otimes B'$ is in general a sum of several blocks, and part (a) asks for a rational form of each of them.
+
+\subsection{A case of the conjecture}\label{ss:ahc1-case}
+
+\begin{theorem}\label{thm:ahc1-case}
+Let $\Mot$ be one of the three motives \eqref{eq:worlds}, under \cref{hyp:geometric}, and let $q\notin E\cup T$ be inert in
+$K_\Mot$. Then the block $C$ satisfies both parts of \AHCI{}: there is a positive definite rational binary form $U_C$ with
+$U_C\otimes\Ql\simeq C_\ell$ for all $\ell\ne q$ and $U_C\otimes\Q_q\simeq T_H\otimes\Q_q$, and the space $\mathcal Z^-$ of
+numerical classes in $C$ embeds isometrically into $U_C$.
+\end{theorem}
+
+\begin{proof}
+We prescribe the local invariants of a binary form: discriminant $ab$; Hasse invariant $\hilb{a}{b}{\ell}$ at $\ell\ne q$;
+Hasse invariant $-1$ at $q$; positive definite at $\infty$. The discriminants are consistent: at $q$, $d(T_H\otimes\Q_q)\equiv
+u_2u_3\equiv ab$, since $-u_2u_3$ and $-ab$ are both unit nonsquares (\cref{prop:ogus} and $q$ inert). The product of the
+Hasse invariants is $\bigl(\prod_{\ell\ne q}\hilb{a}{b}{\ell}\bigr)\cdot(-1)\cdot1=(-1)(-1)=1$, by the reciprocity
+computation in the proof of \cref{prop:cm}. At every place where $-ab$ is a square the prescribed Hasse invariant is that
+of a hyperbolic plane, as required: at $\ell\ne q$ because it is that of $\form{a,b}$, and at $q$ and $\infty$ because
+$-ab$ is not a square there. By the existence theorem for rational quadratic forms with prescribed invariants
+\cite[Ch.~IV, \S3]{Serre1973} there is a rational binary form $U_C$ with these invariants; it is positive definite, which
+is the Newton--Hodge signature of $C$ at an inert prime (\cref{thm:reversal}), and its localisations are $C_\ell$ for
+$\ell\ne q$ and $T_H\otimes\Q_q$ at $q$, binary forms over local fields being classified by these invariants. This is (a).
+
+For (b): by \cref{prop:cm} every nonzero element of $\mathcal Z^-$ has positive square, so the form on $\mathcal Z^-$
+is positive definite, and its Gram matrix in a basis $z_1,\dots,z_k$ is nondegenerate. The crystalline classes of
+the $z_i$ have the same Gram matrix, hence are linearly independent over $\Q_q$; they lie in $T_H\otimes\Q_q$
+(\cref{prop:ogus}), which has dimension two. Hence $\dim\mathcal Z^-\le2$. If $\dim\mathcal
+Z^-=2$, then $\mathcal Z^-$ is a positive definite binary form (\cref{prop:cm}) isometric to $U_C$ at $q$ (both are
+$T_H\otimes\Q_q$), at every $\ell\ne q$ (choose representative cycles; their $\ell$-adic classes have the nondegenerate Gram
+matrix of $\mathcal Z^-$, so they span $C_\ell$), and at $\infty$; by Hasse--Minkowski, $\mathcal Z^-\simeq U_C$. If $\dim\mathcal
+Z^-=1$, spanned by a class of square $r>0$, then $r$ is represented by $U_C$ at every place, hence globally. If $\mathcal
+Z^-=0$ there is nothing to prove.
+\end{proof}
+
+The theorem of \cref{part:summit} is thus, for the block $C$, a proof of \AHCI{}. For the line $L$ the
+$\ell$-adic part of the global form is visible from the start: $L_\ell\simeq\form{u}\otimes\Ql$ for $\ell\ne q$ with
+$u=c\,d_S(4-t^2)>0$ (\cref{prop:line}). If $L$ contains a nonzero numerical class $z$, then $U_L=\Q z$ satisfies both parts of
+the conjecture, since the crystalline class of $z$ spans the crystalline Tate line; without such a class, part (a) for $L$
+would require the discriminant of the crystalline Tate line, which we have not computed.

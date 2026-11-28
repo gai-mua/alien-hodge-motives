@@ -1,0 +1,137 @@
+% Section 9. The nine principles of the theory, with their status.
+\section{The nine principles}\label{sec:nine}
+
+We collect the results of \cref{part:ahm} and \cref{part:summit} as nine principles; \cref{fig:nine} shows how they
+depend on one another. \Cref{tab:nine} gives, for each,
+the statement in brief, the place where it is proved, and its status: \emph{theorem} means proved in this paper from
+the stated hypotheses; \emph{theorem under \cref{hyp:geometric}} means proved for the three motives \eqref{eq:worlds}
+from the geometric inputs listed there; \emph{observation} means supported by exact computation and not proved. Two
+general criteria that are used throughout, the sign law (\cref{thm:sign-law}) and the decidability dichotomy
+(\cref{thm:decide}), are not counted among the nine.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.04\textwidth}>{\raggedright\arraybackslash}p{.24\textwidth}
+  >{\raggedright\arraybackslash}p{.4\textwidth}>{\raggedright\arraybackslash}p{.22\textwidth}@{}}
+\toprule
+& Principle & Content & Status\\\midrule
+1 & Tate-free criterion & On a binary Tate block with global discriminant, one algebraic class is positive iff the
+  product of the finite Hasse invariants is $1$ & theorem (\cref{thm:binary,cor:dichotomy})\\
+2 & Wall equivalence & At a wall of rank three, $\Hdg$ on the Tate part is equivalent to the Alien Hodge condition on
+  the transcendental block, given the alien parity at $p$ and $\infty$ & theorem (\cref{thm:wall-equivalence,thm:general-wall})\\
+3 & Levelt splitting & At the fixed point $t=-1$ of $t\mapsto1/t$, the Levelt involution splits the motive
+  orthogonally into a definite part $S$ and a CM part $C$, and confines the transcendental part to $S$ & theorem under
+  \cref{hyp:geometric} (\cref{prop:levelt,prop:split})\\
+4 & Sign reversal & On $C$ the Betti form is negative definite and every algebraic class is positive: the sign of an
+  algebraic class is its Newton--Hodge sign & theorem under \cref{hyp:geometric} (\cref{thm:reversal})\\
+5 & Inert-prime prediction & The walls of the three motives are at the primes inert in the CM field of $C$ &
+  theorem under \cref{hyp:geometric} (\cref{lem:cm-det})\\
+6 & Reduction of the summits & \AHCI{} implies the arithmetic summit and \AHCII{} the geometric summit & theorem,
+  formal (\cref{thm:ahc1-summit,thm:ahc2-summit})\\
+7 & Unfalsifiability & Where the local identity holds, the Tate and Hodge-type conjectures imply the Alien Hodge
+  condition & theorem (\cref{thm:tate-hdg-ahc})\\
+8 & Discriminant field & The determinant of Frobenius on an even Betti block is the character of its discriminant
+  field; at the inert primes the block acquires the Tate lines $L_\pm$ & theorem in rank two for the three motives
+  (\cref{lem:cm-det}); observation in rank four (\cref{sec:rank7})\\
+9 & One bit and the anchor & A rank-four wall of the form $L_+\oplus L_-$ is decided by one sign; one class of known
+  sign decides it, and nothing less does & theorem (\cref{prop:same-sign,thm:anchor})\\
+\bottomrule
+\end{tabular}
+\caption{The nine principles of the theory of Alien Hodge Motives.}\label{tab:nine}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1mm,y=1mm,font=\small,
+  box/.style={draw=ahmteal,rounded corners=1.5pt,inner sep=3pt,align=center,text width=34mm,minimum height=9mm,
+    fill=white},
+  ar/.style={-{Stealth[length=2mm]},draw=ahmgrey,line width=.5pt}]
+\node[box] (rec) at (0,64) {Hilbert reciprocity\\ \cref{sec:local}};
+\node[box] (p1) at (-44,48) {1. Tate-free criterion};
+\node[box] (p2) at (0,48) {2. Wall equivalence};
+\node[box] (p9) at (44,48) {9. One bit, anchor};
+\node[box] (sl) at (-44,32) {Sign law, decidability\\ \cref{sec:principles}};
+\node[box] (p8) at (44,32) {8. Discriminant field};
+\node[box] (p4) at (-44,16) {4. Sign reversal};
+\node[box] (p3) at (0,16) {3. Levelt splitting};
+\node[box] (p7) at (44,16) {7. Unfalsifiability};
+\node[box] (thA) at (-22,0) {\cref{thm:A}; 5. Inert primes};
+\node[box] (p6) at (22,0) {6. Reduction of the summits};
+\draw[ar] (rec) -- (p1); \draw[ar] (rec) -- (p2); \draw[ar] (rec) -- (p9);
+\draw[ar] (p1) -- (sl); \draw[ar] (sl) -- (p4); \draw[ar] (p9) -- (p8);
+\draw[ar] (p2.south east) -- (p7.north west);
+\draw[ar] (p4) -- (thA); \draw[ar] (p3) -- (thA);
+\draw[ar] (thA) -- (p6); \draw[ar] (p7.south west) -- (p6.north east);
+\end{tikzpicture}
+\caption{Logical dependence among the nine principles and the main theorem. Principle 8 in rank two is
+\cref{lem:cm-det}, which enters the proof of \cref{thm:A}; in rank four it is an observation.}\label{fig:nine}
+\end{figure}
+
+\subsection{How the principles fit together}\label{ss:fit}
+The principles fall into three groups. Principles 1, 2, 7 and 9 are statements about the arithmetic of quadratic forms
+over $\Q$ applied to the realisations of a motive over a finite field; they hold for any Alien Hodge Motive satisfying
+their hypotheses, and their proofs use only Hilbert reciprocity and \cref{lem:orth-hasse,lem:binary-rep,lem:real}.
+They show that the local data of a Tate block decide the sign of its algebraic classes exactly when the block is of rank
+at most three and its local invariants are known, and they locate the missing information, at a wall, in the
+transcendental part.
+
+Principles 3, 4, 5 and the rank-two case of 8 are the content of \cref{thm:A}. They concern the three motives
+\eqref{eq:worlds}, and they show that an algebraic correspondence (the Levelt involution) can remove the obstruction of
+principle 2 by making the invariants of the Tate part global. The mechanism is that the involution splits a wall of
+rank three into a line, whose square class is fixed by the discriminant of a binary block, and a CM plane, whose
+$p$-adic invariant is fixed by Ogus's theory and whose $\ell$-adic invariants are fixed by the Betti lift. Principle 4
+says what the outcome looks like: the sign of the algebraic classes in the CM plane is the sign that the Newton
+polygon at $p$ predicts, and it is the opposite of the sign of the plane in the Betti realisation.
+
+Principle 6 connects the theory to the two summits through the Alien Hodge Conjectures of \cref{part:conj}, and
+principle 7 bounds the risk in them: the arithmetic conjecture can fail at a wall only where the Tate or the Hodge-type
+conjecture fails. Principles 8 and 9 describe what happens beyond the rank-five motives: in rank seven the Levelt
+splitting leaves a block of rank four, the determinant of Frobenius on it seems to be governed by its discriminant field,
+and at the inert primes of that field the obstruction reduces to one sign, which an anchor class would supply.
+
+\subsection{Scope and limits of each principle}\label{ss:scope}
+We comment on each principle in turn: what it needs, where it applies, and where it stops.
+
+\emph{Principle 1} needs a binary Tate block whose discriminant is the image of one positive rational number at all
+finite places. The discriminant is the cheap invariant: when the block is the orthogonal complement of non-Tate binary
+blocks in a space with a Betti lift, \cref{lem:disc-binary} provides it. The Hasse invariants are the expensive ones; the
+principle converts the question of positivity of one algebraic class into a question about them, and nothing more.
+
+\emph{Principle 2} requires, in addition, the alien parity at $p$ and $\infty$. For supersingular Tate parts of K3 type it
+follows from Ogus's theorem; for Tate parts of other crystalline types we do not know the value of $\ve_p$, and the
+equivalence is then conditional on it. The principle is an equivalence; it neither proves nor refutes $\Hdg$ at a wall.
+
+\emph{Principle 3} is the one place where geometry enters. It needs an algebraic correspondence that commutes with
+Frobenius and splits the Tate part into pieces whose local invariants are global. The Levelt involution at the fixed point
+of $t\mapsto1/t$ is such a correspondence for the three motives \eqref{eq:worlds}. For the Dwork family no such
+correspondence is known, and the scan of \cref{prop:scan} shows that among hypergeometric motives with the inversion
+symmetry, the three are the only ones of rank five and Hodge type $(1,1,1,1,1)$.
+
+\emph{Principle 4} is a theorem about three motives. Its weight-two analogue is the Hodge index theorem on a supersingular
+K3 surface (\cref{ex:k3}). We expect it to hold whenever a block of Hodge type $(m+1,m-1)+(m-1,m+1)$ on a lift becomes
+supersingular, and this expectation is a case of \AHCI{}.
+
+\emph{Principle 5} locates the walls by the CM field. It rests on the identification of the determinant of Frobenius on
+$C$ with the character of $K$ (\cref{lem:cm-det}), which in turn uses the Hodge type of $C$ and a finite computation.
+
+\emph{Principle 6} is formal. It records that the Alien Hodge Conjectures were formulated so as to imply the two summits,
+and it should be read together with principle 7.
+
+\emph{Principle 7} limits the risk in \AHCI{}(a) at walls: a counterexample there would be a counterexample to the Tate
+conjecture or to the Hodge-type conjecture. It does not say that \AHCI{}(a) is easier than those conjectures.
+
+\emph{Principle 8} is a theorem in rank two and an observation in rank four. In rank two the determinant of Frobenius on a
+CM plane is the character of the CM field, by Hodge theory and a finite computation; in rank four we have no proof, and the
+data determine the determinant only at $14$ of the $33$ computed primes.
+
+\emph{Principle 9} is a statement about quadratic forms, combined with the square-class lemma. It says exactly how much
+information is missing at a wall of rank four of the shape $L_+\oplus L_-$: one sign. It does not provide the sign.
+
+\subsection{Terminology}\label{ss:terms}
+For the reader who meets the theory in other sources we record the correspondence between the terms used here and some
+informal names: the \emph{wall} of \cref{def:wall} is an obstruction locus; the invariant $\beta(B)$ is the finite
+Hasse product of the block; the Newton--Hodge sign of \cref{def:nh-sign} is the slope signature; the Alien Hodge
+condition of \cref{def:ahc-wall} is a hermitian local--global condition on a transcendental Frobenius block; the alien
+parity \eqref{eq:alien-parity} is a $p$-adic Hodge parity rule of the kind computed by Ancona and Marmora; and the
+Levelt splitting is the splitting at the fixed point of the base involution.

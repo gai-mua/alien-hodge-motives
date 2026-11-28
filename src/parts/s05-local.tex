@@ -1,0 +1,236 @@
+% Section 5. Local data: quadratic forms over Q and its completions; Frobenius blocks; Newton--Hodge signs.
+\section{Local data}\label{sec:local}
+
+This section collects the arithmetic of quadratic forms and the structure of Frobenius on the cohomology of varieties
+over finite fields that the rest of the paper uses. Everything in it is classical except the notion of Newton--Hodge
+sign in \cref{ss:nh-sign}.
+
+\subsection{Quadratic forms over \texorpdfstring{$\Q$}{Q} and its completions}\label{ss:forms}
+For a place $v$ of $\Q$ and $a,b\in\Q_v^\times$ the Hilbert symbol $\hilb{a}{b}{v}\in\{\pm1\}$ is $1$ if and only if
+$ax^2+by^2=z^2$ has a nonzero solution in $\Q_v$. It is symmetric and bimultiplicative, depends on $a$ and $b$ only modulo
+squares, and satisfies $\hilb{a}{-a}{v}=1$. At $v=\infty$ it is $-1$ exactly when $a<0$ and $b<0$. At an odd prime $p$,
+writing $a=p^\alpha u$ and $b=p^\beta w$ with $u,w$ units,
+\begin{equation}\label{eq:hilbert-odd}
+  \hilb{a}{b}{p}=(-1)^{\alpha\beta\frac{p-1}{2}}\Bigl(\frac{u}{p}\Bigr)^{\beta}\Bigl(\frac{w}{p}\Bigr)^{\alpha};
+\end{equation}
+in particular $\hilb{a}{b}{p}=1$ when $a$ and $b$ are both units. At $p=2$, with $a=2^\alpha u$, $b=2^\beta w$ and $u,w$ odd, and with
+$\epsilon(u)\equiv\frac{u-1}{2}$ and $\omega(u)\equiv\frac{u^2-1}{8}$ modulo $2$,
+\begin{equation}\label{eq:hilbert-two}
+  \hilb{a}{b}{2}=(-1)^{\epsilon(u)\epsilon(w)+\alpha\,\omega(w)+\beta\,\omega(u)}
+\end{equation}
+\cite[Ch.~III, Thm.~1]{Serre1973}. For example $\hilb{-1}{-1}{2}=-1$, $\hilb{2}{u}{2}=(-1)^{\omega(u)}$, and $\hilb{-7}{-1}{2}=1$,
+since $-7$ is a square in $\Q_2$. For $a,b\in\Q^\times$ the symbol is $1$ at all but
+finitely many places, and Hilbert's reciprocity law
+\begin{equation}\label{eq:product}
+  \prod_{v}\hilb{a}{b}{v}=1
+\end{equation}
+holds, the product running over all places of $\Q$ \cite[Ch.~III, \S2]{Serre1973}.
+
+A nondegenerate quadratic form $f\simeq\form{a_1,\dots,a_n}$ over $\Q_v$ has two invariants: its discriminant
+$d(f)=a_1\cdots a_n\in\Q_v^\times/\Q_v^{\times2}$, and its Hasse invariant
+$\ve_v(f)=\prod_{i<j}\hilb{a_i}{a_j}{v}$, which does not depend on the diagonalisation. Over $\Q_p$ the rank, the
+discriminant and the Hasse invariant classify $f$; over $\R$ the rank and the signature do. A rational form $f$ is
+classified by its rank, its discriminant in $\Q^\times/\Q^{\times2}$, its signature and its Hasse invariants at all
+primes (the Hasse--Minkowski theorem); conversely, local data $(d,\ve_v,\text{signature})$ that satisfy
+$\prod_v\ve_v=1$ and the obvious compatibilities at~$\infty$ are those of a rational form \cite[Ch.~IV,
+\S3]{Serre1973}. We shall use three elementary consequences.
+
+\begin{lemma}\label{lem:orth-hasse}
+For forms $f$, $g$ over $\Q_v$, $\ve_v(f\oplus g)=\ve_v(f)\,\ve_v(g)\,\hilb{d(f)}{d(g)}{v}$ and $d(f\oplus g)=d(f)d(g)$.
+\end{lemma}
+
+\begin{proof}
+Diagonalise $f=\form{a_1,\dots,a_m}$ and $g=\form{b_1,\dots,b_k}$; the pairs $(i,j)$ with $i<j$ in $f\oplus g$ are the
+pairs inside $f$, the pairs inside $g$, and the pairs $(a_i,b_j)$, whose symbols multiply to
+$\prod_{i,j}\hilb{a_i}{b_j}{v}=\hilb{d(f)}{d(g)}{v}$ by bimultiplicativity.
+\end{proof}
+
+\begin{lemma}[Representation by a binary form]\label{lem:binary-rep}
+Let $f$ be a nondegenerate binary form over $\Q_v$ and $r\in\Q_v^\times$. Then $f$ represents $r$ if and only if
+$\hilb{r}{-d(f)}{v}=\ve_v(f)$.
+\end{lemma}
+
+\begin{proof}
+This is the case $n=2$ of the representation criterion of \cite[Ch.~IV, \S2.2]{Serre1973}: $f$ represents $r$ if and
+only if $f\oplus\form{-r}$ represents zero, and for the ternary form $f\oplus\form{-r}$ this condition is expressed
+through its invariants. For $f=\form{a,b}$ the computation reduces to $\hilb{r}{-ab}{v}=\hilb{a}{b}{v}$.
+\end{proof}
+
+\begin{lemma}[The real invariants]\label{lem:real}
+Let $f$ be a rational form of rank $n$ with $s_-$ negative entries in a diagonalisation over $\R$. Then
+$\sgn d(f)=(-1)^{s_-}$ and $\ve_\infty(f)=(-1)^{s_-(s_--1)/2}$. In particular the finite invariants of $f$ determine
+$s_-$ modulo~$4$: if $f$ and $g$ have the same rank and the same discriminant and Hasse invariant at every prime, then
+$s_-(f)\equiv s_-(g)\pmod 4$.
+\end{lemma}
+
+\begin{proof}
+The first two formulas follow from the definitions, since $\hilb{a}{b}{\infty}=-1$ only for $a,b<0$. If $f$ and $g$
+agree at every prime, the product formula \eqref{eq:product} applied to the entries of their diagonalisations gives
+$\ve_\infty(f)=\ve_\infty(g)$, and the discriminants, being equal at every prime, agree in sign. The parities of $s_-$
+and of $s_-(s_--1)/2$ determine $s_-$ modulo~$4$.
+\end{proof}
+\lean{GaiMua.Base.ModFour.local_data_mod4,GaiMua.Base.ModFour.mod4_sharp,GaiMua.Base.ModFour.hasse_formula,GaiMua.Base.Hilbert.product_formula}
+
+\Cref{lem:real} is sharp: the forms $\form{1,1,1,1}$ and $\form{-1,-1,-1,-1}$ have the same invariants at every prime.
+Ancona and Marmora proved that for varieties with a CM lifting the signature on algebraic classes is the predicted one
+modulo four \cite{AnconaMarmora2025}; in the language of \cref{lem:real} this is the statement that the finite
+invariants of the space of algebraic classes are those of a definite form of the predicted sign.
+
+\begin{lemma}[Square classes]\label{lem:square-class}
+Let $a,b\in\Q^\times$ with $b>0$. If $ab$ is a square in $\Q_\ell$ for all but finitely many primes $\ell$, then $a>0$.
+\end{lemma}
+
+\begin{proof}
+If $a<0$, then $ab=-m$ with $m>0$, and $-m$ is not a square modulo infinitely many primes: write $m=s^2m_0$ with $m_0$
+squarefree; by quadratic reciprocity and Dirichlet's theorem there are infinitely many primes $\ell\nmid 2m_0$ with
+$\bigl(\frac{-m_0}{\ell}\bigr)=-1$.
+\end{proof}
+\lean{SpinorTate.sign_by_square_class,SpinorTate.pos_of_local_squares}
+
+\subsection{Hermitian lines}\label{ss:hermitian}
+Let $L$ be a field of characteristic zero, $\Delta\in L^\times$, and $E_L=L[x]/(x^2-tx+1)$ with $t^2-4=\Delta$, an \'etale
+quadratic $L$-algebra with involution $\bar{\ }$ exchanging the roots; write $N$ for its norm. A binary quadratic space
+$W$ over $L$ with an isometry $\phi$ of characteristic polynomial $x^2-tx+1$ and $\Delta\ne0$ is a free $E_L$-module of
+rank one, $x$ acting by $\phi$.
+
+\begin{lemma}[Hermitian lines]\label{lem:hermitian}
+In this situation there is $a\in L^\times$, unique modulo $N(E_L^\times)$, such that $\langle u,v\rangle=\Tr_{E_L/L}(a\,u\bar v)$
+for $u,v\in W\simeq E_L$. In the basis $1,\sqrt\Delta$ of $E_L$ the form is $\form{2a,-2a\Delta}$, so that
+\[
+  d(W)\equiv-\Delta,\qquad \ve(W)=\hilb{2a}{\Delta}{L}
+\]
+when $L$ is a local field, where $\hilb{\,}{\,}{L}$ is the Hilbert symbol of $L$.
+\end{lemma}
+
+\begin{proof}
+A symmetric bilinear form $b$ on $E_L$ with $b(xu,xv)=b(u,v)$ satisfies $b(xu,v)=b(u,x^{-1}v)=b(u,\bar xv)$, since
+$x\bar x=1$; so multiplication by $x$, hence by every element of $E_L$, is adjoint to multiplication by its conjugate. The
+linear form $\lambda(w)=b(w,1)$ on $E_L$ then determines $b$, through $b(u,v)=b(u\bar v,1)=\lambda(u\bar v)$. The symmetric
+condition $b(u,v)=b(v,u)$ says $\lambda(w)=\lambda(\bar w)$, so $\lambda$ factors through the trace: $\lambda=\Tr(a\,\cdot\,)$
+for a unique $a\in L$, nonzero as $b$ is. Replacing the identification $W\simeq E_L$ by its composite with multiplication by
+$c\in E_L^\times$ replaces $a$ by $aN(c)$. In the basis $1,\sqrt\Delta$, $\Tr(a)=2a$, $\Tr(a\sqrt\Delta\cdot\overline{\sqrt\Delta})
+=-2a\Delta$ and $\Tr(a\sqrt\Delta)=0$. Finally $\hilb{2a}{-2a\Delta}{L}=\hilb{2a}{-2a}{L}\hilb{2a}{\Delta}{L}=\hilb{2a}{\Delta}{L}$.
+\end{proof}
+
+The class of $a$ in $L^\times/N(E_L^\times)$, a group of order two when $E_L$ is a field and trivial when it is split, is the
+\emph{hermitian class} of $W$; by local class field theory it is detected by $\hilb{a}{\Delta}{L}$. Thus a binary block
+on which Frobenius acts with irreducible characteristic polynomial carries, at each place, exactly one bit of information
+beyond its discriminant, and this bit is a norm residue symbol. When $E=\Q(\sqrt\Delta)$ is imaginary quadratic and the
+local spaces $W_v$ are the localisations of a global hermitian line $\Tr(a\,u\bar v)$, $a\in\Q^\times$, the global form is
+definite of sign $\sgn(a)$, and reciprocity gives $\prod_{v<\infty}\hilb{2a}{\Delta}{v}=\hilb{2a}{\Delta}{\infty}=\sgn(a)$.
+
+\subsection{Frobenius on the cohomology of a motive over a finite field}\label{ss:frobenius}
+Let $q$ be a power of a prime $p$, and let $X$ be a smooth projective variety of dimension $2m$ over $\Fq$. Let $e$ be a
+self-adjoint idempotent correspondence of degree zero on $X$ with rational coefficients, and assume that $e$ acts on
+$H^*(X_{\Fqbar})$ through $H^{2m}$; by the theorem of Katz and Messing \cite{KatzMessing1974} the K\"unneth projectors
+of $X$ are algebraic over a finite field, so this can always be arranged by composing with $\pi_{2m}$. For a prime
+$\ell\neq p$ put
+\[
+  M_\ell=e\,\Het^{2m}(X_{\Fqbar},\Ql(m)),\qquad \langle x,y\rangle=\deg(x\cup y),
+\]
+a nondegenerate symmetric space over $\Ql$ (since $e$ is self-adjoint), and let $\phi$ be the geometric Frobenius over
+$\Fq$; with the twist by $\Ql(m)$ it is an isometry of $M_\ell$. By Deligne's theorem \cite{Deligne1974} and the
+theorem of Katz and Messing, its characteristic polynomial $P_M(x)$ has rational coefficients independent of~$\ell$, and
+its roots have absolute value~$1$ in every complex embedding.
+
+\begin{definition}[Frobenius blocks]\label{def:block}
+For a monic irreducible factor $f$ of $P_M$ over $\Q$, the \emph{Frobenius block} $M_{\ell,f}$ is the generalised
+eigenspace $\ker f(\phi)^N$, $N\gg0$. The \emph{Tate part} $\Tate_\ell(M)$ is the sum of the blocks with $f$ cyclotomic,
+that is, the subspace on which $\phi$ is unipotent after replacing $q$ by a power. A block, or $M$ itself, is
+\emph{potentially Tate} if it is contained in the Tate part.
+\end{definition}
+
+Since $\phi$ is an isometry, $\langle\ker f(\phi)^N,\ker g(\phi)^N\rangle=0$ unless $g$ is the reciprocal polynomial of
+$f$; as the roots of $P_M$ lie on the unit circle, every irreducible factor is self-reciprocal or one of $x\pm1$, so the
+blocks are pairwise orthogonal and $M_\ell$ is their orthogonal sum. A block with $f$ of degree two and not cyclotomic is
+a binary space on which $\phi$ is a rotation.
+
+\begin{lemma}\label{lem:alg-in-tate}
+The class of every algebraic cycle of codimension $m$ on $X_{\Fqbar}$, projected by $e$, lies in $\Tate_\ell(M)$.
+Let $Z(M)\subset M_\ell$ be the $\Q$-span of these projected classes. For $z,z'\in Z(M)$ the number $\langle z,z'\rangle$ is
+rational, and it is the intersection number of the corresponding cycles projected by~$e$.
+\end{lemma}
+
+\begin{proof}
+A cycle on $X_{\Fqbar}$ is defined over some $\F_{q^r}$, so its class is fixed by $\phi^r$; the projector $e$ is
+defined over $\Fq$ and commutes with $\phi$. The cup product of cycle classes computes intersection numbers, which are
+integers, and $e$ is a correspondence with rational coefficients, so $e\cdot\cl(Z)$ is the class of the rational cycle
+$e_*Z$.
+\end{proof}
+
+The Hodge-type conjecture, restricted to a summand $e$ contained in the primitive part, is the statement that
+$(-1)^m\langle\,,\rangle$ is positive definite on $Z(M)$; it includes the statement that a nonzero class in $Z(M)$ is not
+numerically trivial.
+
+At $p$ we use the crystalline realisation. Let $k=\Fqbar$, $W=W(k)$, $K_0=W[1/p]$, and let $D=e\,\Hcris^{2m}(X_k/W)\otimes
+K_0$ with its cup product and its $\sigma$-semilinear Frobenius~$F$. Write $q=p^a$; the $K_0$-linear map $F^a$ has
+characteristic polynomial $q^{m\cdot\rank M}P_M(x/q^m)$ \cite{KatzMessing1974}, so that the \emph{Newton slopes} of a
+block, defined as the $q$-adic valuations of the roots of $f$ plus $m$, are the slopes of the corresponding
+sub-isocrystal of $D$ in the normalisation where $F^a$ has slopes in $[0,2m]$. If $X$ lifts to characteristic zero with
+torsion-free crystalline cohomology and degenerate Hodge spectral sequence, Mazur's theorem \cite{Mazur1973} says that the
+Newton polygon of $D$ lies above its Hodge polygon, with the same end points; the same holds for a summand cut out by a
+projector compatible with Frobenius and with the Hodge filtration.
+
+\begin{lemma}[Crystalline cycle classes]\label{lem:cris-class}
+Let $Z$ be a cycle of codimension $m$ on $X_k$. Its crystalline class $\cl(Z)\in\Hcris^{2m}(X_k/W)\otimes K_0$
+satisfies $F(\cl Z)=p^m\cl(Z)$.
+\end{lemma}
+
+\begin{proof}
+The absolute Frobenius $F_X$ of $X_k$ is the identity on the underlying space and raises functions to the $p$-th power,
+so $F_X^{-1}(Z)$ is supported on $Z$ with multiplicity $p^m$, i.e.\ $F_X^*[Z]=p^m[Z]$. The crystalline cycle class of
+Gillet and Messing is compatible with pull-back and with the intersection product \cite{GilletMessing1987}, and $F$ is
+the map induced by $F_X$.
+\end{proof}
+
+\subsection{Isocrystals, slopes and supersingular blocks}\label{ss:isocrystals}
+By the Dieudonn\'e--Manin classification \cite{Manin1963}, an $F$-isocrystal over the algebraically closed field $k$
+decomposes canonically as a direct sum of isoclinic parts $D_\lambda$, $\lambda\in\Q$, on which $F$ has slope $\lambda$; the
+multiset of slopes, each counted with the dimension of its part, is the Newton polygon. Over $\Fq$, $F^a$ is linear and the
+slopes are the $q$-adic valuations of its eigenvalues, so the decomposition of $D$ into isoclinic parts refines the
+decomposition into Frobenius blocks: the part of a block $B$ with polynomial $f$ has the slopes $m+v_q(\alpha)$, $\alpha$
+running over the roots of $f$ in $\overline\Q_p$. A block is \emph{supersingular} if all its slopes equal $m$. A potentially
+Tate block is supersingular. Conversely, a supersingular block is potentially Tate: its eigenvalues $\alpha$ before
+normalisation are algebraic integers with $\alpha\bar\alpha=q^{2m}$ in every complex embedding, so $q^{-m}\alpha$ is a unit at
+every finite place and has absolute value one at every archimedean place, and is a root of unity by Kronecker's theorem.
+
+For a supersingular part $D_m$, the $\Q_p$-space $T=\{x\in D_m:Fx=p^mx\}$ has $T\otimes_{\Q_p}K_0=D_m$, since $p^{-m}F$ is a
+$\sigma$-linear bijection of slope zero, whose fixed points form a $\Q_p$-structure \cite{Manin1963}. The cup product restricts
+to a nondegenerate $\Q_p$-valued form on $T$, and $T$ is the natural $p$-adic counterpart of the spaces $\Tate_\ell(M)$ for
+$\ell\ne p$; it contains the crystalline classes of algebraic cycles by \cref{lem:cris-class}. The theory of supersingular
+K3 crystals of Ogus, recalled in \cref{ss:ogus}, computes the invariants of an integral version of this space in weight two.
+
+Katz's Hodge--Newton decomposition \cite{Katz1979} says that if a break point of the Newton polygon of an $F$-crystal lies on
+its Hodge polygon, the crystal splits accordingly. We use only the inequality of Mazur and its consequence for the
+first slope: for a summand whose Hodge numbers are $h^{3,1}=h^{1,3}=1$, the Newton slopes lie in $[1,3]$, and they are
+$(2,2)$ precisely when the summand is supersingular.
+
+\subsection{Newton--Hodge type and sign}\label{ss:nh-sign}
+Let $V$ be a polarised rational Hodge structure of even weight $2m$, primitive with respect to the polarisation, and let
+$Q$ be the form $\langle\,,\rangle$ (so that for the primitive middle cohomology of a variety of dimension $2m$, $Q$ is the
+cup product). The Hodge--Riemann relations say that $i^{p-q}(-1)^mQ(x,\bar x)>0$ for $0\ne x\in V^{p,q}$; equivalently,
+the restriction of $Q$ to the real subspace $(V^{p,q}\oplus V^{q,p})_\R$ is definite of sign
+\begin{equation}\label{eq:hr-sign}
+  \sgn_{p,q}=(-1)^{p}\qquad(p+q=2m).
+\end{equation}
+Indeed $i^{p-q}(-1)^m=(-1)^{(p-q)/2+m}=(-1)^p$. For a fourfold ($m=2$) the types $(4,0)$, $(3,1)$ and $(2,2)$ have
+signs $+$, $-$, $+$; algebraic classes have type $(m,m)$ and sign $(-1)^m$, which is the sign that $\Hdg$ predicts.
+
+Over a finite field there is no Hodge structure, but there are Newton slopes, and Mazur's theorem says that they are the
+best available substitute for the Hodge filtration. This suggests assigning to each slope the sign that
+\eqref{eq:hr-sign} assigns to the Hodge type of the same index.
+
+\begin{definition}[Newton--Hodge type and sign]\label{def:nh-sign}
+Let $B$ be a Frobenius block of a motive $M$ of weight $2m$ over $\Fq$ whose Newton slopes $\lambda_1,\dots,\lambda_n$
+are integers. Its \emph{Newton--Hodge type} is the multiset of pairs $(\lambda_i,2m-\lambda_i)$, and its
+\emph{Newton--Hodge signature} is the pair $(s_+,s_-)$ where $s_+$ (resp.\ $s_-$) is the number of $i$ with $\lambda_i$
+even (resp.\ odd). We say that $B$ has \emph{definite Newton--Hodge sign} $(-1)^\lambda$ when all its slopes are congruent
+to $\lambda$ modulo~$2$.
+\end{definition}
+
+A Tate block has all slopes equal to $m$ and Newton--Hodge sign $(-1)^m$; the conjecture $\Hdg$ asks that algebraic
+classes carry exactly this sign. An ordinary block of slopes $0$ and $2m$ has Newton--Hodge type $(2m,0)+(0,2m)$ and
+sign~$+$. The interest of the definition lies in the blocks where the Newton--Hodge type differs from the Hodge type of a
+lift: a block of Hodge type $(3,1)+(1,3)$ on a lift, negative in Betti cohomology by \eqref{eq:hr-sign}, which becomes
+supersingular with slopes $(2,2)$ at a prime $q$, has Newton--Hodge sign~$+$. \Cref{thm:A}(iii) says that in the three
+motives \eqref{eq:worlds} the algebraic classes of such a block follow the Newton--Hodge sign, not the Betti sign.

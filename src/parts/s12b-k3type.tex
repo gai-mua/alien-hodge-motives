@@ -1,0 +1,72 @@
+% Section 12b. Supersingular blocks of K3 type: the reversal modulo four in general.
+\section{Supersingular blocks of K3 type}\label{sec:k3type}
+
+The plane $C$ of \cref{thm:A} is the simplest case of a general situation: a summand of K3 type of a motive with a Betti
+lift becomes supersingular at a prime, and its Betti signature differs from the signature that the Hodge-type conjecture
+predicts for algebraic classes. This section shows that Ogus's theorem and reciprocity always predict the reversal modulo
+four, and decide it in rank at most three, provided the Tate conjecture holds for the block.
+
+\subsection{The setting}\label{ss:k3type-setting}
+Let $M$ be a motive of weight $2m$, with $m$ even, over a number field, realised in the cohomology of a smooth projective
+variety, with a
+Betti lift $V_{\mathrm B}$ that is a polarised Hodge structure of \emph{K3 type}: of Hodge type
+$(m+1,m-1)+(m,m)^{\oplus(n-2)}+(m-1,m+1)$, with $h^{m+1,m-1}=1$ and rank $n\ge2$. As $m$ is even, the form of the Hodge-type conjecture is
+$Q=(-1)^m\langle\,,\rangle=\langle\,,\rangle$, and by \eqref{eq:hr-sign} $V_{\mathrm B}$ has signature $(n-2,2)$ for it. (For $m$ odd the
+same argument applies to $-\langle\,,\rangle$ after the corresponding change of Ogus's invariants; we do not need it.) Let $p$ be a prime of good reduction for $M$, with $p>2$, at which
+\begin{enumerate}[label=\textup{(K\arabic*)},leftmargin=3em]
+\item a lattice $\Lambda\subset V_{\mathrm B}$ preserved by the integral structure is unimodular for $Q$ at $p$;
+\item the reduction of $M$ is supersingular, and the crystalline realisation $H$ of the reduction, with $\Phi=p^{-(m-1)}F$,
+  is a K3 crystal of rank $n$ in the sense of Ogus \cite[Def.~3.1]{Ogus1979}.
+\end{enumerate}
+Condition (K2) holds for the reduction of a smooth projective model with torsion-free crystalline cohomology and
+degenerate Hodge spectral sequence, by Mazur's theorem, as in the proof of \cref{prop:ogus}. The block is then potentially
+Tate, and its $\ell$-adic realisations are $\Lambda\otimes\Ql$, by smooth proper base change.
+
+\subsection{The reversal modulo four}\label{ss:k3type-mod4}
+
+\begin{theorem}\label{thm:k3type}
+In the setting of \cref{ss:k3type-setting}, suppose that the space $Z$ of numerical classes in the reduction of $M$ spans
+the Tate spaces, that is, $Z\otimes\Ql\simeq M_\ell$ for $\ell\ne p$ and $Z\otimes\Q_p\simeq T_H\otimes\Q_p$. Then the form $Q$ on $Z$
+has positive discriminant and Hasse invariant $1$ at the real place, so that its number of negative entries is
+$s_-(Z)\equiv0\pmod4$. If $n\le3$, $Q$ is positive definite on $Z$.
+\end{theorem}
+
+\begin{proof}
+For $\ell\ne p$, $Z\otimes\Ql\simeq\Lambda\otimes\Ql$, so $\ve_\ell(Z)=\ve_\ell(V_{\mathrm B})$ and $d(Z)\equiv d(V_{\mathrm B})$ in $\Ql^\times/\Ql^{\times2}$. A
+rational number that is a square in $\Ql$ for all $\ell\ne p$ is a square (\cref{lem:square-class} and its proof), so
+$d(Z)\equiv d(V_{\mathrm B})$ in $\Q^\times/\Q^{\times2}$; as $V_{\mathrm B}$ has two negative entries, $d(Z)>0$. By (K1), $\ve_p(V_{\mathrm B})=1$, and
+by reciprocity for $V_{\mathrm B}$,
+\[
+  \prod_{\ell\ne p}\ve_\ell(V_{\mathrm B})=\ve_\infty(V_{\mathrm B})\,\ve_p(V_{\mathrm B})=(-1)^{2\cdot1/2}=-1.
+\]
+By (K2) and Ogus's theorem \cite[Prop.~3.13]{Ogus1979}, $\ve_p(Z)=\ve_p(T_H\otimes\Q_p)=-1$. Reciprocity for $Z$ then gives
+$\ve_\infty(Z)=\ve_p(Z)\prod_{\ell\ne p}\ve_\ell(Z)=(-1)(-1)=1$. By \cref{lem:real}, $s_-(Z)$ is even because $d(Z)>0$, and
+$s_-(Z)(s_-(Z)-1)/2$ is even because $\ve_\infty(Z)=1$; together, $s_-(Z)\equiv0\pmod4$. If $n\le3$ this forces $s_-(Z)=0$.
+\end{proof}
+\lean{GaiMua.Base.ModFour.local_data_mod4,GaiMua.Base.ModFour.window_definite}
+
+The Betti form has $s_-=2$, and the theorem says that the algebraic classes have $s_-\equiv0\pmod4$: the signature of the
+algebraic classes is never the Betti signature, and it agrees modulo four with the signature that the Hodge-type
+conjecture predicts. This is the modulo-four statement of Ancona and Marmora \cite{AnconaMarmora2025} for this class of
+blocks, obtained here without a CM lift, with the invariant at $p$ supplied by Ogus. For $n=2$ it is the conclusion of
+\cref{prop:cm} under the additional hypothesis that both Tate classes are algebraic; \cref{prop:cm} does not need it.
+
+\subsection{Without the Tate conjecture}\label{ss:k3type-without}
+Without the hypothesis that $Z$ spans the Tate spaces, the argument of \cref{prop:cm} extends to the following statement,
+whose proof is the same.
+
+\begin{proposition}\label{prop:k3type-class}
+In the setting of \cref{ss:k3type-setting}, suppose $n=2$, $V_{\mathrm B}\simeq\form{a,b}$ with $a,b<0$ and $p\nmid ab$, and $-ab$ not a
+square modulo $p$, that is, $p$ inert in the CM field $\Q(\sqrt{-ab})$ of $V_{\mathrm B}$. Then every algebraic class of the
+reduction that is not numerically trivial has positive square.
+\end{proposition}
+
+\begin{proof}
+Ogus's normal form gives $T_H\simeq\form{pu_2,pu_3}$ with $-u_2u_3$ a nonsquare unit, so $u_2u_3\equiv ab$ in $\Q_p^\times/\Q_p^{\times2}$. For an
+algebraic class of square $r$, \cref{lem:binary-rep} at $p$ gives $\hilb{r}{-ab}{p}=\hilb{r}{-p^2u_2u_3}{p}=\ve_p(T_H)=-1$, and at
+$\ell\ne p$ it gives $\hilb{r}{-ab}{\ell}=\hilb{a}{b}{\ell}$. The sign law (\cref{cor:odd-even}) concludes.
+\end{proof}
+
+For $n=3$ the same argument would need two algebraic classes, or one class and the square class of its complement; we do
+not know how to obtain the latter in general. In the motives of \cref{part:summit} the line $L$ provides it, but $L$ lies
+in the definite part $S$, not in a block of K3 type.

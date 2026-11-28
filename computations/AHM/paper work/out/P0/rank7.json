@@ -1,0 +1,494 @@
+[
+ {
+  "world": 0,
+  "alpha": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "1/3",
+   "2/3"
+  ],
+  "beta": [
+   "1/6",
+   "1/2",
+   "1/2",
+   "1/2",
+   "1/2",
+   "1/2",
+   "5/6"
+  ],
+  "hodge": [
+   2,
+   1,
+   1,
+   1,
+   2
+  ],
+  "S_diag": [
+   85,
+   17,
+   85
+  ],
+  "S_signature": [
+   3,
+   0
+  ],
+  "R_diag": [
+   1,
+   51,
+   -2,
+   -51
+  ],
+  "R_signature": [
+   2,
+   2
+  ],
+  "disc_R": 5202,
+  "F_R": 2,
+  "rows": [
+   {
+    "q": 7,
+    "delta": 1,
+    "plus": 1,
+    "minus": 0,
+    "chi_F": 1,
+    "status": "determined, agrees"
+   },
+   {
+    "q": 13,
+    "delta": -1,
+    "plus": 2,
+    "minus": 1,
+    "chi_F": -1,
+    "status": "consistent, not determined"
+   },
+   {
+    "q": 19,
+    "delta": -1,
+    "plus": 2,
+    "minus": 1,
+    "chi_F": -1,
+    "status": "consistent, not determined"
+   },
+   {
+    "q": 31,
+    "delta": 1,
+    "plus": 1,
+    "minus": 0,
+    "chi_F": 1,
+    "status": "determined, agrees"
+   },
+   {
+    "q": 37,
+    "delta": -1,
+    "plus": 2,
+    "minus": 1,
+    "chi_F": -1,
+    "status": "consistent, not determined"
+   },
+   {
+    "q": 43,
+    "delta": -1,
+    "plus": 2,
+    "minus": 1,
+    "chi_F": -1,
+    "status": "consistent, not determined"
+   },
+   {
+    "q": 61,
+    "delta": -1,
+    "plus": 2,
+    "minus": 1,
+    "chi_F": -1,
+    "status": "consistent, not determined"
+   },
+   {
+    "q": 67,
+    "delta": -1,
+    "plus": 2,
+    "minus": 1,
+    "chi_F": -1,
+    "status": "consistent, not determined"
+   },
+   {
+    "q": 73,
+    "delta": 1,
+    "plus": 1,
+    "minus": 0,
+    "chi_F": 1,
+    "status": "determined, agrees"
+   },
+   {
+    "q": 79,
+    "delta": 1,
+    "plus": 1,
+    "minus": 0,
+    "chi_F": 1,
+    "status": "determined, agrees"
+   },
+   {
+    "q": 97,
+    "status": "sign of the functional equation not determined"
+   },
+   {
+    "q": 103,
+    "delta": 1,
+    "plus": 1,
+    "minus": 0,
+    "chi_F": 1,
+    "status": "determined, agrees"
+   },
+   {
+    "q": 109,
+    "status": "sign of the functional equation not determined"
+   },
+   {
+    "q": 127,
+    "delta": 1,
+    "plus": 1,
+    "minus": 0,
+    "chi_F": 1,
+    "status": "determined, agrees"
+   },
+   {
+    "q": 139,
+    "delta": -1,
+    "plus": 2,
+    "minus": 1,
+    "chi_F": -1,
+    "status": "consistent, not determined"
+   }
+  ]
+ },
+ {
+  "world": 1,
+  "alpha": [
+   "0",
+   "0",
+   "0",
+   "1/10",
+   "3/10",
+   "7/10",
+   "9/10"
+  ],
+  "beta": [
+   "1/5",
+   "2/5",
+   "1/2",
+   "1/2",
+   "1/2",
+   "3/5",
+   "4/5"
+  ],
+  "hodge": [
+   2,
+   1,
+   1,
+   1,
+   2
+  ],
+  "S_diag": [
+   7,
+   7,
+   7
+  ],
+  "S_signature": [
+   3,
+   0
+  ],
+  "R_diag": [
+   1,
+   42,
+   -1,
+   -105
+  ],
+  "R_signature": [
+   2,
+   2
+  ],
+  "disc_R": 4410,
+  "F_R": 10,
+  "rows": [
+   {
+    "q": 11,
+    "delta": -1,
+    "plus": 2,
+    "minus": 1,
+    "chi_F": -1,
+    "status": "consistent, not determined"
+   },
+   {
+    "q": 31,
+    "delta": 1,
+    "plus": 1,
+    "minus": 0,
+    "chi_F": 1,
+    "status": "determined, agrees"
+   },
+   {
+    "q": 41,
+    "delta": 1,
+    "plus": 1,
+    "minus": 0,
+    "chi_F": 1,
+    "status": "determined, agrees"
+   },
+   {
+    "q": 61,
+    "delta": -1,
+    "plus": 2,
+    "minus": 1,
+    "chi_F": -1,
+    "status": "consistent, not determined"
+   },
+   {
+    "q": 71,
+    "delta": 1,
+    "plus": 1,
+    "minus": 0,
+    "chi_F": 1,
+    "status": "determined, agrees"
+   },
+   {
+    "q": 101,
+    "delta": -1,
+    "plus": 2,
+    "minus": 1,
+    "chi_F": -1,
+    "status": "consistent, not determined"
+   },
+   {
+    "q": 131,
+    "status": "sign of the functional equation not determined"
+   }
+  ]
+ },
+ {
+  "world": 2,
+  "alpha": [
+   "0",
+   "1/3",
+   "1/3",
+   "1/3",
+   "2/3",
+   "2/3",
+   "2/3"
+  ],
+  "beta": [
+   "1/6",
+   "1/6",
+   "1/6",
+   "1/2",
+   "5/6",
+   "5/6",
+   "5/6"
+  ],
+  "hodge": [
+   1,
+   1,
+   3,
+   1,
+   1
+  ],
+  "S_diag": [
+   1,
+   -1,
+   -2
+  ],
+  "S_signature": [
+   1,
+   2
+  ],
+  "R_diag": [
+   1,
+   3,
+   1,
+   6
+  ],
+  "R_signature": [
+   4,
+   0
+  ],
+  "disc_R": 18,
+  "F_R": 2,
+  "rows": [
+   {
+    "q": 7,
+    "delta": 1,
+    "plus": 1,
+    "minus": 0,
+    "chi_F": 1,
+    "status": "determined, agrees"
+   },
+   {
+    "q": 13,
+    "delta": -1,
+    "plus": 2,
+    "minus": 1,
+    "chi_F": -1,
+    "status": "consistent, not determined"
+   },
+   {
+    "q": 19,
+    "delta": -1,
+    "plus": 2,
+    "minus": 1,
+    "chi_F": -1,
+    "status": "consistent, not determined"
+   },
+   {
+    "q": 31,
+    "delta": 1,
+    "plus": 1,
+    "minus": 0,
+    "chi_F": 1,
+    "status": "determined, agrees"
+   },
+   {
+    "q": 37,
+    "delta": -1,
+    "plus": 2,
+    "minus": 1,
+    "chi_F": -1,
+    "status": "consistent, not determined"
+   },
+   {
+    "q": 43,
+    "delta": -1,
+    "plus": 2,
+    "minus": 1,
+    "chi_F": -1,
+    "status": "consistent, not determined"
+   },
+   {
+    "q": 61,
+    "delta": -1,
+    "plus": 2,
+    "minus": 1,
+    "chi_F": -1,
+    "status": "consistent, not determined"
+   },
+   {
+    "q": 67,
+    "delta": -1,
+    "plus": 2,
+    "minus": 1,
+    "chi_F": -1,
+    "status": "consistent, not determined"
+   },
+   {
+    "q": 73,
+    "delta": 1,
+    "plus": 1,
+    "minus": 0,
+    "chi_F": 1,
+    "status": "determined, agrees"
+   },
+   {
+    "q": 79,
+    "status": "sign of the functional equation not determined"
+   },
+   {
+    "q": 97,
+    "delta": 1,
+    "plus": 1,
+    "minus": 0,
+    "chi_F": 1,
+    "status": "determined, agrees"
+   },
+   {
+    "q": 103,
+    "status": "sign of the functional equation not determined"
+   },
+   {
+    "q": 109,
+    "status": "sign of the functional equation not determined"
+   },
+   {
+    "q": 127,
+    "delta": 1,
+    "plus": 1,
+    "minus": 0,
+    "chi_F": 1,
+    "status": "determined, agrees"
+   },
+   {
+    "q": 139,
+    "delta": -1,
+    "plus": 2,
+    "minus": 1,
+    "chi_F": -1,
+    "status": "consistent, not determined"
+   }
+  ]
+ },
+ {
+  "world": 3,
+  "alpha": [
+   "0",
+   "1/10",
+   "1/6",
+   "3/10",
+   "7/10",
+   "5/6",
+   "9/10"
+  ],
+  "beta": [
+   "1/5",
+   "1/3",
+   "2/5",
+   "1/2",
+   "3/5",
+   "2/3",
+   "4/5"
+  ],
+  "hodge": [
+   2,
+   1,
+   1,
+   1,
+   2
+  ],
+  "S_diag": [
+   34,
+   510,
+   510
+  ],
+  "S_signature": [
+   3,
+   0
+  ],
+  "R_diag": [
+   1,
+   255,
+   -30,
+   -255
+  ],
+  "R_signature": [
+   2,
+   2
+  ],
+  "disc_R": 1950750,
+  "F_R": 30,
+  "rows": [
+   {
+    "q": 31,
+    "delta": 1,
+    "plus": 1,
+    "minus": 2,
+    "chi_F": -1,
+    "status": "consistent, not determined"
+   },
+   {
+    "q": 61,
+    "delta": -1,
+    "plus": 2,
+    "minus": 1,
+    "chi_F": -1,
+    "status": "consistent, not determined"
+   }
+  ]
+ }
+]

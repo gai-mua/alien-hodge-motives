@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this paper, please cite it as below."
+title: "Alien Hodge Motives and Grothendieck's Standard Conjectures: Levelt Splitting, Sign Reversal, and the Hodge-Type Conjecture for Non-CM Hypergeometric Motives"
+version: "1.0.0"
+date-released: "2026-11-28"
+doi: "10.5281/zenodo.24618111"
+license: [CC-BY-4.0, Apache-2.0]
+repository-code: "https://github.com/gai-mua/alien-hodge-motives"
+authors:
+  - family-names: Liu
+    given-names: Vincent
+    orcid: "https://orcid.org/0009-0000-8718-222X"
+    affiliation: WiseMotif.ai
+keywords: [standard conjectures, Hodge standard conjecture, motives, hypergeometric motives, Hilbert symbol, supersingular K3 crystals, formal verification]
+preferred-citation:
+  type: article
+  title: "Alien Hodge Motives and Grothendieck's Standard Conjectures: Levelt Splitting, Sign Reversal, and the Hodge-Type Conjecture for Non-CM Hypergeometric Motives"
+  authors:
+  - family-names: Liu
+    given-names: Vincent
+    orcid: "https://orcid.org/0009-0000-8718-222X"
+    affiliation: WiseMotif.ai
+  year: 2026
+  doi: "10.5281/zenodo.24618111"
+  publisher:
+    name: Zenodo

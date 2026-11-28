@@ -1,0 +1,117 @@
+% Section 14b. The walls of the hypergeometric families; which of them the fixed-point theorem resolves.
+\section{The walls of the hypergeometric families}\label{sec:family-walls}
+
+\subsection{The list}\label{ss:wall-list}
+\Cref{rem:77} records $77$ wall points of rank three in six hypergeometric families of Hodge type $(1,1,1,1,1)$, among the
+pairs $(q,t)$ with $q<80$ prime and $t\in\F_q$. \Cref{tab:wall-list} lists them. At each of them the Tate part of the reduction
+of the motive at $t$ is a space of rank three, the transcendental part is an ordinary binary block, and the local
+identity \eqref{eq:local-identity} holds with $\ve_q=-1$; by \cref{thm:wall-equivalence}, $\Hdg$ on the Tate part is equivalent
+to the Alien Hodge condition for the transcendental block.
+
+\begin{longtable}{@{}l>{\raggedright\arraybackslash}p{.67\textwidth}@{}}
+\caption{The wall points $(q,t)$ of rank three, by family; $t$ is given as an integer modulo $q$.}\label{tab:wall-list}\\
+\toprule family & wall points $(q,t)$\\\midrule\endfirsthead
+\toprule family & wall points $(q,t)$\\\midrule\endhead
+$(k/6)_{k=1}^5$ & $(13,12)$, $(19,8)$, $(37,31)$, $(37,36)$, $(43,16)$, $(61,34)$, $(61,41)$, $(73,10)$, $(73,64)$, $(79,41)$\\
+$(1/2)^5$ & $(7,3)$, $(7,5)$, $(7,6)$, $(11,10)$, $(17,4)$, $(17,13)$, $(19,2)$, $(19,10)$, $(19,18)$, $(23,17)$, $(23,19)$,
+  $(23,22)$, $(29,16)$, $(29,20)$, $(31,5)$, $(31,6)$, $(31,25)$, $(31,26)$, $(37,9)$, $(37,33)$, $(43,32)$, $(43,39)$, $(43,42)$,
+  $(47,10)$, $(47,33)$, $(47,35)$, $(47,39)$, $(47,41)$, $(47,43)$, $(47,46)$, $(53,13)$, $(53,28)$, $(53,36)$, $(53,49)$,
+  $(59,58)$, $(67,7)$, $(67,48)$, $(67,50)$, $(67,63)$, $(67,66)$, $(71,26)$, $(71,41)$, $(71,70)$, $(73,18)$, $(73,69)$,
+  $(79,3)$, $(79,6)$, $(79,14)$, $(79,17)$, $(79,27)$, $(79,41)$, $(79,53)$, $(79,63)$, $(79,66)$, $(79,74)$, $(79,78)$\\
+$(1/4,1/2,1/2,1/2,3/4)$ & $(13,9)$, $(29,20)$, $(37,7)$, $(41,18)$, $(73,32)$\\
+$(1/8,3/8,1/2,5/8,7/8)$ & $(73,9)$\\
+$(1/4,1/3,1/2,2/3,3/4)$ & $(37,30)$, $(37,33)$, $(61,25)$, $(73,12)$, $(73,69)$\\
+\bottomrule
+\end{longtable}
+\lean[ss:wall-list]{AlienHodgeWalls.wall_D6_13_12,AlienHodgeWalls.wall_H2_7_6,AlienHodgeWalls.wall_H2_79_78,AlienHodgeWalls.wall_H4_13_9,AlienHodgeWalls.wall_H8_73_9,AlienHodgeWalls.wall_H12_37_30}
+
+\subsection{The walls at the fixed point}\label{ss:walls-fixed}
+Ten of the walls of the family $(\frac12)^5$ lie at $t\equiv-1$: the points $(q,q-1)$ for
+\[
+  q\in\{7,11,19,23,43,47,59,67,71,79\}.
+\]
+These are exactly the primes $q<80$ with $q\equiv3\pmod4$, except $q=31$. This is what \cref{thm:A} predicts: at $t=-1$ the
+Tate part is $L\oplus C$, of rank three, at the primes inert in $\Q(i)$, unless $q\in T$; and $31\in T$, where the Tate part has
+rank five (\cref{ss:31}). At the ten points the wall is resolved by \cref{thm:A}, under \cref{hyp:geometric} and for
+$q\notin E$: the Levelt involution splits the Tate part into $L$ and $C$, and both carry positive algebraic classes.
+
+\begin{corollary}\label{cor:ten-walls}
+Assume \cref{hyp:geometric} for $\Hone$. At each of the ten wall points $(q,-1)$ above with $q\notin E$, the intersection form
+is positive definite on the numerical classes of codimension two in the hypergeometric summand of the reduction, and the
+Alien Hodge condition holds for the transcendental block.
+\end{corollary}
+
+\begin{proof}
+The first statement is \cref{thm:A}, since the ten primes are not exceptional (\cref{app:data}). For the second we compute
+$\beta(A)$ for the Tate part $A=L\oplus C$, without using algebraic classes. For $\ell\ne q$, $A_\ell\simeq G\otimes\Ql$ with
+$G=\form{u,a,b}$, where $u=c\,d_S(4-t_W^2)>0$ and $\form{a,b}$ is the form on $C$, $a,b<0$ (\cref{prop:line,prop:split}). Since
+$q\notin E$, the numbers $a$, $b$, $c$, $d_S$ are $q$-adic units, and so is $4-t_W^2$ up to the factor $q^{-4}$, because $W$ is
+ordinary and its trace $q^2t_W$ is prime to $q$; so $\ve_q(G)=1$, and by reciprocity
+$\prod_{\ell\ne q}\ve_\ell(A)=\ve_\infty(G)\ve_q(G)=-1$. At $q$, the crystalline Tate space of $A$ is the orthogonal sum of a line
+and of $T_H\otimes\Q_q\simeq\form{qu_2,qu_3}$ (\cref{prop:ogus}), whose Hasse invariant is $-1$ and whose discriminant $u_2u_3$ is a
+unit square modulo $q$, since $q\equiv3\pmod4$; by \cref{lem:orth-hasse} the Hasse invariant of the sum is $-1$, whatever the
+line. Hence $\beta(A)=(-1)(-1)=1$, and by \cref{cor:beta-ahc}, whose local identity holds at these points, $W$ satisfies the
+Alien Hodge condition.
+\end{proof}
+
+The wall equivalence here runs in the direction opposite to the one in which it is usually applied: the positivity,
+proved by the Levelt splitting, implies a statement about the hermitian classes of the transcendental block $W$, namely
+that $\prod_{\ell\ne q}\eta_\ell=1$ (\cref{prop:ahc1-binary}). This is a non-trivial reciprocity statement about $W$ that we would
+not know how to prove directly.
+
+\subsection{The other walls}\label{ss:walls-other}
+The remaining $67$ walls are not at a fixed point of an involution that we know. For the family $(\frac12)^5$ at
+$t\ne-1$, and for the other five families, the Tate part of rank three does not split. The Dwork family accounts for ten of
+them. A search for further symmetries, by a scan for partial complex multiplication among the rational points of height
+at most twelve in the six families (and at most forty for the Dwork family), found none outside the fixed point of the
+family $(\frac12)^5$. At these $67$ points $\Hdg$ on the Tate part remains equivalent to the Alien Hodge condition, and is
+open.
+
+\subsection{An open wall in detail}\label{ss:walls-dwork}
+We follow one of the open walls, the point $(q,t)=(13,12)$ of the Dwork family $\alpha=(\frac16,\dots,\frac56)$, $\beta=0^5$, through
+the invariants of \cref{ss:wall-equivalence}. The exact computation of \cref{app:data} gives the characteristic polynomial
+\[
+  (x-1)^2(x+1)\Bigl(x^2+\tfrac{175}{169}x+1\Bigr)
+\]
+of the normalised Frobenius on the fibre at $t\equiv12\equiv-1$. The quadratic factor is the transcendental block $W$:
+its trace $t_W=-\frac{175}{169}$ has $13$-adic valuation $-2$, so $W$ is ordinary, of Newton slopes $0$ and $4$. The Tate part
+$A$ has rank three, and Frobenius splits it into the plane $V^+$ on which it acts as the identity and the line $L$ on which it
+acts by $-1$. This is the shape of \cref{ss:wall-equivalence}, but the splitting is by the eigenvalues of Frobenius on
+$\ell$-adic spaces, not by a correspondence defined over $\Q$: the Betti lift fixes the invariants of $A$, and not those of
+$L$ and $V^+$ separately.
+
+The numbers are as follows. One has $4-t_W^2=\frac{3^3\cdot19\cdot163}{13^4}$, so $-\Delta\equiv3\cdot19\cdot163=9291$, and the
+rational model of $W$ is $N^0=\form{1,9291}$, positive, with $s_N=1$. The invariant symmetric form of the
+hypergeometric group of the datum, for the companion matrices of $x^5+x^4+x^3+x^2+x+1$ and $(x-1)^5$ and scaled to be
+integral, is the symmetric Toeplitz matrix $S=(s_{|i-j|})$ with $(s_0,\dots,s_4)=(265,151,-119,-329,-119)$, of signature $(3,2)$
+and discriminant $\equiv1$; the cup product is $cS$ with $c>0$ (\cref{prop:cup} applies verbatim). The kernel certificate
+uses the representative $V_{\mathrm B}\simeq\form{1590,130910,-247,-1,2}$, which is $6S$ up to isometry: it has
+discriminant $\equiv6$ and the same Hasse invariants as $S$ at every place, as a scaling of a form of rank five must.
+A change of $c$ multiplies $\kappa_\ell$ by $\hilb{c}{9291}{\ell}$, and the product of these over $\ell\ne13$ is
+$\hilb{c}{9291}{\infty}\hilb{c}{9291}{13}=1$ when $c>0$ is a unit at $13$; so nothing below depends on $c$. With the
+representative of the certificate, $d_A=d(V_{\mathrm B})/d(N^0)\equiv6\cdot9291\equiv2\cdot19\cdot163=6194>0$. The invariants $\kappa_\ell$ of \eqref{eq:kappa} are $1$ at
+every prime outside $\{2,3,5,19,53,163\}$, and
+\begin{center}
+\small
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+$v$ & $2$ & $3$ & $5$ & $19$ & $53$ & $163$ & $\infty$\\\midrule
+$\ve_v(V_{\mathrm B})$ & $-1$ & $1$ & $1$ & $1$ & $1$ & $1$ & $-1$\\
+$\hilb{d_A}{9291}{v}$ & $-1$ & $-1$ & $1$ & $-1$ & $1$ & $-1$ & $1$\\
+$\kappa_v$ & $1$ & $-1$ & $1$ & $-1$ & $1$ & $-1$ & $-1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+with $\ve_v(N^0)=1$ at every place listed, and $\kappa_{13}=1$, all the numbers involved being units at $13$. The product of
+the $\kappa_\ell$ over $\ell\ne13$ is $-1$, in accordance with \eqref{eq:kappa-formula}, and with $\ve_{13}(A)=-1$ the local
+identity \eqref{eq:local-identity} reads $(-1)(-1)\cdot1=1$. This is the identity that the kernel checks at this point
+(\code{AlienHodgeWalls.wall_D6_13_12}, \cref{ss:cert-walls}), here recomputed independently.
+
+By \cref{thm:wall-equivalence}, if $L$ carries an algebraic class of positive square, then an algebraic class of $V^+$ is
+positive if and only if $\prod_{\ell\ne13}\eta_\ell=1$, where $\eta_\ell$ compares the hermitian line $W_\ell$ over
+$\Q_\ell(\sqrt{-9291})$ with that of $N^0$. The signs $\eta_\ell$ are $1$ at every odd prime $\ell\ne13$ that is unramified in $\Q(\sqrt{-9291})$ and at which $W_\ell$
+is unimodular, since two unimodular binary lattices of the same discriminant have the same Hasse invariant; so they
+can be nontrivial only at $2,3,19,163$ and at the primes at which the integral structure of the family fails. We cannot
+compute them: they depend on the $\ell$-adic Galois representation $W_\ell$, not only on its characteristic polynomial.
+There is no Levelt involution here, since $\alpha+\frac12\not\equiv\beta$, and we know no other correspondence that would
+separate $L$ from $V^+$ with global invariants. This is the obstruction that \cref{ss:open-dwork} records.

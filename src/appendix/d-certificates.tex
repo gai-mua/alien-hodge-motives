@@ -1,0 +1,65 @@
+% Appendix D. Certificates: matrices, Gram matrices, wall certificates.
+\section{Certificates}\label{app:certificates}
+
+\subsection{The three motives}\label{ss:cert-matrices}
+For each of the three data, $A$ and $B$ are the companion matrices of $\prod_j(x-e^{2\pi i\alpha_j})$ and
+$\prod_j(x-e^{2\pi i\beta_j})$, with the coefficients of the polynomial in the last column, and $S$ is the invariant
+symmetric form, scaled to be integral. The relations $A^{\mathsf T}SA=S$, $B^{\mathsf T}SB=S$, $B\sigH A=-\sigH$,
+$A\sigH B=-\sigH$, $\sigH^{\mathsf T}S\sigH=S$ and the Gram matrices of \cref{tab:gram} are verified by the Lean kernel; the matrices are listed in \cref{tab:matrices}.
+The characteristic polynomials of $A$ are $(x+1)^5$, $(x+1)(x^2+x+1)^2$ and $(x+1)^3(x^2+x+1)$, and those of $B$ are
+$(x-1)^5$, $(x-1)(x^2-x+1)^2$ and $(x-1)^3(x^2-x+1)$.
+\begin{table}[ht]
+\centering
+\small\setlength{\arraycolsep}{3.2pt}
+\begin{tabular}{@{}c@{\qquad}c@{\qquad}c@{\qquad}c@{}}
+\toprule $\Mot$ & $A$ & $B$ & $S$\\\midrule
+$\Hone$ & $\begin{pmatrix}0&0&0&0&-1\\1&0&0&0&-5\\0&1&0&0&-10\\0&0&1&0&-10\\0&0&0&1&-5\end{pmatrix}$ & $\begin{pmatrix}0&0&0&0&1\\1&0&0&0&-5\\0&1&0&0&10\\0&0&1&0&-10\\0&0&0&1&5\end{pmatrix}$ & $\begin{pmatrix}3&0&-5&0&35\\0&3&0&-5&0\\-5&0&3&0&-5\\0&-5&0&3&0\\35&0&-5&0&3\end{pmatrix}$\\[11pt]
+$\Sthreethree$ & $\begin{pmatrix}0&0&0&0&-1\\1&0&0&0&-3\\0&1&0&0&-5\\0&0&1&0&-5\\0&0&0&1&-3\end{pmatrix}$ & $\begin{pmatrix}0&0&0&0&1\\1&0&0&0&-3\\0&1&0&0&5\\0&0&1&0&-5\\0&0&0&1&3\end{pmatrix}$ & $\begin{pmatrix}4&0&-5&0&13\\0&4&0&-5&0\\-5&0&4&0&-5\\0&-5&0&4&0\\13&0&-5&0&4\end{pmatrix}$\\[11pt]
+$\Sthree$ & $\begin{pmatrix}0&0&0&0&-1\\1&0&0&0&-4\\0&1&0&0&-7\\0&0&1&0&-7\\0&0&0&1&-4\end{pmatrix}$ & $\begin{pmatrix}0&0&0&0&1\\1&0&0&0&-4\\0&1&0&0&7\\0&0&1&0&-7\\0&0&0&1&4\end{pmatrix}$ & $\begin{pmatrix}5&0&-7&0&29\\0&5&0&-7&0\\-7&0&5&0&-7\\0&-7&0&5&0\\29&0&-7&0&5\end{pmatrix}$\\
+\bottomrule
+\end{tabular}
+\caption{The companion matrices $A$ and $B$ and the invariant form $S$ of the three data \eqref{eq:worlds}.}\label{tab:matrices}
+\end{table}
+\lean[ss:cert-matrices]{AlienHodgeNode1.form_A,AlienHodgeNode1.form_B,AlienHodgeWorlds.S33.form_A,AlienHodgeWorlds.S3.form_A,AlienHodgeNode1.sigma_sq}
+
+\subsection{Local certificates}\label{ss:cert-local}
+The following identities of Hilbert symbols are verified by the kernel; they are instances of the hypotheses of
+\cref{prop:cm} at the first inert primes, for a class of the shape given by \cref{prop:ogus}, and they show that the
+hypotheses of the formal statements are not vacuous.
+\begin{itemize}[leftmargin=2.2em]
+\item $\Hone$, $q=7$, $C_{\mathrm B}\simeq\form{-1,-1}$, $r=7$: $\hilb{7}{-1}{7}=-1$ and $\hilb{7}{-1}{2}=\hilb{-1}{-1}{2}$.
+\item $\Sthreethree$, $q=7$, $C_{\mathrm B}\simeq\form{-2,-18}$, $r=7$: $\hilb{7}{-36}{7}=-1$, and $\hilb{7}{-36}{\ell}=\hilb{-2}{-18}{\ell}$ for
+  $\ell=2,3$.
+\item $\Sthree$, $q=5$ and $q=11$, $C_{\mathrm B}\simeq\form{-4,-48}$, $r=q$: $\hilb{q}{-192}{q}=-1$, and
+  $\hilb{q}{-192}{\ell}=\hilb{-4}{-48}{\ell}$ for $\ell=2,3$.
+\end{itemize}
+\lean[ss:cert-local]{AlienHodgeNode1.cm_nonvacuous,AlienHodgeWorlds.s33_q7,AlienHodgeWorlds.s3_q5,AlienHodgeWorlds.s3_q11}
+
+An earlier form of the argument for $\Hone$ treated the Tate part $L\oplus C$ at an inert prime as one ternary block with
+the global form $\form{u,-1,-1}$, $u=c\,d_S(4-t^2)$ up to squares with $c=1$, and computed the finite Hasse product $\beta$ from the
+crystalline invariant $-1$. The kernel verifies the corresponding identity at the $24$ inert primes $7\le q\le307$ at which
+the data were tabulated; for instance at $q=7$ one has $u\equiv17$ and $\ve_\infty(\form{17,-1,-1})\ve_7(\form{17,-1,-1})\cdot(-1)=1$.
+\lean[ss:cert-local]{AlienHodgeIII.fixed_point_beta,AlienHodgeIII.fixed_point_hr,AlienHodgeIII.wall_q7,AlienHodgeIII.wall_q307}
+
+\subsection{The 77 wall points}\label{ss:cert-walls}
+\Cref{tab:walls} lists the number of wall points of rank three, among the points tabulated, in each of the six families
+of \cref{rem:77}, at which the local identity \eqref{eq:local-identity} was verified by the kernel with $\ve_p=-1$.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}lr@{}}
+\toprule
+family $\alpha$ (with $\beta=0^5$) & wall points\\\midrule
+$(1/6,2/6,3/6,4/6,5/6)$, the Dwork family & $10$\\
+$(1/2,1/2,1/2,1/2,1/2)$ & $56$\\
+$(1/4,1/2,1/2,1/2,3/4)$ & $5$\\
+$(1/8,3/8,1/2,5/8,7/8)$ & $1$\\
+$(1/10,3/10,1/2,7/10,9/10)$ & $0$\\
+$(1/4,1/3,1/2,2/3,3/4)$ & $5$\\\midrule
+total & $77$\\
+\bottomrule
+\end{tabular}
+\caption{The wall points of rank three of \cref{rem:77}, by family.}\label{tab:walls}
+\end{table}
+\lean[ss:cert-walls]{AlienHodgeWalls.wall_D6_13_12,AlienHodgeWalls.wall_D6_19_8}

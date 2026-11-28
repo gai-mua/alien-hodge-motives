@@ -1,0 +1,182 @@
+% Section 7. Wall theorems that do not use the Tate conjecture.
+\section{Wall theorems without the Tate conjecture}\label{sec:walls}
+
+The theorems of this section are statements about one algebraic class at a time. None of them assumes that a Tate block
+is spanned by algebraic classes. Throughout, $\MotAH$ is an Alien Hodge Motive of weight $2m$ over $\Fq$, $q=p^a$, and all
+Tate blocks $B$ that occur have supersingular crystalline realisation, so that their finite invariants
+(\cref{ss:block-invariants}) are defined at every finite place. To fix signs we take $m$ even, as for the middle
+cohomology of a fourfold, so that $\Hdg$ asks for positivity; for $m$ odd, replace the form by its negative.
+
+\subsection{Binary Tate blocks}\label{ss:binary}
+
+\begin{theorem}[The Tate-free criterion]\label{thm:binary}
+Let $B$ be a binary Tate block of $\MotAH$ whose discriminants at all finite places are the images of one rational number
+$d>0$, and let $z\in Z\cap B$ be an algebraic class with $r=\langle z,z\rangle\ne0$. Then $B_v\simeq\form{r,rd}$ at every
+finite place $v$, and
+\[
+  r>0\iff\beta(B)=1.
+\]
+\end{theorem}
+
+\begin{proof}
+At a finite place $v$, the vector $z$ spans a line of $B_v$ with square $r$; its orthogonal complement is a line of
+discriminant $d/r\equiv rd$, so $B_v\simeq\form{r,rd}$ and $\ve_v(B)=\hilb{r}{rd}{v}$. The numbers $r$ and $rd$ are
+rational, so by reciprocity $\beta(B)=\prod_{v<\infty}\hilb{r}{rd}{v}=\hilb{r}{rd}{\infty}$, which is $-1$ exactly when
+$r<0$ and $rd<0$, that is, since $d>0$, exactly when $r<0$.
+\end{proof}
+\lean{AlienHodge.binary_sign_criterion,AlienHodge.ahm_T1}
+
+\begin{corollary}[The dichotomy]\label{cor:dichotomy}
+In the situation of \cref{thm:binary}, if $\beta(B)=1$ then every algebraic class of $B$ with nonzero square is
+positive; if $\beta(B)=-1$, then every algebraic class of $B$ with nonzero square is negative. In the second case, the
+Tate conjecture for $B$ (that $B$ is spanned by algebraic classes) and $\Hdg$ on $B$ cannot both hold.
+\end{corollary}
+
+\begin{proof}
+The first two statements are \cref{thm:binary}, applied to each class separately. If $B$ is spanned by algebraic
+classes, then, $B$ being nondegenerate, some algebraic class $z$ of $B$ has $\langle z,z\rangle\ne0$; when $\beta(B)=-1$
+it is negative, and $\Hdg$ fails on $B$.
+\end{proof}
+\lean{AlienHodge.ahm_dichotomy}
+
+The point of the dichotomy is that $\beta(B)$ is a product of local invariants. When these are known, the sign of every
+algebraic class of a binary Tate block is known, whether or not the Tate conjecture holds for it.
+
+\begin{lemma}[The line correction]\label{lem:line-correction}
+Let $A=L\oplus V$ be an orthogonal sum of Tate blocks, $L$ a line containing an algebraic class of square $r_L>0$, and
+suppose the discriminant of $A$ is the image of $d_A\in\Q_{>0}$ at every finite place. Then $\beta(A)=\beta(V)$.
+\end{lemma}
+
+\begin{proof}
+By \cref{lem:orth-hasse}, $\ve_v(A)=\ve_v(V)\,\hilb{r_L}{d(V)}{v}$, and $d(V)\equiv d_A/r_L\equiv d_Ar_L$. The product of
+$\hilb{r_L}{d_Ar_L}{v}$ over the finite places is $\hilb{r_L}{d_Ar_L}{\infty}=1$, since $r_L>0$.
+\end{proof}
+\lean{AlienHodge.beta_line}
+
+\subsection{The wall equivalence}\label{ss:wall-equivalence}
+Let $\MotAH$ now have a Betti lift $V_{\mathrm B}$, and consider a wall of rank three: the Tate part is $A=L\oplus V^+$
+with $L$ a line and $V^+$ binary, and its orthogonal complement in $M_\ell$ is a binary non-Tate block $W$ with
+$\phi|_W$ of characteristic polynomial $x^2-tx+1$. Put $\Delta=t^2-4<0$ and fix a rational binary form $N^0$ of
+discriminant $-\Delta$, for instance the norm form $\form{1,-\Delta}$ of $E_W=\Q(\sqrt\Delta)$; we call it a
+\emph{rational model} of $W$ and write $s_N=\ve_\infty(N^0)$. By \cref{lem:disc-binary}, $d(W_\ell)\equiv-\Delta\equiv
+d(N^0)$ for every $\ell\ne p$, so $W_\ell$ and $N^0\otimes\Ql$ differ only in their Hasse invariants, and we write
+\[
+  \ve_\ell(W_\ell)=\ve_\ell(N^0)\,\eta_\ell,\qquad \eta_\ell\in\{\pm1\}.
+\]
+The sign $\eta_\ell$ is the class of the hermitian line $W_\ell$ over $E_W\otimes\Ql$ relative to the hermitian line of
+$N^0$; it is $1$ for all but finitely many $\ell$. With $d_A=d(V_{\mathrm B})/d(N^0)$, \cref{lem:orth-hasse} gives
+\begin{equation}\label{eq:kappa}
+  \ve_\ell(A)=\kappa_\ell\,\eta_\ell,\qquad \kappa_\ell=\ve_\ell(V_{\mathrm B})\,\ve_\ell(N^0)\,\hilb{d_A}{d(N^0)}{\ell}
+  \quad(\ell\ne p).
+\end{equation}
+The numbers $\kappa_\ell$ are Hasse invariants of rational forms and are computable; the $\eta_\ell$ are not.
+
+\begin{definition}[The Alien Hodge condition at a wall]\label{def:ahc-wall}
+The transcendental block $W$ satisfies the \emph{Alien Hodge condition} at the wall if
+\[
+  \prod_{\ell\ne p}\eta_\ell=s_N.
+\]
+\end{definition}
+
+The condition is what reciprocity requires if the local hermitian lines $W_\ell$ are the localisations of one global
+hermitian line $U_W$ whose real place carries the Newton--Hodge sign of $W$. Indeed, $W$ is ordinary (it is not Tate,
+and lies in a part of Hodge type $(2m,0)+(m,m)+(0,2m)$ in the cases of interest), so its Newton--Hodge type is
+$(2m,0)+(0,2m)$, of sign $+$, and $U_W$ would be positive definite. At $p$ the eigenvalues of Frobenius on $W$ are a unit
+and a non-unit, so $p$ splits in $E_W$ and the local hermitian classes at $p$ are trivial. The product formula for $U_W$
+and for $N^0$ then gives $\prod_{\ell\ne p}\eta_\ell=\ve_\infty(U_W)\ve_\infty(N^0)=s_N$.
+
+\begin{theorem}[The wall equivalence]\label{thm:wall-equivalence}
+In the situation above, let $z\in Z\cap V^+$ be an algebraic class with $r=\langle z,z\rangle\ne0$, suppose that $L$
+contains an algebraic class of positive square and that $d_A>0$, and suppose the local identity
+\begin{equation}\label{eq:local-identity}
+  \Bigl(\prod_{\ell\ne p}\kappa_\ell\Bigr)\ve_p(A)\,s_N=1.
+\end{equation}
+Then $r>0$ if and only if $W$ satisfies the Alien Hodge condition.
+\end{theorem}
+
+\begin{proof}
+By \cref{thm:binary} and \cref{lem:line-correction}, $r>0$ if and only if $\beta(V^+)=\beta(A)=1$. By
+\eqref{eq:kappa}, $\beta(A)=\ve_p(A)\prod_{\ell\ne p}\kappa_\ell\eta_\ell$, and by \eqref{eq:local-identity} this is
+$s_N\prod_{\ell\ne p}\eta_\ell$. As $s_N=\pm1$, it equals $1$ if and only if $\prod_{\ell\ne p}\eta_\ell=s_N$.
+\end{proof}
+\lean{AlienHodge.wall_equiv,AlienHodge.wall_hr_iff_ahc}
+
+The last two sentences of the proof do not use the algebraic class $z$; we record them separately.
+
+\begin{corollary}\label{cor:beta-ahc}
+At a wall of rank three as above, under the local identity \eqref{eq:local-identity}, $\beta(A)=1$ if and only if $W$
+satisfies the Alien Hodge condition.
+\end{corollary}
+
+\begin{proof}
+By \eqref{eq:kappa} and \eqref{eq:local-identity}, $\beta(A)=\ve_p(A)\prod_{\ell\ne p}\kappa_\ell\eta_\ell
+=s_N\prod_{\ell\ne p}\eta_\ell$, which is $1$ exactly when $\prod_{\ell\ne p}\eta_\ell=s_N$.
+\end{proof}
+\lean{AlienHodge.wall_equiv}
+
+The finite product in \eqref{eq:local-identity} can be removed. Choose diagonal forms representing $V_{\mathrm B}$ and
+$N^0$; then $\kappa_\ell$ is the value at $\ell$ of a product of Hasse invariants and Hilbert symbols of rational
+numbers, and the product formula gives
+\begin{equation}\label{eq:kappa-formula}
+  \prod_{\ell}\kappa_\ell=\kappa_\infty,\qquad
+  \kappa_\infty=\ve_\infty(V_{\mathrm B})\,\ve_\infty(N^0)\,\hilb{d_A}{d(N^0)}{\infty},
+\end{equation}
+the product over all primes. Since $\kappa_\ell=\pm1$, $\prod_{\ell\ne p}\kappa_\ell=\kappa_\infty\kappa_p$.
+\lean[eq:kappa-formula]{AlienHodgeII.kappa_formula,AlienHodgeII.kappa_erase}
+
+\begin{theorem}[The general wall theorem]\label{thm:general-wall}
+In the situation of \cref{thm:wall-equivalence}, replace \eqref{eq:local-identity} by the \emph{alien parity}
+\begin{equation}\label{eq:alien-parity}
+  \ve_p(A)\,\kappa_\infty\,\kappa_p\,s_N=1.
+\end{equation}
+Then $r>0$ if and only if $W$ satisfies the Alien Hodge condition. The alien parity involves only the crystalline
+invariant $\ve_p(A)$, the signatures of $V_{\mathrm B}$ and $N^0$, and Hilbert symbols at $p$ of rational numbers.
+\end{theorem}
+
+\begin{proof}
+By \eqref{eq:kappa-formula}, \eqref{eq:alien-parity} is \eqref{eq:local-identity}.
+\end{proof}
+\lean{AlienHodgeII.hr_iff_ahc_local}
+
+The alien parity is a local statement of the kind that Ancona and Marmora compute for varieties with a CM lifting
+\cite{AnconaMarmora2025}: a relation between the archimedean signature, the discriminant and the $p$-adic Hilbert
+symbol. For the Tate module of a supersingular K3 crystal the Hasse invariant is $-1$ (\cref{prop:ogus}). If
+$\ve_p(A)=-1$, if $V_{\mathrm B}$ has signature $(3,2)$ and $N^0$ is positive, so that $\kappa_\infty=-1$ and $s_N=1$, and if
+the rational numbers entering $\kappa_p$ are $p$-adic units, so that $\kappa_p=1$, then \eqref{eq:alien-parity} holds
+automatically.
+
+\begin{remark}[The hypergeometric wall points]\label{rem:77}
+Consider the six hypergeometric families $\hyp(\alpha;0^5\mid t)$ of weight four with Hodge numbers $(1,1,1,1,1)$,
+$\alpha$ one of $(\frac16,\frac26,\frac36,\frac46,\frac56)$ (the Dwork family of sextic fourfolds),
+$(\frac12)^5$, $(\frac14,\frac12,\frac12,\frac12,\frac34)$, $(\frac18,\frac38,\frac12,\frac58,\frac78)$,
+$(\frac1{10},\frac3{10},\frac12,\frac7{10},\frac9{10})$ and $(\frac14,\frac13,\frac12,\frac23,\frac34)$. Among the pairs $(q,t)$
+with $q<80$ prime and $t\in\F_q$, we found $77$ wall points of rank three, at which the Tate part has
+rank three and the transcendental block is ordinary (the family with $\alpha=(\frac1{10},\dots,\frac9{10})$ contributes
+none). At each of them, with the value $\ve_p(A)=-1$, the local identity \eqref{eq:local-identity} is a statement about
+finitely many explicit Hilbert symbols, and it has been verified by the Lean kernel (\cref{app:certificates}); by the
+preceding paragraph it holds for a structural reason. Consequently, at each of the $77$ points at which
+$\ve_p(A)=-1$, $\Hdg$ on the Tate part is equivalent to the Alien Hodge condition for the transcendental block. This is
+an equivalence, not evidence for either side; none of the $77$ walls is resolved by it.
+\end{remark}
+\lean{AlienHodgeWalls.wall_D6_13_12}
+
+\subsection{The Alien Hodge condition is implied by Tate and \texorpdfstring{$\Hdg$}{Hdg}}\label{ss:unfalsifiable}
+
+\begin{theorem}\label{thm:tate-hdg-ahc}
+In the situation of \cref{thm:wall-equivalence}, assume the local identity \eqref{eq:local-identity}. Suppose that the
+Tate part $A$ is spanned by algebraic classes over $\Ql$ for every $\ell\ne p$ and over $\Q_p$ (the Tate conjecture for
+$A$), and that the intersection form on $Z\cap A$ is positive definite ($\Hdg$ on $A$). Then $W$ satisfies the Alien
+Hodge condition.
+\end{theorem}
+
+\begin{proof}
+Diagonalise the rational form on $Z\cap A$ as $\form{a_1,a_2,a_3}$ with $a_i>0$. Under the Tate conjecture,
+$A_v\simeq\form{a_1,a_2,a_3}\otimes\Q_v$ at every finite place, so $\beta(A)=\prod_{v<\infty}\ve_v(\form{a_1,a_2,a_3})
+=\ve_\infty(\form{a_1,a_2,a_3})=1$ by reciprocity. By \eqref{eq:kappa} and \eqref{eq:local-identity},
+$1=\beta(A)=s_N\prod_{\ell\ne p}\eta_\ell$.
+\end{proof}
+\lean{AlienHodge.ahc_of_tate_hr,RSLTheory.bit_by_hasse}
+
+Thus, at a wall where the local identity holds, the Alien Hodge condition can fail only if the Tate conjecture or the
+Hodge-type conjecture fails on the Tate part. The converse direction, that the condition implies $\Hdg$ on the wall, is
+\cref{thm:wall-equivalence}, and it needs only one algebraic class.

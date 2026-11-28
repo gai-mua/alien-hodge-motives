@@ -1,0 +1,188 @@
+% Section 8 (new). A model case in weight two: the square of the elliptic curve y^2 = x^3 - x, followed through the
+% notions of Part II at a split and at an inert prime, where everything can be computed by hand.
+\section{A model case: the square of a CM elliptic curve}\label{sec:cm-square}
+
+Before the walls of \cref{sec:walls} we follow the notions of this part through one surface on which every quantity can be
+computed by hand and every statement can be checked against a classical theorem. The surface is the square of the
+elliptic curve with complex multiplication by $\Z[i]$; the sign reversal of \cref{ss:cm-elliptic} becomes an explicit
+computation with graphs of endomorphisms, and the sign law (\cref{thm:sign-law}, proved in \cref{sec:principles}) can be
+seen at work on an algebraic class whose square is known. Since $m=1$, the form of the Hodge-type conjecture is
+$Q=-\langle\,,\rangle$ (\cref{ss:nh-sign}), and the statements of \cref{sec:walls,sec:principles}, which are written for $m$ even,
+are applied to $Q$.
+
+\subsection{The curve and its reductions}\label{ss:ee-curve}
+Let $E$ be the elliptic curve $y^2=x^3-x$ over $\Q$. It has good reduction at every odd prime, and complex multiplication
+by $\Z[i]$, the automorphism $[i]$ being $(x,y)\mapsto(-x,iy)$; it is defined over $\Q(i)$. For an odd prime $p$ write
+$a_p=p+1-\#E(\F_p)$ and $\pi$ for the $p$-power Frobenius endomorphism of the reduction, so that
+$\pi^2-a_p\pi+p=0$ in $\End(E_{\F_p})$.
+
+\begin{lemma}\label{lem:ee-ap}
+If $p\equiv3\pmod4$, then $a_p=0$, $\pi^2=-p$, and $\pi\,[i]=-[i]\,\pi$; the reduction is supersingular. If
+$p\equiv1\pmod4$, the reduction is ordinary and $\pi$ commutes with $[i]$.
+\end{lemma}
+
+\begin{proof}
+Let $p\equiv3\pmod 4$ and $g(x)=x^3-x$. As $g(-x)=-g(x)$ and $-1$ is not a square modulo $p$, for each $x\in\F_p$ with
+$g(x)\ne0$ exactly one of $g(x)$ and $g(-x)$ is a nonzero square, so the pair $\{x,-x\}$ carries exactly two affine points;
+the three roots $0,\pm1$ of $g$ carry one point each. Hence $E$ has $p$ affine points over $\F_p$, $\#E(\F_p)=p+1$ and
+$a_p=0$, so $\pi^2=-p$; a curve whose trace of Frobenius is divisible by $p$ is supersingular. The automorphism $[i]$
+involves $i$, and $\pi\circ[i]=[i]^{(p)}\circ\pi$, where $[i]^{(p)}$ is $(x,y)\mapsto(-x,i^py)$ and $i^p=-i$; so
+$\pi[i]=-[i]\pi$. If $p\equiv1\pmod4$, then $i\in\F_p$, $[i]$ is defined over $\F_p$ and commutes with $\pi$, and $p$
+splits in $\Q(i)$; by the theorem of Deuring \cite{Shimura1998}, the reduction is ordinary and
+$\pi$ is an element of $\Z[i]$ of norm $p$.
+\end{proof}
+
+For example $\#E(\F_5)=8$, so $a_5=-2$ and $\pi=-1\pm2i$; and $\#E(\F_3)=4$, so $a_3=0$.
+
+\subsection{Graphs of endomorphisms}\label{ss:ee-graphs}
+On the surface $X=E\times E$ over any algebraically closed field of characteristic different from $2$, let
+$\theta_1=[E\times\{0\}]$ and $\theta_2=[\{0\}\times E]$, and for an endomorphism $f$ of $E$ let $\Gamma_f$ be its graph and
+\[
+  D_f=\Gamma_f-\theta_1-(\deg f)\,\theta_2 .
+\]
+For an endomorphism $f$ write $\hat f$ for its dual, so that $f\hat f=\deg f$, and $\Tr(f)=f+\hat f\in\Z$.
+
+\begin{lemma}\label{lem:ee-graphs}
+The classes $D_f$ are orthogonal to $\theta_1$ and $\theta_2$, and for endomorphisms $f,g$,
+\[
+  \langle D_f,D_g\rangle=-\Tr(f\hat g),\qquad \langle D_f,D_f\rangle=-2\deg f .
+\]
+\end{lemma}
+
+\begin{proof}
+One has $\theta_1^2=\theta_2^2=0$ and $\theta_1\cdot\theta_2=1$. The graph $\Gamma_f$ meets $\{0\}\times E$ in one point,
+transversally, so $\Gamma_f\cdot\theta_2=1$; its intersection with $E\times\{0\}$ is the pull-back of the origin by $f$, of
+degree $\deg f$, so $\Gamma_f\cdot\theta_1=\deg f$. Hence $D_f\cdot\theta_1=\deg f-\deg f=0$ and $D_f\cdot\theta_2=1-1=0$. The
+intersection $\Gamma_f\cdot\Gamma_g$ is the degree of the pull-back of the origin by $f-g$, that is $\deg(f-g)$, for $f\ne g$;
+and $\Gamma_f^2=0$ by adjunction, since $\Gamma_f\simeq E$ has genus one and the canonical class of $X$ is trivial, which is
+$\deg(f-f)$ as well. Expanding,
+\[
+\begin{aligned}
+  \langle D_f,D_g\rangle&=\deg(f-g)-(\deg f+\deg g)-(\deg f+\deg g)+(\deg f+\deg g)\\
+  &=\deg(f-g)-\deg f-\deg g .
+\end{aligned}
+\]
+Finally $\deg(f-g)=(f-g)(\hat f-\hat g)=\deg f+\deg g-(f\hat g+g\hat f)$, and $f\hat g+g\hat f=\Tr(f\hat g)$, since the dual of
+$f\hat g$ is $g\hat f$.
+\end{proof}
+
+\subsection{The Betti lift}\label{ss:ee-betti}
+Over $\C$, the four classes $\theta_1,\theta_2,D_1,D_{[i]}$ are algebraic and of type $(1,1)$. By \cref{lem:ee-graphs},
+with $\deg1=\deg[i]=1$ and $\Tr(1\cdot\widehat{[i]})=\Tr(-[i])=0$, their Gram matrix is that of
+\[
+  N=\begin{pmatrix}0&1\\1&0\end{pmatrix}\oplus\form{-2,-2},
+\]
+nondegenerate of signature $(1,3)$. Let $T\subset H^2(X(\C),\Q)$ be the orthogonal complement of $N$.
+
+\begin{proposition}\label{prop:ee-betti}
+$T$ is a plane of Hodge type $(2,0)+(0,2)$, stable under $[i]^*$, and as a rational quadratic space $T\simeq\form{1,1}$.
+The primitive part of $N$ for the ample class $\theta_1+\theta_2$ is negative definite.
+\end{proposition}
+
+\begin{proof}
+By the K\"unneth formula, $H^2(X)=H^2(E)\otimes H^0(E)\oplus H^1(E)\otimes H^1(E)\oplus H^0(E)\otimes H^2(E)$. The outer
+summands are spanned by $\theta_2$ and $\theta_1$ and form a hyperbolic plane. If $\alpha,\beta$ is a symplectic basis of
+$H^1(E,\Q)$, the cup product on $H^1\otimes H^1$ is $\langle a\otimes b,c\otimes d\rangle=-(a\cdot c)(b\cdot d)$, which pairs
+$\alpha\otimes\alpha$ with $\beta\otimes\beta$ and $\alpha\otimes\beta$ with $\beta\otimes\alpha$ and vanishes otherwise; so
+$H^2(X,\Q)$ is an orthogonal sum of three hyperbolic planes. Its discriminant is $-1$ and its Hasse invariant at every place
+is that of $\form{1,-1,1,-1,1,-1}$, namely $\hilb{-1}{-1}{v}^3=\hilb{-1}{-1}{v}$.
+
+The space $N\otimes\C$ lies in $H^{1,1}$, which has dimension four, and is nondegenerate of dimension four; so
+$N\otimes\C=H^{1,1}$ and $T\otimes\C=H^{2,0}\oplus H^{0,2}$. Hence $N=H^{1,1}\cap H^2(X,\Q)$, which every automorphism
+of $X$ preserves; so $1\times[i]$ preserves $N$ and $T$. The discriminant of $T$ is
+$d(H^2)/d(N)=(-1)/(-4)\equiv1$. By \cref{lem:orth-hasse}, with $d(T)\equiv1$,
+$\ve_v(T)=\ve_v(H^2)\,\ve_v(N)$, and $N\simeq\form{1,-1,-2,-2}$ has $\ve_v(N)=\hilb{-1}{-2}{v}^2\hilb{-2}{-2}{v}=\hilb{-2}{-1}{v}$;
+hence $\ve_v(T)=\hilb{-1}{-1}{v}\hilb{-2}{-1}{v}=\hilb{2}{-1}{v}=1$ at every place, since $2=1^2+1^2$ is a norm from
+$\Q(i)$. The Hodge--Riemann relations \eqref{eq:hr-sign} give the sign $(-1)^2=+1$ to the type $(2,0)$, so $T$ is positive
+definite. A positive definite binary form of discriminant $1$ and Hasse invariant $1$ everywhere is $\form{1,1}$ by the
+Hasse--Minkowski theorem. Finally, the primitive part of $N$ is spanned by $\theta_1-\theta_2$, $D_1$ and $D_{[i]}$, with
+squares $-2,-2,-2$ and orthogonal; it is negative definite, as the Hodge index theorem requires.
+\end{proof}
+
+Thus $V_{\mathrm B}=H^2(X(\C),\Q)$ is a Betti lift, in the sense of \cref{def:lift}, of the motive of the reduction
+of $X$ at every odd prime, and the decomposition $V_{\mathrm B}=N\oplus T$ is defined by algebraic classes over $\Q(i)$.
+The plane $T$ is the CM plane of \cref{ss:cm-elliptic}: it has multiplication by $\Q(i)$ through $1\times[i]$, and the form
+$Q=-\langle\,,\rangle$ is negative definite on it, $T\simeq\form{-1,-1}$ for~$Q$.
+
+\subsection{A split prime}\label{ss:ee-split}
+Let $p\equiv1\pmod4$, and work over $\F_p$. By \cref{lem:ee-ap}, $\pi\in\Z[i]$ has norm $p$, and the classes $\theta_1$,
+$\theta_2$, $D_1$, $D_{[i]}$ are defined over $\F_p$. The Frobenius of $X$ acts on $H^1(E)\otimes H^1(E)$ with the
+eigenvalues $\pi\otimes\pi$, $\pi\otimes\bar\pi$, $\bar\pi\otimes\pi$, $\bar\pi\otimes\bar\pi$; after normalisation by $p$, these are
+$\pi/\bar\pi$, $1$, $1$, $\bar\pi/\pi$. The two eigenvalues $1$ belong to the span of $D_1$ and $D_{[i]}$, which is fixed by
+Frobenius; so the reduction of $T$ is the block with the eigenvalues $\zeta=\pi/\bar\pi$ and $\bar\zeta$. As $\pi$ and $\bar\pi$
+are non-associate primes of $\Z[i]$, $\zeta$ is not an algebraic integer, and in particular not a root of unity: $T$ is a
+binary block that is not potentially Tate. Its Newton slopes are the $p$-adic valuations of $\pi^2$ and $\bar\pi^2$ at a prime
+above $p$, which are $0$ and $2$; its Newton--Hodge type is $(2,0)+(0,2)$, the Hodge type of $T$, and its Newton--Hodge sign
+for $Q$ is $-1$, the sign of $T$ for $Q$.
+
+For $p=5$, with $\pi=-1+2i$, one finds $\pi^2=-3-4i$, $\zeta+\bar\zeta=(\pi^2+\bar\pi^2)/5=-\frac65$, and
+$4-(\zeta+\bar\zeta)^2=\frac{64}{25}$, a square; by \cref{lem:disc-binary} the discriminant of the block is a square, in
+accordance with $d(T)\equiv1$. The Tate part is $N$, spanned by algebraic classes, positive definite on its primitive part
+for $Q$ by the Hodge index theorem. In the notation of \cref{conj:ahc1} below, part (a) holds for the transcendental block
+with $U_T=T$, since its Newton--Hodge sign is the Betti sign; this is the situation in which a lift with complex
+multiplication supplies the global form (\cref{rem:ahc1-evidence}).
+
+\subsection{An inert prime}\label{ss:ee-inert}
+Let $p\equiv3\pmod4$, and work over $\F_{p^2}$, over which $[i]$ is defined. By \cref{lem:ee-ap} the Frobenius of
+$\F_{p^2}$ is $\pi^2=-p$, which acts on $H^1(E)$ as the scalar $-p$; the normalised Frobenius of $X$ acts on $H^2$ as the
+identity, so the whole of $H^2$ is a Tate block, and the reduction of $T$ is a binary Tate block.
+
+\begin{proposition}\label{prop:ee-inert}
+Let $p\equiv3\pmod4$. On $X_{\F_{p^2}}$ the classes $D_\pi$ and $D_{\pi[i]}$ are orthogonal to $N$, and
+\[
+  \langle D_\pi,D_\pi\rangle=\langle D_{\pi[i]},D_{\pi[i]}\rangle=-2p,\qquad\langle D_\pi,D_{\pi[i]}\rangle=0 .
+\]
+They span the reduction $T_\ell$ of $T$ for every $\ell\ne p$. For $Q=-\langle\,,\rangle$, the algebraic classes of $T_\ell$ form the
+positive definite plane $\form{2p,2p}$, while the Betti form of $T$ is the negative definite plane $\form{-1,-1}$.
+\end{proposition}
+
+\begin{proof}
+By \cref{lem:ee-ap}, $\pi\hat\pi=p$ and $\hat\pi=-\pi$, since $\pi^2=-p$; and $\widehat{[i]}=[i]^{-1}=-[i]$. The endomorphism
+$\pi[i]$ satisfies $(\pi[i])^2=\pi[i]\pi[i]=-\pi^2[i]^2=\pi^2=-p$, so $\Tr(\pi[i])=0$ and $\deg(\pi[i])=p$. By
+\cref{lem:ee-graphs}: $\langle D_\pi,D_1\rangle=-\Tr(\pi)=-a_p=0$; $\langle D_\pi,D_{[i]}\rangle=-\Tr(\pi\cdot(-[i]))=\Tr(\pi[i])=0$;
+$\langle D_{\pi[i]},D_1\rangle=-\Tr(\pi[i])=0$; $\langle D_{\pi[i]},D_{[i]}\rangle=-\Tr(\pi[i](-[i]))=-\Tr(\pi)=0$. Next,
+$\widehat{\pi[i]}=\widehat{[i]}\,\hat\pi=(-[i])(-\pi)=[i]\pi=-\pi[i]$, so $\pi\,\widehat{\pi[i]}=-\pi^2[i]=p[i]$, whose trace is
+$0$; hence $\langle D_\pi,D_{\pi[i]}\rangle=0$. The squares are $-2\deg\pi=-2\deg(\pi[i])=-2p$.
+
+The classes $D_\pi$ and $D_{\pi[i]}$ are orthogonal to $\theta_1,\theta_2,D_1,D_{[i]}$, whose $\ell$-adic classes are the
+specialisations of those of $N$ (\cref{lem:lift}); so their $\ell$-adic classes lie in the orthogonal complement of $N_\ell$,
+which is the specialisation $T_\ell$ of $T$. Their Gram matrix is nondegenerate, so they span the plane $T_\ell$. The sign
+statements follow.
+\end{proof}
+
+The proposition is the sign reversal of \cref{ss:cm-elliptic} made explicit: the plane $T$, positive for
+$\langle\,,\rangle$ in the Betti realisation, becomes after reduction modulo an inert prime a plane spanned by algebraic classes
+on which $\langle\,,\rangle$ is negative, as the Hodge index theorem on $X_{\F_{p^2}}$ requires. We now read it through the local
+invariants.
+
+\emph{The two rational forms.} The plane $T_\ell$ carries two rational structures: the Betti form $\form{-1,-1}$ for $Q$,
+and the form $\form{2p,2p}$ of the algebraic classes. They are isometric over $\Ql$ for every $\ell\ne p$, as they must be.
+Both have discriminant $1$ modulo squares. Their Hasse invariants are $\hilb{-1}{-1}{v}$ and $\hilb{2p}{2p}{v}=\hilb{2p}{-1}{v}
+=\hilb{2}{-1}{v}\hilb{p}{-1}{v}=\hilb{p}{-1}{v}$. At $v=2$, $\hilb{p}{-1}{2}=(-1)^{(p-1)/2}=-1=\hilb{-1}{-1}{2}$, since
+$p\equiv3\pmod 4$; at an odd prime $\ell\ne p$ both symbols are $1$; at $v=p$ one has $\hilb{-1}{-1}{p}=1$ and
+$\hilb{p}{-1}{p}=\bigl(\frac{-1}{p}\bigr)=-1$; at $\infty$ the two forms have opposite signs. Thus the two forms differ exactly
+at $p$ and at $\infty$, as \cref{lem:real} and the product formula require of two forms of signatures $(0,2)$ and $(2,0)$
+that agree at all $\ell\ne p$.
+
+\emph{The sign law.} \Cref{thm:sign-law} applies to $T$ in its odd case, with $a=b=-1$ for $Q$, and says that an algebraic
+class of square $r=Q(z)\ne0$ is positive if and only if $\hilb{r}{-1}{p}=-1$. For $z=D_\pi$, $r=2p$ and
+$\hilb{2p}{-1}{p}=\hilb{p}{-1}{p}=-1$: the law is satisfied, and the class is positive.
+
+\emph{Ogus's normal form.} For $\langle\,,\rangle$ the algebraic classes of $T_\ell$ form the plane $\form{-2p,-2p}=\form{pu_2,pu_3}$
+with $u_2=u_3=-2$, and $-u_2u_3=-4$ is not a square modulo $p$. This is the normal form of the Tate module of a
+supersingular K3 crystal of rank two that \cref{prop:ogus} gives for the plane $C$ of \cref{part:summit}, here obtained
+directly from cycles. For $p=3$, the classes $D_\pi$ and $D_{\pi[i]}$ have square $-6$, and $\form{-6,-6}$ is anisotropic over
+$\Q_3$.
+
+\subsection{What the model case shows}\label{ss:ee-lesson}
+On $E\times E$ every ingredient of the later arguments is visible and every conclusion is a classical theorem. The Betti
+lift supplies the global form $\form{-1,-1}$ of the transcendental plane; at a split prime the plane stays transcendental,
+with Newton--Hodge sign equal to its Betti sign; at an inert prime it becomes a Tate block, its Newton--Hodge sign is
+the opposite of its Betti sign, and the algebraic classes in it obey the Newton--Hodge sign. The local invariants of the two
+rational forms differ at exactly two places, $p$ and $\infty$, and the $p$-adic invariant is that of Ogus's normal form.
+
+In weight two the positivity of the algebraic classes is the Hodge index theorem, and the classes themselves are graphs
+of endomorphisms. For the plane $C$ of the hypergeometric motives of \cref{part:summit}, of Hodge type $(3,1)+(1,3)$ in
+weight four, neither is available: there is no index theorem for cycles of codimension two, and no algebraic class in $C$ is
+known. \Cref{prop:cm} replaces both by the argument read off above: the $\ell$-adic invariants come from the Betti lift, the
+$p$-adic invariant from Ogus's theorem, and reciprocity fixes the sign of any algebraic class there may be.

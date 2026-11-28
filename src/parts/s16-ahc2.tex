@@ -1,0 +1,169 @@
+% Section 16. Alien Hodge Conjecture II and the geometric summit.
+\section{Alien Hodge Conjecture II}\label{sec:ahc2}
+
+\subsection{Two commuting Lefschetz actions}\label{ss:two-sl2}
+Let $V$ be a finite-dimensional vector space over a field of characteristic zero. An $\mathfrak{sl}_2$-triple $(h,e,f)$
+in $\End(V)$ satisfies $[h,e]=2e$, $[h,f]=-2f$, $[e,f]=h$, with $h\ne0$; the element $f$ is determined by $h$ and $e$.
+For the cohomology of a smooth projective variety of dimension $n$ with an ample class $\xi$, $e=L_\xi$, $h$ acts on
+$H^i$ by $i-n$, and $f=\Lambda$ is the operator of \cref{conj:B}.
+
+\begin{lemma}[The diagonal triple]\label{lem:diagonal}
+Let $(h_1,e_1,f_1)$ and $(h_2,e_2,f_2)$ be $\mathfrak{sl}_2$-triples in $\End(V)$ such that $e_1$, $h_1$, $f_1$ commute with
+$e_2$, $h_2$, $f_2$ in the six combinations $[e_1,f_2]=[e_2,f_1]=[h_1,e_2]=[h_2,e_1]=[h_1,f_2]=[h_2,f_1]=0$, and $h_1+h_2\ne0$.
+Then $(h_1+h_2,\,e_1+e_2,\,f_1+f_2)$ is an $\mathfrak{sl}_2$-triple. Consequently, if $(h_1+h_2,e_1+e_2,f)$ is an
+$\mathfrak{sl}_2$-triple, then $f=f_1+f_2$, and $f$ lies in every subalgebra of $\End(V)$ containing $f_1$ and $f_2$.
+\end{lemma}
+
+\begin{proof}
+$[h_1+h_2,e_1+e_2]=[h_1,e_1]+[h_2,e_2]=2(e_1+e_2)$, and similarly for $f$; $[e_1+e_2,f_1+f_2]=[e_1,f_1]+[e_2,f_2]=h_1+h_2$.
+The third member of an $\mathfrak{sl}_2$-triple is determined by the other two.
+\end{proof}
+\lean{AlienHodgeII.diag_triple,AlienHodgeII.lambda_diag,lambda_unique}
+
+\begin{lemma}[Block reduction]\label{lem:block-reduction}
+Let $(h,e,f)$ be an $\mathfrak{sl}_2$-triple in $\End(V)$ and $\pi$ an idempotent commuting with $h$ and $e$. Then $\pi$
+commutes with $f$, and $f=\pi f\pi+(1-\pi)f(1-\pi)$. Hence $f$ lies in every subalgebra containing $\pi f\pi$ and
+$(1-\pi)f(1-\pi)$.
+\end{lemma}
+
+\begin{proof}
+Put $f'=\pi f\pi+(1-\pi)f(1-\pi)$. As $\pi$ commutes with $h$, $[h,f']=\pi[h,f]\pi+(1-\pi)[h,f](1-\pi)=-2f'$; as $\pi$
+commutes with $e$, $[e,f']=\pi[e,f]\pi+(1-\pi)[e,f](1-\pi)=\pi h\pi+(1-\pi)h(1-\pi)=h$. Hence $(h,e,f')$ is an
+$\mathfrak{sl}_2$-triple, and $f'=f$ by the uniqueness of the third member: the difference $f-f'$ commutes with $e$ and
+has weight $-2$ for $\operatorname{ad}h$, while in the finite-dimensional representation $\operatorname{ad}$ of the triple
+on $\End(V)$ the kernel of $\operatorname{ad}e$ consists of highest weight vectors, whose weights are nonnegative. Then
+$\pi f=\pi f'=\pi f\pi=f'\pi=f\pi$.
+\end{proof}
+\lean{AlienHodge.f_eq_blocks,AlienHodge.lambda_of_blocks}
+
+\subsection{The perverse--Leray decomposition}\label{ss:perverse}
+Let $f\colon X\to Y$ be a projective morphism from a smooth projective variety $X$ of dimension $n$ over $\C$ to a
+projective variety $Y$, let $\eta$ be an ample class on $X$ and $A$ an ample class on $Y$. By the decomposition theorem,
+in the Hodge-theoretic form of de Cataldo and Migliorini \cite{deCataldoMigliorini2005}, the perverse Leray filtration
+$P$ on $H^*(X,\Q)$ has an associated graded space on which two commuting Lefschetz operators act: $L_\eta$, which
+satisfies the relative hard Lefschetz theorem with respect to the perverse degree, and $L_{f^*A}$, which satisfies the hard
+Lefschetz theorem for the intersection cohomology of $Y$ with coefficients in the perverse cohomology sheaves. Together
+they give an action of $\mathfrak{sl}_2\times\mathfrak{sl}_2$ on the graded space, whose diagonal is the action of
+$L_{\eta+f^*A}$ up to the passage to the graded. The motivic decomposition conjecture of Corti and Hanamura
+\cite{CortiHanamura2000} asks that the decomposition be induced by algebraic cycles; Maulik, Shen and Yin have proved it,
+together with the algebraicity of the inverse relative Lefschetz operator, for the Hitchin system
+\cite{MaulikShenYin2024}, and Ancona, Cavicchi, Laterveer and Sacc\`a have studied the relative form of the Lefschetz
+conjecture for Lagrangian fibrations \cite{ACLS2023}.
+
+We recall the form of the decomposition theorem that we use. Let $f\colon X\to Y$ be a projective morphism from a smooth
+projective complex variety of dimension $n$, and $\eta$ an $f$-ample class. Then
+\begin{equation}\label{eq:decomposition}
+  Rf_*\Q_X[n]\simeq\bigoplus_i{}^p\!\mathcal H^i(Rf_*\Q_X[n])[-i],
+\end{equation}
+each perverse cohomology sheaf is semisimple, a direct sum of intersection complexes of local systems on strata of $Y$,
+and cup product with $\eta^i$ induces isomorphisms ${}^p\!\mathcal H^{-i}\simeq{}^p\!\mathcal H^i$ (relative hard Lefschetz). The
+perverse Leray filtration $P$ on $H^*(X)$ is the filtration induced by the perverse truncations; the decomposition
+\eqref{eq:decomposition} splits it, non-canonically. De Cataldo and Migliorini prove these statements by Hodge-theoretic
+means and show that, for $A$ ample on $Y$, the graded space of $P$ carries commuting actions of the Lefschetz operators of
+$\eta$ and of $f^*A$, each satisfying hard Lefschetz in its own grading \cite{deCataldoMigliorini2005}.
+
+\subsection{The statement}\label{ss:ahc2-statement}
+
+\begin{conjecture}[Alien Hodge Conjecture II: perverse--Leray algebraicity]\label{conj:ahc2}
+Let $X$ be a smooth projective variety of dimension $n\ge2$ over $\C$. There are a smooth projective variety $\tilde X$ with
+a surjective morphism $\tilde X\to X$, a projective morphism $f\colon\tilde X\to Y$ onto a projective variety $Y$ with
+$0<\dim Y<\dim\tilde X$, an $f$-ample class $\eta$ on $\tilde X$ and an ample class $A$ on $Y$ such that
+$\eta+f^*A$ is ample, and a splitting $H^*(\tilde X,\Q)=\bigoplus_{i,j}H^{i,j}$
+of the perverse Leray filtration of $f$, such that:
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.2em]
+\item the projectors of the splitting are induced by algebraic cycles on $\tilde X\times\tilde X$;
+\item on $H^*(\tilde X,\Q)$, the operators $L_1=L_\eta$ and $L_2=L_{f^*A}$ belong to $\mathfrak{sl}_2$-triples $(h_1,L_1,\Lambda_1)$
+  and $(h_2,L_2,\Lambda_2)$ that commute as in \cref{lem:diagonal}, where $h_1$ and $h_2$ act on $H^{i,j}$ by scalars depending
+  on $(i,j)$ and $h_1+h_2$ acts on $H^k(\tilde X,\Q)$ as multiplication by $k-\dim\tilde X$;
+\item the operators $\Lambda_1$ and $\Lambda_2$ are induced by algebraic cycles on $\tilde X\times\tilde X$.
+\end{enumerate}
+\end{conjecture}
+
+Part (ii) is a requirement on the splitting: on the associated graded space the two triples exist by the relative hard
+Lefschetz theorem and the hard Lefschetz theorem for intersection cohomology, and (ii) asks for a splitting on which they
+are realised by the cup products themselves. Parts (i) and (iii) are the algebraicity statements: the perverse--Leray
+projectors, the inverse of the relative Lefschetz operator, and the inverse of the Lefschetz operator of the base, each
+induced by a cycle. For $\tilde X$ one may take the blow-up of $X$ along the base locus of a Lefschetz pencil, which maps
+to $\PP^1$; then $\Lambda_1$ is the inverse of the relative hard Lefschetz isomorphism for the family of hyperplane sections,
+and $\Lambda_2$ concerns only the base curve. In this case the conjecture expresses $B(X)$ through the hyperplane sections of
+$X$, in the spirit of an induction on the dimension.
+
+\begin{example}[Products]\label{ex:ahc2-product}
+Let $X=C\times S$ with $C$ a curve and $S$ a surface, and $f=\mathrm{pr}_C\colon X\to C$, with $\eta=\mathrm{pr}_S^*\xi_S$
+for an ample class $\xi_S$ on $S$, which is $f$-ample, and $A$ an ample class on $C$. For a smooth projective morphism
+the perverse Leray filtration is the Leray filtration up to a shift, and here it is split by the K\"unneth decomposition
+$H^{a,b}=H^a(C)\otimes H^b(S)$, with perverse degree given by $b$. The projectors are $\pi^C_a\otimes\pi^S_b$, algebraic since the
+K\"unneth components of curves and surfaces are algebraic. On $H^{a,b}$ put $h_1=b-2$ and $h_2=a-1$; then $(h_1,1\otimes
+L_{\xi_S},1\otimes\Lambda_S)$ and $(h_2,L_A\otimes1,\Lambda_C\otimes1)$ are commuting $\mathfrak{sl}_2$-triples with $h_1+h_2$ the
+grading operator shifted by $\dim X$, and $\Lambda_S$, $\Lambda_C$ are algebraic because $B$ holds for surfaces and curves.
+Therefore \AHCII{} holds for $X$, and \cref{thm:ahc2-summit} recovers $B(C\times S)$, which also follows from the stability of $B$
+under products.
+\end{example}
+
+The example shows the intended mechanism: the problem for the total space is split into a problem in the fibre
+direction and a problem on the base. For a general fourfold no fibration with algebraic perverse--Leray projectors is
+known, and this is where the conjecture has content.
+
+\subsection{The implication}\label{ss:ahc2-implication}
+
+\begin{theorem}\label{thm:ahc2-summit}
+If \AHCII{} holds for a smooth projective variety $X$ over $\C$, then $B(X)$ holds. In particular \AHCII{} for all smooth
+projective fourfolds over $\C$ implies the geometric summit.
+\end{theorem}
+
+\begin{proof}
+By (ii) and \cref{lem:diagonal}, $(h,L,\Lambda_1+\Lambda_2)$ is an $\mathfrak{sl}_2$-triple, with $h=h_1+h_2$ the shifted
+grading operator and $L=L_1+L_2$ the cup product with the ample class $\eta+f^*A$. By uniqueness of the third member, the operator
+$\Lambda$ of $\tilde X$ for this ample class is $\Lambda_1+\Lambda_2$, which is algebraic by (iii). Hence $B(\tilde X)$ holds;
+the conjecture does not depend on the choice of the ample class \cite{Kleiman1994}.
+The conjecture $B$ is stable under products \cite[p.~196]{Grothendieck1969}, so $B(\tilde X^k)$ holds for all $k$. Since
+$\tilde X\to X$ is surjective, $X$ is motivated by $\tilde X$ in the sense of Arapura \cite[Cor.~1.2]{Arapura2006}, and by
+\cite[Lemma~4.2]{Arapura2006}, $B(X)$ holds.
+\end{proof}
+\lean{AlienHodgeII.lambda_diag,AlienHodge.lambda_of_blocks}
+
+Part (i) is not used in this argument: it enters through \cref{lem:block-reduction}, which reduces the algebraicity of
+$\Lambda$ to that of its diagonal blocks with respect to an algebraic projector commuting with $h$ and $L$, and it is the
+natural companion of (iii) in the motivic decomposition conjecture. The implication of \cref{thm:ahc2-summit} is formal,
+like that of \cref{thm:ahc1-summit}: the conjecture is designed so that the summit follows. Its content is that the
+inverse Lefschetz operator of the total space splits, under a fibration, into a relative part and a part on the base,
+which can be attacked separately. The results quoted in \cref{ss:perverse} prove the relative part in some cases.
+
+\subsection{Lefschetz pencils}\label{ss:pencils}
+Let $X$ be a smooth projective variety of dimension $n$ over $\C$, embedded by an ample class $\xi$, and let $\{X_s\}_{s\in\PP^1}$
+be a Lefschetz pencil of hyperplane sections, with base locus $Z$ of codimension two. The blow-up $\tilde X$ of $X$ along $Z$
+maps to $\PP^1$, with fibres the $X_s$; the fibres are smooth except for finitely many with one ordinary double point. The
+cohomology of $\tilde X$ is that of $X$ plus a copy of the cohomology of $Z$ shifted by two, and $\tilde X\to X$ is surjective.
+For $f\colon\tilde X\to\PP^1$, the decomposition theorem gives
+\[
+  Rf_*\Q_{\tilde X}[n]\simeq\bigoplus_i{}^p\!R^if_*\Q_{\tilde X}[n][-i],
+\]
+where the perverse cohomology sheaves are, up to shift, the intermediate extensions of the local systems $R^jf_*\Q$ on the
+smooth locus, together with skyscraper contributions at the singular fibres when the vanishing cycles do not vanish in
+cohomology. The relative hard Lefschetz theorem identifies ${}^p\!R^{-i}f_*$ with ${}^p\!R^{i}f_*$ through the class $\eta$ of a
+relatively ample divisor, and the base $\PP^1$ contributes the Lefschetz action of a point class.
+
+In this situation \AHCII{} asks for three things: that the splitting of $H^*(\tilde X)$ by the perverse filtration be
+induced by cycles; that the inverse of the relative Lefschetz operator be induced by a relative correspondence; and that
+the two Lefschetz actions be realised by commuting $\mathfrak{sl}_2$-triples. The third is a statement about the cohomology of
+$\tilde X$ alone. The first two concern the family of hyperplane sections, which are varieties of dimension $n-1$; for
+$n=4$ they are threefolds, where the Lefschetz conjecture is open in degree two in general but known in many cases
+(\cref{ss:known}). The conjecture thus organises the geometric summit as an induction on the dimension through Lefschetz
+pencils, in the form suggested by the relative results of \cite{ACLS2023,MaulikShenYin2024}.
+
+\subsection{Relation with the Hodge conjecture}\label{ss:ahc2-hodge}
+Over $\C$, every operator in \AHCII{} that is a morphism of Hodge structures is given by a Hodge class on $\tilde X\times\tilde X$.
+The operators $\Lambda_1$ and $\Lambda_2$ of (ii) are of this kind when the splitting of the perverse filtration is chosen
+compatibly with the Hodge structures, since they are then determined by $L_1$, $L_2$ and the gradings through the
+$\mathfrak{sl}_2$-relations; the projectors of such a splitting are Hodge classes as well. Therefore the Hodge conjecture for
+$\tilde X\times\tilde X$ implies \AHCII{} for $X$, given a splitting compatible with Hodge structures satisfying (ii). In this
+sense \AHCII{} lies between the Lefschetz conjecture and the Hodge conjecture, as $B$ itself does; its role is to divide
+the existence problem along a fibration.
+
+\subsection{The two conjectures together}\label{ss:together}
+The two conjectures concern the two halves of Grothendieck's pair: existence of algebraic cycles in characteristic zero
+and positivity in characteristic~$p$. They meet under specialisation. If $X$ over $\Fqbar$ is the reduction of a variety
+$X_0$ over a number field, then $B(X_0)$ implies $B(X)$, since $B$ is stable under specialisation
+\cite[p.~196]{Grothendieck1969}. Hence \AHCII{} for $X_0$ and \AHCI{} for $X$ give $B(X)$ and the numerical form of $\Hdg(X)$.
+Grothendieck's form of $\Hdg(X)$, for classes modulo homological equivalence, would give in addition $D(X)$
+\cite[\S4, Remark~4]{Grothendieck1969}; for this one needs the embedding of part (b) of \AHCI{} for homological classes.

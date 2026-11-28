@@ -1,0 +1,268 @@
+% Section 3. The standard conjectures, their implications, the known cases, and the two summits.
+\section{The standard conjectures and the two summits}\label{sec:standard}
+
+\subsection{Setting}\label{ss:setting}
+Let $k$ be an algebraically closed field, $\ell$ a prime different from its characteristic, and $X$ a smooth projective
+connected variety of dimension $n$ over~$k$. We write $H^i(X)=\Het^i(X,\Ql)$, omitting Tate twists when they play no
+role, and $\xi\in H^2(X)$ for the class of a hyperplane section, with $L=\xi\cup{-}$. Let
+$\cl\colon\CH^i(X)_\Q\to H^{2i}(X)$ be the cycle class map and $C^i(X)$ its image, a finite-dimensional $\Q$-vector
+space, the space of \emph{algebraic classes} of codimension~$i$. Grothendieck's statements are made for any Weil
+cohomology; we use $\ell$-adic cohomology throughout, and crystalline cohomology at the characteristic when it is
+positive. The \emph{primitive part} of $H^i(X)$ for $i\le n$ is $P^i(X)=\ker\bigl(L^{n-i+1}\colon H^i(X)\to
+H^{2n-i+2}(X)\bigr)$ \cite[\S4, p.~197]{Grothendieck1969}.
+
+\subsection{The Lefschetz decomposition}\label{ss:lefschetz-decomposition}
+By the hard Lefschetz theorem, $H^*(X)$ is a representation of $\mathfrak{sl}_2$ in which $L$ raises the degree by two, and
+every class has a unique decomposition
+\begin{equation}\label{eq:lefschetz}
+  x=\sum_{r\ge\max(0,i-n)}L^rx_r,\qquad x_r\in P^{i-2r}(X),\qquad x\in H^i(X).
+\end{equation}
+The components $L^rx_r$ are the images of $x$ under the projectors onto the isotypic pieces of the $\mathfrak{sl}_2$-action,
+which are polynomials in $L$ and $\Lambda$. For $2j\le n$ the bilinear form
+\begin{equation}\label{eq:lef-form}
+  \langle x,y\rangle_L=(-1)^j\deg\bigl(x\cdot y\cdot\xi^{n-2j}\bigr)\qquad(x,y\in H^{2j}(X))
+\end{equation}
+is nondegenerate, and the decomposition \eqref{eq:lefschetz} is orthogonal for it. Over $\C$, the Hodge--Riemann bilinear
+relations say that on $P^{2j}(X)\cap H^{j,j}$ the form \eqref{eq:lef-form} is positive definite; more generally, on
+$P^{2j}\cap H^{p,q}$ it is definite of sign $(-1)^{p-j}$ after the real structure is taken into account. The conjecture
+$\Hdg(X)$ is the part of this statement that concerns algebraic classes, which are of type $(j,j)$, transported to
+an arbitrary Weil cohomology.
+
+\subsection{The conjectures}\label{ss:statements}
+The following are the statements of \cite[\S\S2--4]{Grothendieck1969}, in the notation of \cite{Kleiman1994}.
+
+\begin{conjecture}[Lefschetz type]\label{conj:A}
+$A(X,L)$: for $2j\le n$, the map $L^{n-2j}\colon C^j(X)\to C^{n-j}(X)$ is an isomorphism.
+\end{conjecture}
+
+Grothendieck stated $A(X,L)$ together with the hard Lefschetz theorem in cohomology, that $L^{n-i}\colon H^i(X)\to
+H^{2n-i}(X)$ is an isomorphism for $i\le n$ (his ``mild form''); for $\ell$-adic cohomology the latter was proved by
+Deligne \cite{Deligne1980}. He then gave an equivalent formulation.
+
+\begin{conjecture}[Lefschetz type, second form]\label{conj:B}
+$B(X)$: the operator $\Lambda$ of Hodge theory is algebraic. That is, there is an algebraic class $\lambda\in H^*(X\times
+X)$ such that $\Lambda\colon H^*(X)\to H^*(X)$ is the map $x\mapsto p_{2*}(p_1^*x\cup\lambda)$.
+\end{conjecture}
+
+Here $\Lambda$ is the operator of the $\mathfrak{sl}_2$-triple $(L,h,\Lambda)$ on $H^*(X)$, with $h$ acting on
+$H^i(X)$ as multiplication by $i-n$; the third member of an $\mathfrak{sl}_2$-triple is determined by the other two,
+so $\Lambda$ is determined by $L$ and~$h$. In
+Grothendieck's words, ``the conjecture seems to be most amenable in the form $B$. Note that $B(X)$ is stable for
+products, hyperplane sections and specialisations'' \cite[p.~196]{Grothendieck1969}.
+
+\begin{conjecture}[K\"unneth type]\label{conj:C}
+$C(X)$: the K\"unneth components $\pi_i\in H^{2n}(X\times X)$ of the class of the diagonal are algebraic.
+\end{conjecture}
+
+\begin{conjecture}[Hodge type]\label{conj:Hdg}
+$\Hdg(X)$: for every $j$ with $2j\le n$, the symmetric bilinear form
+\[
+  (x,y)\longmapsto(-1)^j\deg\bigl(x\cdot y\cdot\xi^{n-2j}\bigr)
+\]
+is positive definite on $C^j_{\mathrm{pr}}(X)=P^{2j}(X)\cap C^j(X)$.
+\end{conjecture}
+
+Grothendieck noted that one reduces easily to the case where $\dim X=2m$ is even and $j=m$
+\cite[p.~197]{Grothendieck1969}; the form is then the intersection pairing itself, up to the sign $(-1)^m$.
+
+\begin{remark}[The numerical form]\label{rem:numerical}
+Grothendieck's $\Hdg(X)$ concerns the space $C^j(X)$ of algebraic classes in cohomology, and its positivity includes the
+statement that an algebraic class that is numerically trivial is zero in cohomology. The \emph{numerical} form of the
+conjecture asks only that the intersection form be positive definite on primitive cycles modulo numerical equivalence; it
+is the form proved in \cite{Ancona2021} and in \cite{Koshikawa2024}, and the two forms agree when homological and numerical
+equivalence agree, that is, under $D(X)$. The results of this paper concern the numerical form.
+\end{remark}
+
+\begin{conjecture}[Numerical equivalence]\label{conj:D}
+$D(X)$: an algebraic cycle on $X$ whose class in $H^*(X)$ is zero is numerically equivalent to zero, and conversely.
+\end{conjecture}
+
+\subsection{Implications}\label{ss:implications}
+The relations between the conjectures are recorded in \cite[\S\S3--4]{Grothendieck1969} and \cite{Kleiman1968,
+Kleiman1994}. Conjecture~$B(X)$ implies $A(X,L)$, since the algebraicity of $\Lambda$ gives the algebraicity of the
+inverse of $L^{n-i}$, and $A(X\times X,L)$ implies $B(X)$; hence ``the equivalence of conjectures $A$ and $B$''
+\cite[p.~196]{Grothendieck1969}. Conjecture~$B(X)$ implies the first part of $C(X)$, since the projectors $\pi_i$ are
+polynomials with rational coefficients in $\Lambda$ and $L$ \cite[p.~197]{Grothendieck1969}. The conjectures $B(X)$ and
+$\Hdg(X)$ together imply $D(X)$; only the non-degeneracy of the form in $\Hdg(X)$, not its positivity, is used
+\cite[\S4, Remark~4, p.~198]{Grothendieck1969}. In characteristic zero $\Hdg(X)$ ``follows readily from Hodge theory''
+\cite[\S4, Remark~1, p.~197]{Grothendieck1969}, so that over $\C$ the conjecture $B$ implies all the others
+\cite{CharlesMarkman2013}. Finally, $B(X)$ and $\Hdg(X\times X)$ imply the Riemann hypothesis for $X$ over a finite
+field, by Serre's argument \cite{Serre1960}: ``Thus, this implies all of Weil's conjectures''
+\cite[\S4, Remark~2, p.~197]{Grothendieck1969}.
+
+These implications explain the shape of the problem. In characteristic zero the positivity is given by Hodge theory and
+only existence is missing; in positive characteristic both are missing, and positivity has no archimedean source. Over a
+finite field the Hodge-type conjecture is the one that carries the arithmetic: it is the statement that the
+intersection form on algebraic classes has the signature it would have if there were a Hodge structure.
+
+\subsection{Three implications in detail}\label{ss:implications-proofs}
+We record the arguments behind three of the implications, since the structure they display, an
+$\mathfrak{sl}_2$-action for $B$ and a positive form for $\Hdg$, is the one that the Alien Hodge Conjectures of
+\cref{part:conj} refine.
+
+\begin{proposition}\label{prop:B-C}
+$B(X)$ implies that the K\"unneth projectors $\pi_i$ are algebraic.
+\end{proposition}
+
+\begin{proof}
+Let $L$ be the correspondence $\Delta_*(\xi)$ and $\Lambda$ the algebraic correspondence given by $B(X)$. Their commutator
+$h=[L,\Lambda]$ is algebraic, and by the $\mathfrak{sl}_2$-relations it acts on $H^i(X)$ as multiplication by $i-n$. Hence
+\[
+  \pi_i=\prod_{j\ne i}\frac{h-(j-n)}{i-j},
+\]
+the product over $0\le j\le2n$, is a polynomial in $h$ with rational coefficients, and it is algebraic.
+\end{proof}
+
+This is the argument behind Grothendieck's remark that the projectors $\pi_i$ are polynomials with rational
+coefficients in $\Lambda$ and $L$ \cite[p.~197]{Grothendieck1969}. For the equivalence of $A$ and $B$, he observes that the
+algebraicity of $\Lambda$ implies that of $\Lambda^{n-i}$, which inverts $L^{n-i}$ on the primitive components up to
+nonzero rational factors \cite[p.~196]{Grothendieck1969}; the converse $A(X\times X)\Rightarrow B(X)$ applies the
+Lefschetz isomorphism on $X\times X$ to the class of $L$.
+
+\begin{proposition}\label{prop:BHdg-D}
+$B(X)$ and $\Hdg(X)$ imply $D(X)$.
+\end{proposition}
+
+\begin{proof}
+Let $x\in C^j(X)$ be numerically equivalent to zero; by the Lefschetz isomorphism, which is algebraic under $B(X)$, we may
+assume $2j\le n$. By \cref{prop:B-C} and the $\mathfrak{sl}_2$-action, the Lefschetz
+decomposition $x=\sum_rL^rx_r$, with $x_r$ primitive in $H^{2j-2r}(X)$, has algebraic components $x_r$, since the
+projectors onto the components are polynomials in $L$ and $\Lambda$. The Lefschetz components of different primitive
+degree are orthogonal for the pairing $(u,v)\mapsto\deg(u\cdot L^{n-2j}v)$ on $H^{2j}$, so
+$\deg(x\cdot L^{n-2j}\cdot L^rx_r)=\deg(L^rx_r\cdot L^{n-2j}\cdot L^rx_r)$ for each $r$, and the left-hand side vanishes
+because $L^{n-2j+r}x_r$ is algebraic and $x$ is numerically trivial. By $\Hdg(X)$ applied to $x_r\in C^{j-r}_{\mathrm{pr}}$, the
+right-hand side is $\pm\deg(x_r\cdot L^{n-2(j-r)}x_r)$, which vanishes only if $x_r=0$. Hence $x=0$ in cohomology.
+\end{proof}
+
+Only the non-degeneracy of the form is used here, as Grothendieck notes \cite[\S4, Remark~4, p.~198]{Grothendieck1969}.
+The positivity is what gives the Riemann hypothesis. We give the argument over $\C$ first, where it is due to Serre.
+
+\begin{theorem}[Serre]\label{thm:serre}
+Let $X$ be a compact K\"ahler manifold of dimension $n$ with K\"ahler class $\omega$, and $f\colon X\to X$ a holomorphic map
+with $f^*\omega=q\,\omega$ for some $q>0$. Then every eigenvalue of $f^*$ on $H^i(X,\C)$ has absolute value $q^{i/2}$.
+\end{theorem}
+
+\begin{proof}
+Since $f^*$ commutes with $L_\omega$ up to the factor $q$, it preserves the Lefschetz decomposition, and it suffices to
+treat the primitive part $P^i$ of $H^i$; the component $L^rP^{i-2r}$ then has eigenvalues $q^r$ times those on $P^{i-2r}$,
+of absolute value $q^{r+(i-2r)/2}=q^{i/2}$. On $P^i$ consider the hermitian form
+$h(x,y)=\int_Xx\wedge\bar y\wedge\omega^{n-i}$. By the Hodge--Riemann relations it is definite on each $P^{p,q}$, the
+decomposition $P^i=\bigoplus_{p+q=i}P^{p,q}$ is $h$-orthogonal, and $f^*$ preserves it, $f$ being holomorphic. The map $f$
+has degree $q^n$, since $f^*\omega^n=q^n\omega^n$. For $x,y\in P^{p,q}$,
+\[
+  h(f^*x,f^*y)=q^{-(n-i)}\int_Xf^*\bigl(x\wedge\bar y\wedge\omega^{n-i}\bigr)=q^{-(n-i)}q^n\,h(x,y)=q^i\,h(x,y).
+\]
+So $q^{-i/2}f^*$ is unitary for a definite hermitian form on each $P^{p,q}$, and its eigenvalues have absolute value~$1$.
+\end{proof}
+
+Grothendieck's algebraic version replaces the hermitian form by a quadratic form on algebraic correspondences. If
+$B(X)$ holds, the transpose with respect to the Lefschetz involution defines an involution $u\mapsto u'$ on the
+$\Q$-algebra of correspondences of degree zero modulo homological equivalence, and $\Hdg(X\times X)$ says that the form
+$(u,v)\mapsto\tr(u\circ v')$ is positive definite on it. For the Frobenius $F$ of a variety over $\Fq$ one has
+$F'\circ F=q^i$ on $H^i$, and positivity forces $q^{-i/2}F$ to generate a compact subgroup; its eigenvalues then have
+absolute value $1$ in every complex embedding. This is the argument of Serre's paper \cite{Serre1960} transported by
+Grothendieck \cite[\S4, Remark~2]{Grothendieck1969}; Kleiman gives the details \cite{Kleiman1968,Kleiman1994}.
+
+The $\mathfrak{sl}_2$-formalism also explains why $B$ is stable under products, a fact Grothendieck records
+\cite[p.~196]{Grothendieck1969}.
+
+\begin{proposition}\label{prop:B-products}
+If $B(X)$ and $B(Y)$ hold, then $B(X\times Y)$ holds for the ample class $\xi_X\otimes1+1\otimes\xi_Y$.
+\end{proposition}
+
+\begin{proof}
+Under the K\"unneth isomorphism, $L_{X\times Y}=L_X\otimes1+1\otimes L_Y$ and the grading operator of $X\times Y$ is
+$h_X\otimes1+1\otimes h_Y$. The triples $(h_X\otimes1,L_X\otimes1,\Lambda_X\otimes1)$ and $(1\otimes h_Y,1\otimes L_Y,1\otimes\Lambda_Y)$
+commute, so by \cref{lem:diagonal} their sum is an $\mathfrak{sl}_2$-triple, and by uniqueness of the third member
+$\Lambda_{X\times Y}=\Lambda_X\otimes1+1\otimes\Lambda_Y$. The exterior products of the cycles inducing $\Lambda_X$ with the diagonal
+of $Y$, and of the diagonal of $X$ with the cycles inducing $\Lambda_Y$, are algebraic on $(X\times Y)^2$ and induce the two
+terms.
+\end{proof}
+\lean{AlienHodgeII.diag_triple,AlienHodgeII.lambda_diag}
+
+The same argument, applied to a fibration instead of a product, is the content of \AHCII{} (\cref{sec:ahc2}).
+
+\subsection{Relation with the Hodge and Tate conjectures}\label{ss:hodge-tate}
+Over $\C$ the operator $\Lambda$ is a morphism of Hodge structures, so its class in $H^*(X\times X)$ is a Hodge class, and
+the Hodge conjecture for $X\times X$ implies $B(X)$. Over a finite field the Tate conjecture concerns the same question
+of existence, for the classes fixed by Frobenius, and it is expected to imply that the motives of varieties over finite
+fields are of abelian type; for abelian varieties Milne showed that the Hodge-type conjecture in positive characteristic
+would follow from the Hodge conjecture for complex abelian varieties of CM type \cite{Milne2002}. Both summits therefore
+lie below the Hodge and Tate conjectures, which are harder. The standard conjectures isolate, in Grothendieck's words,
+``an existence assertion for algebraic cycles (considerably weaker than the Tate conjectures)'' and ``a statement of
+positivity'' \cite[p.~193]{Grothendieck1969}.
+
+\subsection{Over finite fields}\label{ss:finite-fields}
+Over a finite field some of the conjectures are known in general, as consequences of the Weil conjectures. Katz and
+Messing proved that for a smooth projective variety over a finite field the K\"unneth components of the diagonal are
+algebraic, so that conjecture $C$ holds, and that the characteristic polynomial of Frobenius on crystalline cohomology agrees
+with that on $\ell$-adic cohomology \cite{KatzMessing1974}; the first statement follows from the Riemann hypothesis, which
+separates the eigenvalues of Frobenius on different degrees, by applying a suitable polynomial in the graph of Frobenius.
+The Tate conjecture over finite fields would imply $B$, since the class of $\Lambda$ is fixed by Frobenius, and, by Milne's
+argument \cite[3.22]{Milne2016}, the Hodge-type conjecture. The Tate conjecture itself is known for divisors on abelian
+varieties \cite{Tate1966}, for K3 surfaces \cite{Charles2013,MadapusiPera2015}, and for abelian fourfolds over finite fields
+(preprints, \cite{Broe2026,BroeJiang2026}). What remains is the core of the problem: the existence and the positivity of
+cycles of codimension two on fourfolds, with no special structure to supply them.
+
+\subsection{Known cases}\label{ss:known}
+For divisors, $\Hdg$ holds in every characteristic: on a surface it is the Hodge index theorem, proved algebraically by
+Segre and by Bronowski, and the case of divisors on a variety of any dimension reduces to it by hyperplane sections
+\cite{Grothendieck1958,Ancona2021}. For $n\le 3$ the only case of $\Hdg(X)$ is $j\le1$, so $\Hdg$ holds for varieties of
+dimension at most three in every characteristic. The first open case is $n=4$, $j=2$.
+
+For $B$, the operator $\Lambda$ is algebraic for curves and surfaces \cite{Kleiman1968}, for complete intersections in
+projective space and for Grassmannians, and for abelian varieties by Lieberman \cite[pp.~196--197]{Grothendieck1969},
+\cite{Lieberman1968}. For threefolds over $\C$, $B$ is known for several classes \cite{Tankeev2010,Tankeev2011,CaoHu2021},
+and it is equivalent to the Friedlander--Mazur conjecture in dimension three \cite{CaoHu2021}; the first open case of $B$
+is thus degree two on threefolds. For fourfolds and higher-dimensional varieties the known cases are those surveyed in
+\cref{ss:frontier-geometric}.
+
+\subsection{Why characteristic zero does not suffice}\label{ss:specialisation}
+Let $\mathcal X$ be smooth projective over a discrete valuation ring with generic fibre $X_\eta$ of characteristic zero
+and special fibre $X_0$ over a finite field. Specialisation of cycles gives a map $\CH^j(X_{\bar\eta})\to\CH^j(X_{\bar0})$,
+compatible with intersection numbers, and the smooth and proper base change theorem identifies the $\ell$-adic cohomologies
+of the two geometric fibres compatibly with cup products and cycle classes \cite[Exp.~XVI]{SGA4}, \cite[Ch.~20]{Fulton1998}.
+The intersection form on the image of specialisation is therefore known: it is the form on algebraic classes of
+$X_{\bar\eta}$, which is positive definite on primitive classes by the Hodge--Riemann relations. If every algebraic class
+of $X_{\bar0}$ came from $X_{\bar\eta}$, the Hodge-type conjecture for $X_0$ would follow from Hodge theory.
+
+It does not, and the failure is the rule rather than the exception. The space of algebraic classes can grow under
+specialisation: the Picard number of a complex K3 surface is at most $20$, while that of a supersingular K3 surface is
+$22$; the Picard number of $E\times E$ is at most $4$ for an elliptic curve in characteristic zero, and $6$ for a
+supersingular one. The new classes are not specialisations of algebraic classes, and in general not even of Hodge
+classes of the lift: their cohomology classes lie, in the Betti realisation of the lift, in parts of Hodge type
+$(j+k,j-k)+(j-k,j+k)$ with $k\ne0$, on which the Hodge--Riemann relations give the sign $(-1)^{j+k}$ rather than the sign
+$(-1)^j$ of algebraic classes. For divisors the index theorem settles their sign in every characteristic; in codimension
+two nothing comparable is known. The graphs $D_\pi$ of the Frobenius of a supersingular elliptic curve in
+\cref{sec:cm-square} are the simplest example of such classes, and the plane $C$ of \cref{thm:A} is a case in
+codimension two.
+
+The problem is thus to determine the sign of algebraic classes that the lift does not see. The idea of this paper is that
+the sign is not lost but moved: what the lift records about these classes is a sign at the archimedean place of the wrong
+parity, and reciprocity, together with an invariant at $p$ of the crystalline realisation, converts it into the sign that
+the Hodge-type conjecture predicts. \Cref{prop:ee-inert} shows this mechanism in weight two, and \cref{prop:cm} proves it
+in weight four, one algebraic class at a time.
+
+\subsection{The two summits}\label{ss:summits}
+We take as the two central problems the following cases, which concern the same kind of object, algebraic cycles of
+codimension two on fourfolds or their self-products.
+
+\begin{definition}[The arithmetic summit]\label{def:summitA}
+The \emph{arithmetic summit} is the conjecture $\Hdg(X)$ for $j=2$, for every smooth projective fourfold $X$ over
+$\Fqbar$: the intersection form is positive definite on $C^2_{\mathrm{pr}}(X)$.
+\end{definition}
+
+\begin{definition}[The geometric summit]\label{def:summitG}
+The \emph{geometric summit} is the conjecture $B(X)$ for every smooth projective fourfold $X$ over $\C$: the operator
+$\Lambda$ is induced by an algebraic class on $X\times X$.
+\end{definition}
+
+In degree two the operator $\Lambda\colon H^6(X)\to H^2(X)$ inverting $L^2$ is given by a class in $H^4(X\times X)$, of
+codimension two; so the geometric summit asks for the \emph{existence} of codimension-two cycles on $X\times X$, and the
+arithmetic summit for the \emph{positivity} of the intersection form on codimension-two cycles on~$X$. The first is a
+statement over~$\C$, where positivity is known; the second is a statement over~$\Fqbar$, where neither is. The two
+summits are related by specialisation (\cref{sec:ahc2}): a solution of the geometric summit for a lift of a fourfold
+$X$ over $\Fqbar$ gives $B$ for $X$, since $B$ is stable under specialisation, but it gives no information on the sign.
+
+The Alien Hodge Conjectures of \cref{part:conj} are formulated so as to imply these two summits. \Cref{thm:A} proves
+the arithmetic summit for the hypergeometric summand of three fourfolds that lie outside the classes treated so far.
